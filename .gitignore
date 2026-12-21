@@ -1,0 +1,9 @@
+__pycache__/
+.DS_Store
+.env*
+.venv/
+stage.*
+page.png
+detail*.png
+*.log
+*.tmp

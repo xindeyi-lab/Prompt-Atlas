@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>专业提示词图鉴 · Prompt Atlas</title>
+<meta name="color-scheme" content="light"><style>__STYLE__</style></head>
+<body>
+<header><div class="wrap bar">
+<button class="brand" data-nav="all" aria-label="回到图鉴首页"><svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><path fill="#dd572f" d="M2 26 20 35 38 26 38 31 20 40 2 31zM2 18 20 27 38 18 38 23 20 32 2 23zM2 10 20 1 38 10 20 19zM2 12 20 21 38 12 38 15 20 24 2 15z"/></svg>Prompt Atlas</button>
+<nav><button data-nav="all">词条图鉴</button><button data-nav="templates">组合模板</button><button data-nav="case">实战案例</button></nav>
+<div class="tools"><label class="search"><i data-i="search"></i><input type="search" id="query" placeholder="搜索术语或提示词" autocomplete="off" aria-label="搜索所有主题"><kbd>⌘ K</kbd></label><button data-nav="save" class="save"><i data-i="bookmark"></i><span>我的收藏</span><b id="nSave"></b></button></div>
+</div></header>
+<section class="hero"><canvas id="scape" aria-hidden="true"></canvas><div class="wrap lead"><div class="edition"><span></span> VISUAL FIELD GUIDE　 /　 02</div><h1>专业提示词图鉴</h1><div class="summary"><span>15 个主题</span><em></em><span>150 条图解提示词</span><em></em><span>15 套组合模板</span></div></div></section>
+<main class="wrap">
+<div id="gallery"><aside><div class="sideheading">主题目录<button class="small" id="help" title="使用指南" aria-label="使用指南"><i data-i="help"></i></button></div><div id="cat"></div></aside>
+<section class="content"><div class="row" id="row"><h2 id="heading"></h2><span id="total"></span><button id="category" class="mobile">筛选主题 <i data-i="down"></i></button>
+<div class="right"><button id="random"><i data-i="shuffle"></i> 随机一条</button><div class="toggle"><button id="grid" aria-label="网格视图" title="网格视图"><i data-i="grid"></i></button><button id="list" aria-label="列表视图" title="列表视图"><i data-i="list"></i></button></div></div></div>
+<div class="filterbar"><select id="scope" aria-label="按验证状态筛选"></select><div id="intro"></div></div><div id="items"></div><div id="more"></div></section></div>
+<article id="case" hidden>__CASE__</article>
+</main>
+<footer class="wrap"><span>Prompt Atlas　 /　专业提示词图鉴</span><button id="up">回到顶部 ↑</button></footer>
+<dialog id="dialog" aria-labelledby="detailTitle"></dialog>
+<dialog id="info"><button class="close small" aria-label="关闭" data-close><i data-i="close"></i></button><article>__HOW__</article></dialog>
+<dialog id="filter" aria-label="选择主题"><button class="close small" aria-label="关闭" data-close><i data-i="close"></i></button><h2>主题目录</h2><div id="mcat"></div></dialog>
+<div id="status" role="status"></div>
+<script>
+'use strict';
+const chapters=__DATA__;
+__SCRIPT__
+</script></body></html>
