@@ -1,5 +1,9 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>专业提示词图鉴 · Prompt Atlas</title>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>一词 · Prompt Atlas</title>
+<meta name="description" content="用自己的话，找到专业的说法。用日常需求搜专业术语，看图解、对照不同场景，复制适合自己的提示词。">
+<meta name="author" content="新的一">
+<meta property="og:title" content="一词 · Prompt Atlas">
+<meta property="og:description" content="用自己的话，找到专业的说法。试着搜「把背景拍虚」，从图解里认识景深。">
 <meta name="color-scheme" content="light"><style>*{box-sizing:border-box}
 :root{--ink:#222e2b;--light:#67726d;--muted:#7d827a;--line:#e2e3dc;--accent:#c94c28;--paper:#fcfbf7;--serif:"Songti SC","STSong","Noto Serif SC",SimSun,serif;--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft Yahei",sans-serif}
 body{margin:0;color:var(--ink);font:15px/1.6 var(--sans);background:var(--paper);-webkit-font-smoothing:antialiased}
@@ -16,7 +20,7 @@ h1,h2,h3,p{margin:0}
 header{background:#fcfbf7f7;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
 .bar,nav,.tools,.search,.row,.right,.summary,.sideheading,footer,.cardbase,.detailbar,.act{display:flex;align-items:center}
 .bar{height:75px;gap:clamp(28px,5vw,86px)}
-.brand{font:bold 26px/1 Georgia,"Times New Roman",serif;letter-spacing:-1.3px;gap:11px;white-space:nowrap}
+.brand{font:900 26px/1.2 var(--serif);letter-spacing:.06em;gap:9px;white-space:nowrap}
 .brand svg{width:32px;height:32px}
 nav{gap:clamp(22px,2.7vw,46px);height:100%}
 nav button,.save{height:100%;font-size:15px;white-space:nowrap;font-weight:500;position:relative}
@@ -34,9 +38,10 @@ kbd{font:12px var(--sans);color:#81837d}
 .hero{background:#f7f5ee;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
 #scape{position:absolute;right:0;bottom:-1px;height:100%;width:76%;mask-image:linear-gradient(90deg,transparent 0%,#0002 12%,#000 39%)}
 .lead{height:clamp(211px,16.8vw,271px);position:relative;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
-.edition{font:600 11px/1.4 var(--sans);letter-spacing:2.5px;color:#ab4d30;display:flex;align-items:center;gap:12px}
-.edition span{width:27px;height:1.5px;background:#cd5934}
-h1{font:900 clamp(43px,3.8vw,65px)/1.4 var(--serif);letter-spacing:.035em;margin:10px 0 12px;color:#202e29}
+h1{font:900 clamp(46px,4.4vw,72px)/1.16 var(--serif);letter-spacing:.04em;color:#202e29;white-space:nowrap}
+h1 span{font:italic .63em/1.2 Georgia,"Times New Roman",serif;letter-spacing:-.025em;vertical-align:.08em}
+.tagline{font:500 clamp(16px,1.33vw,21px)/1.55 var(--sans);letter-spacing:.035em;margin:10px 0 20px;color:#40584e}
+.credit{display:inline-block;border-left:1px solid #d6d8cf;margin-left:14px;padding-left:14px;color:#975135}
 .summary{color:#5e6660;font-size:15px;gap:15px}
 .summary em{width:3px;height:3px;border-radius:50%;background:#96998c}
 #gallery{display:grid;grid-template-columns:clamp(185px,15.5vw,225px) minmax(0,1fr);gap:clamp(28px,3.2vw,52px);padding:33px 0 60px}
@@ -116,10 +121,11 @@ a{color:#42675b;text-underline-offset:4px}
 @media(min-width:1650px){#scape{width:73%}.lead{height:18vw;max-height:360px}}
 @media(max-width:1210px){.wrap{width:93%}#gallery{gap:22px}.cardtext{padding:14px}.cat{font-size:13px;padding:0 9px;gap:8px}.tit button{font-size:18px}#items{gap:15px}.cardbase{font-size:11px}.bar{gap:3.8vw}.tools{gap:18px}}
 @media(max-width:1050px){#items{grid-template-columns:repeat(2,minmax(0,1fr))}.brand{font-size:23px}.save span{display:none}.bar{gap:26px}nav{gap:21px}.summary{font-size:14px;gap:10px}.lead{height:195px}#scape{width:75%}}
-@media(max-width:870px){.bar{height:68px}.search{width:171px}.search kbd{display:none}.brand{font-size:21px;gap:6px}.brand svg{width:27px}nav{gap:16px}nav button{font-size:14px}.tools{gap:14px}aside{display:none}#gallery{display:block;padding-top:22px}.mobile{display:inline-flex;font-size:13px;color:var(--light)}.row{gap:10px}.mobile .ico{width:14px}.detail{grid-template-columns:1fr}.leftpane{padding:10px 0}.leftpane .figure{max-width:420px;margin:auto}.detailtext{padding:21px}.leftpane p{margin:8px 20px}#dialog{width:min(94vw,600px)}.lead{height:172px}h1{font-size:35px}.summary{font-size:12px}#scape{mask-image:linear-gradient(90deg,transparent 4%,black 50%)}.cardbase{font-size:12px}}
-@media(max-width:720px){.wrap{width:91%}.bar{flex-wrap:wrap;gap:0;height:102px;align-content:space-between;padding-top:10px}.tools{margin-left:auto;gap:11px}nav{width:100%;order:3;height:44px;gap:28px}nav button{font-size:14px}.search{height:34px;width:32vw;padding:0 7px;gap:5px}.search input{font-size:13px}.search:focus-within{width:calc(91vw - 55px)}.bar:has(.search:focus-within) .brand{display:none}.bar:has(.search:focus-within) .tools{width:100%}.hero{height:172px}.lead{height:122px}.edition{font-size:9px;letter-spacing:2px}#scape{width:103%;height:136px;right:-17%;mask-image:linear-gradient(90deg,transparent 0%,#0003 23%,black 58%)}h1{font-size:31px;margin:6px 0 4px}.summary{font-size:11px;gap:6px}.summary em{width:2px;height:2px}.right{gap:12px}#random{font-size:0;gap:0}.row{margin-bottom:14px;scroll-margin-top:119px}#heading{font-size:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#total{font-size:13px}.row{gap:8px}.mobile{white-space:nowrap}#category{gap:0}#gallery{padding-top:15px}#items{gap:12px}.tit span{font-size:13px}.cardtext p{font-size:13px}.list .card{grid-template-columns:30% 1fr}.list .tit span{display:none}.list .cardtext{padding:12px}.list .tit button{font-size:16px}.list .pin{width:23px;height:23px;right:8px;top:9px}.list .pin .ico{width:14px}.list .cardbase{font-size:11px}.list .cardbase span:before{display:none}.list .cardtext p{margin:6px 0}.act .btn{font-size:14px;padding:9px 12px}.detail h2{font-size:23px}article h2{font-size:22px}article{margin-top:27px}textarea{font-size:16px}.detailbar,.navfoot{padding:10px 15px}}
+@media(max-width:870px){.bar{height:68px}.search{width:171px}.search kbd{display:none}.brand{font-size:21px;gap:6px}.brand svg{width:27px}nav{gap:16px}nav button{font-size:14px}.tools{gap:14px}aside{display:none}#gallery{display:block;padding-top:22px}.mobile{display:inline-flex;font-size:13px;color:var(--light)}.row{gap:10px}.mobile .ico{width:14px}.detail{grid-template-columns:1fr}.leftpane{padding:10px 0}.leftpane .figure{max-width:420px;margin:auto}.detailtext{padding:21px}.leftpane p{margin:8px 20px}#dialog{width:min(94vw,600px)}.lead{height:172px}h1{font-size:41px}.tagline{margin:7px 0 14px}.summary{font-size:12px}#scape{mask-image:linear-gradient(90deg,transparent 4%,black 50%)}.cardbase{font-size:12px}}
+@media(max-width:720px){.wrap{width:91%}.bar{flex-wrap:wrap;gap:0;height:102px;align-content:space-between;padding-top:10px}.tools{margin-left:auto;gap:11px}nav{width:100%;order:3;height:44px;gap:28px}nav button{font-size:14px}.search{height:34px;width:32vw;padding:0 7px;gap:5px}.search input{font-size:13px}.search:focus-within{width:calc(91vw - 55px)}.bar:has(.search:focus-within) .brand{display:none}.bar:has(.search:focus-within) .tools{width:100%}.hero{height:172px}.lead{height:150px}.tagline{font-size:15px;margin:6px 0 14px}#scape{width:103%;height:136px;right:-17%;mask-image:linear-gradient(90deg,transparent 0%,#0003 23%,black 58%)}h1{font-size:clamp(33px,9vw,40px)}.summary{font-size:11px;gap:6px}.summary em{width:2px;height:2px}.right{gap:12px}#random{font-size:0;gap:0}.row{margin-bottom:14px;scroll-margin-top:119px}#heading{font-size:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#total{font-size:13px}.row{gap:8px}.mobile{white-space:nowrap}#category{gap:0}#gallery{padding-top:15px}#items{gap:12px}.tit span{font-size:13px}.cardtext p{font-size:13px}.list .card{grid-template-columns:30% 1fr}.list .tit span{display:none}.list .cardtext{padding:12px}.list .tit button{font-size:16px}.list .pin{width:23px;height:23px;right:8px;top:9px}.list .pin .ico{width:14px}.list .cardbase{font-size:11px}.list .cardbase span:before{display:none}.list .cardtext p{margin:6px 0}.act .btn{font-size:14px;padding:9px 12px}.detail h2{font-size:23px}article h2{font-size:22px}article{margin-top:27px}textarea{font-size:16px}.detailbar,.navfoot{padding:10px 15px}}
 @media(max-width:600px){#items{grid-template-columns:1fr}.cardtext p{min-height:0;margin:5px 0 9px;font-size:14px}.cardtext{padding:15px 17px}.tit button{font-size:19px}.figure>svg{max-height:210px}.list .figure>svg{max-height:none}.list .cardtext p{font-size:12px}.list .copy{font-size:0;gap:1px}.leftpane .figure>svg{max-height:none}.pin{height:32px;width:32px}.cardtext .tit{gap:7px}#scape{width:125%;height:126px;right:-28%;mask-image:linear-gradient(90deg,transparent 12%,black 55%)}.summary{background:#f7f5ee8c}}
-@media(max-width:390px){.brand{font-size:18px}.brand svg{width:23px}.summary{font-size:10px}.save{gap:2px}.tools{gap:6px}.search{width:31vw}.toggle button{width:27px}.row{gap:6px}.right{gap:8px}.detailtext{padding:15px}.act .btn{font-size:13px}.navfoot{font-size:13px}}
+@media(max-width:390px){.brand{font-size:21px}.brand svg{width:23px}.credit{margin-left:6px;padding-left:6px}.summary{font-size:10px}.save{gap:2px}.tools{gap:6px}.search{width:31vw}.toggle button{width:27px}.row{gap:6px}.right{gap:8px}.detailtext{padding:15px}.act .btn{font-size:13px}.navfoot{font-size:13px}}
+@media(max-width:355px){.tagline{font-size:14px}.lead{height:143px}footer{font-size:12px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media(max-width:600px){.search input::placeholder{color:transparent}.search{position:relative}.search:not(:focus-within):has(input:placeholder-shown):after{content:"搜索";font-size:13px;position:absolute;left:30px;pointer-events:none}.summary{background:none}#scape{height:109px;width:119%;right:-19%;mask-image:linear-gradient(90deg,transparent 18%,#0003 40%,#000 57%),linear-gradient(180deg,transparent 11%,#000 48%);mask-composite:intersect}}
 @media(min-width:871px){#gallery{grid-template-columns:clamp(212px,17vw,249px) minmax(0,1fr);gap:clamp(18px,2.3vw,40px)}}
@@ -189,11 +195,13 @@ a{color:#42675b;text-underline-offset:4px}
 </style></head>
 <body>
 <header><div class="wrap bar">
-<button class="brand" data-nav="all" aria-label="回到图鉴首页"><svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><path fill="#dd572f" d="M2 26 20 35 38 26 38 31 20 40 2 31zM2 18 20 27 38 18 38 23 20 32 2 23zM2 10 20 1 38 10 20 19zM2 12 20 21 38 12 38 15 20 24 2 15z"/></svg>Prompt Atlas</button>
+<button class="brand" data-nav="all" aria-label="一词 · Prompt Atlas，回到首页"><svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><path fill="#dd572f" d="M2 26 20 35 38 26 38 31 20 40 2 31zM2 18 20 27 38 18 38 23 20 32 2 23zM2 10 20 1 38 10 20 19zM2 12 20 21 38 12 38 15 20 24 2 15z"/></svg>一词</button>
 <nav><button data-nav="all">词条图鉴</button><button data-nav="templates">组合示例</button><button data-nav="daily">每日上新</button></nav>
 <div class="tools"><label class="search"><i data-i="search"></i><input type="search" id="query" placeholder="搜术语，或说说想做什么" autocomplete="off" aria-label="搜索所有主题"><kbd>⌘ K</kbd></label><button data-nav="save" class="save"><i data-i="bookmark"></i><span>我的收藏</span><b id="nSave"></b></button></div>
 </div></header>
-<section class="hero"><canvas id="scape" aria-hidden="true"></canvas><div class="wrap lead"><div class="edition"><span></span> VISUAL FIELD GUIDE</div><h1>专业提示词图鉴</h1><div class="summary"><span>试试</span><button data-try="77" data-scene="0">把背景拍虚</button><button data-try="82" data-scene="1">只改衣服颜色</button><button data-try="63" data-scene="0">声音先出来</button></div></div></section>
+<section class="hero"><canvas id="scape" aria-hidden="true"></canvas><div class="wrap lead"><h1>一词 <span lang="en">· Prompt Atlas</span></h1>
+<p class="tagline">用自己的话，找到专业的说法。</p>
+<div class="summary"><span>试试</span><button data-try="77" data-scene="0">把背景拍虚</button><button data-try="82" data-scene="1">只改衣服颜色</button><button data-try="63" data-scene="0">声音先出来</button></div></div></section>
 <main class="wrap">
 <div id="gallery"><aside><div class="sideheading">专业目录</div><div id="cat"></div></aside>
 <section class="content"><div class="row" id="row"><h2 id="heading"></h2><span id="total"></span><button id="category" class="mobile">专业目录 <i data-i="down"></i></button>
@@ -201,7 +209,7 @@ a{color:#42675b;text-underline-offset:4px}
 <div id="intro"></div><div id="items"></div><div id="more"></div></section></div>
 
 </main>
-<footer class="wrap"><span>Prompt Atlas　 /　专业提示词图鉴</span><button id="up">回到顶部 ↑</button></footer>
+<footer class="wrap"><span>一词 · Prompt Atlas <span class="credit">新的一 出品</span></span><button id="up">回到顶部 ↑</button></footer>
 <dialog id="dialog" aria-labelledby="detailTitle"></dialog>
 
 <dialog id="filter" aria-label="选择主题"><button class="close small" aria-label="关闭" data-close><i data-i="close"></i></button><h2>专业目录</h2><div id="mcat"></div><button class="btn primary done" data-close>查看所选分类</button></dialog>

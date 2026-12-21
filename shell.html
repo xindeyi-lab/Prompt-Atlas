@@ -1,13 +1,19 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>专业提示词图鉴 · Prompt Atlas</title>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>一词 · Prompt Atlas</title>
+<meta name="description" content="用自己的话，找到专业的说法。用日常需求搜专业术语，看图解、对照不同场景，复制适合自己的提示词。">
+<meta name="author" content="新的一">
+<meta property="og:title" content="一词 · Prompt Atlas">
+<meta property="og:description" content="用自己的话，找到专业的说法。试着搜「把背景拍虚」，从图解里认识景深。">
 <meta name="color-scheme" content="light"><style>__STYLE__</style></head>
 <body>
 <header><div class="wrap bar">
-<button class="brand" data-nav="all" aria-label="回到图鉴首页"><svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><path fill="#dd572f" d="M2 26 20 35 38 26 38 31 20 40 2 31zM2 18 20 27 38 18 38 23 20 32 2 23zM2 10 20 1 38 10 20 19zM2 12 20 21 38 12 38 15 20 24 2 15z"/></svg>Prompt Atlas</button>
+<button class="brand" data-nav="all" aria-label="一词 · Prompt Atlas，回到首页"><svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><path fill="#dd572f" d="M2 26 20 35 38 26 38 31 20 40 2 31zM2 18 20 27 38 18 38 23 20 32 2 23zM2 10 20 1 38 10 20 19zM2 12 20 21 38 12 38 15 20 24 2 15z"/></svg>一词</button>
 <nav><button data-nav="all">词条图鉴</button><button data-nav="templates">组合示例</button><button data-nav="daily">每日上新</button></nav>
 <div class="tools"><label class="search"><i data-i="search"></i><input type="search" id="query" placeholder="搜术语，或说说想做什么" autocomplete="off" aria-label="搜索所有主题"><kbd>⌘ K</kbd></label><button data-nav="save" class="save"><i data-i="bookmark"></i><span>我的收藏</span><b id="nSave"></b></button></div>
 </div></header>
-<section class="hero"><canvas id="scape" aria-hidden="true"></canvas><div class="wrap lead"><div class="edition"><span></span> VISUAL FIELD GUIDE</div><h1>专业提示词图鉴</h1><div class="summary"><span>试试</span><button data-try="77" data-scene="0">把背景拍虚</button><button data-try="82" data-scene="1">只改衣服颜色</button><button data-try="63" data-scene="0">声音先出来</button></div></div></section>
+<section class="hero"><canvas id="scape" aria-hidden="true"></canvas><div class="wrap lead"><h1>一词 <span lang="en">· Prompt Atlas</span></h1>
+<p class="tagline">用自己的话，找到专业的说法。</p>
+<div class="summary"><span>试试</span><button data-try="77" data-scene="0">把背景拍虚</button><button data-try="82" data-scene="1">只改衣服颜色</button><button data-try="63" data-scene="0">声音先出来</button></div></div></section>
 <main class="wrap">
 <div id="gallery"><aside><div class="sideheading">专业目录</div><div id="cat"></div></aside>
 <section class="content"><div class="row" id="row"><h2 id="heading"></h2><span id="total"></span><button id="category" class="mobile">专业目录 <i data-i="down"></i></button>
@@ -15,7 +21,7 @@
 <div id="intro"></div><div id="items"></div><div id="more"></div></section></div>
 
 </main>
-<footer class="wrap"><span>Prompt Atlas　 /　专业提示词图鉴</span><button id="up">回到顶部 ↑</button></footer>
+<footer class="wrap"><span>一词 · Prompt Atlas <span class="credit">新的一 出品</span></span><button id="up">回到顶部 ↑</button></footer>
 <dialog id="dialog" aria-labelledby="detailTitle"></dialog>
 
 <dialog id="filter" aria-label="选择主题"><button class="close small" aria-label="关闭" data-close><i data-i="close"></i></button><h2>专业目录</h2><div id="mcat"></div><button class="btn primary done" data-close>查看所选分类</button></dialog>

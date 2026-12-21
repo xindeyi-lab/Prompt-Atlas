@@ -89,7 +89,8 @@ def load_atlas():
 
 
 def handbook(rows, templates, day):
-    md = ["# 专业提示词图鉴", f"{len(rows)} 个词条 · {len(templates)} 个组合示例 · {day}"]
+    md = ["# 一词 · Prompt Atlas", "用自己的话，找到专业的说法。",
+          f"新的一 出品 · {len(rows)} 个词条 · {len(templates)} 个组合示例 · {day}"]
     def lesson(d, heading):
         md.extend([heading, d["desc"]])
         if d["why"] != d["desc"]:

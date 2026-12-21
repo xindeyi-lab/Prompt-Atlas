@@ -1,10 +1,14 @@
-# Prompt Atlas · 专业提示词图鉴
+# 一词 · Prompt Atlas
 
-不知道该用哪个专业词？试着搜「把背景拍虚」「只改衣服颜色」或「声音先出来」。
+**用自己的话，找到专业的说法。**　·　新的一 出品
+
+「一词」是一份开源的专业提示词图鉴。想让露营椅清楚、后面的松林虚一点？搜「把背景拍虚」，就能找到「景深」。对照图解和例句，看看怎么向 AI 说明对焦在哪里、哪些地方要虚化。
+
+也可以试试「只改衣服颜色」和「声音先出来」，分别找到图片编辑里的「蒙版」和视频剪辑里的「声音先入」。
 
 [下载离线图鉴](https://github.com/babatuobao-bot/Prompt-Atlas/releases/latest/download/index.html)　·　[阅读手册](HANDBOOK.md)　·　[参与维护](CONTRIBUTING.md)
 
-![图鉴首页](preview.png)
+![一词 · Prompt Atlas 首页，展示日常用语搜索、专业目录和图解卡片](preview.png)
 
 ## 一张卡片学什么
 
@@ -16,7 +20,7 @@
 
 **效果示例**　3.5 秒时画面还在隧道里，浪声已经响起。第 4 秒海面出现，观众才看到声音的来处。
 
-打开词条还能切换到舞台场景，看同一手法怎样先让观众听到演员的台词。
+切换到「人物访谈」场景，画面停在空舞台，演员先开口。等她说到「我忘了第一句」，镜头才切到她的脸。
 
 ## 使用
 
@@ -25,7 +29,7 @@
 - 切换场景，对照两种说法。点击「复制提示词」只复制专业说法。点击「改写」可在当前卡片里改动文字。
 - 「组合示例」把多个术语放进同一项任务。「每日上新」按收录日期浏览。
 
-首发快照见 [Releases](https://github.com/babatuobao-bot/Prompt-Atlas/releases)。日更内容见 main 分支的 [index.html](index.html)，可在文件页点击 Download raw file 下载。每批新增 50 条，跨五个专业各抽测一条，测试证据单独保存在 [reviews](reviews/)。
+各版离线文件见 [Releases](https://github.com/babatuobao-bot/Prompt-Atlas/releases)。日更内容见 main 分支的 [index.html](index.html)，可在文件页点击 Download raw file 下载。每批新增 50 条，跨五个专业各抽测一条，测试证据单独保存在 [reviews](reviews/)。
 
 ## 构建
 

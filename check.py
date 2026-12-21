@@ -10,6 +10,10 @@ with sync_playwright() as pw:
     p.set_default_timeout(3500)
     p.goto(Path("stage.html").resolve().as_uri())
     assert not errors, errors
+    assert p.title() == "一词 · Prompt Atlas"
+    assert p.inner_text("h1") == p.title()
+    assert p.inner_text(".tagline") == "用自己的话，找到专业的说法。"
+    assert Path("stage.md").read_text(encoding="utf-8").startswith("# " + p.title() + "\n")
     p.screenshot(path="page.png")
     for w in (1360, 390):
         mobile = w == 390
