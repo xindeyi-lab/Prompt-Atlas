@@ -6,7 +6,7 @@
 
 也可以试试「只改衣服颜色」和「声音先出来」，分别找到图片编辑里的「蒙版」和视频剪辑里的「声音先入」。
 
-[下载离线图鉴](https://github.com/babatuobao-bot/Prompt-Atlas/releases/latest/download/index.html)　·　[阅读手册](HANDBOOK.md)　·　[参与维护](CONTRIBUTING.md)
+[在线使用](https://xindeyi-lab.github.io/Prompt-Atlas/)　·　[下载离线图鉴](https://github.com/xindeyi-lab/Prompt-Atlas/releases/latest/download/index.html)　·　[阅读手册](HANDBOOK.md)　·　[参与维护](CONTRIBUTING.md)
 
 ![一词 · Prompt Atlas 首页，展示日常用语搜索、专业目录和图解卡片](preview.png)
 
@@ -24,12 +24,14 @@
 
 ## 使用
 
-- 下载 `index.html`，用浏览器打开。页面离线运行，收藏存放在当前浏览器中。
+- 打开[在线图鉴](https://xindeyi-lab.github.io/Prompt-Atlas/)，也可以下载 `index.html` 在浏览器中离线使用。收藏保存在当前浏览器中。
 - 搜口语需求、中文术语或英文名称，也可以沿专业目录逐层展开。点卡片看图解，绿色高亮标出起作用的词。
 - 切换场景，对照两种说法。点击「复制提示词」只复制专业说法。点击「改写」可在当前卡片里改动文字。
 - 「组合示例」把多个术语放进同一项任务。「每日上新」按收录日期浏览。
 
-各版离线文件见 [Releases](https://github.com/babatuobao-bot/Prompt-Atlas/releases)。日更内容见 main 分支的 [index.html](index.html)，可在文件页点击 Download raw file 下载。每批新增 50 条，跨五个专业各抽测一条，测试证据单独保存在 [reviews](reviews/)。
+在线图鉴随 main 分支更新。每批新增 50 条，跨五个专业各抽测一条，测试记录见 [reviews](reviews/)。
+
+要离线查看最新内容，打开 [index.html](index.html) 并点击「Download raw file」。各版离线文件见 [Releases](https://github.com/xindeyi-lab/Prompt-Atlas/releases)。
 
 ## 构建
 

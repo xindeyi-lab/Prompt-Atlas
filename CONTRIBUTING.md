@@ -24,3 +24,5 @@
 ## 提交
 
 执行 `python3 build.py --check`。验证离线网页、手册、专业词高亮、日常与专业用语的对应关系。核对文件差异。日更只提交本批数据、核验记录、`index.html` 和 `HANDBOOK.md`。
+
+推送到 `main` 后，GitHub Pages 会自动发布根目录的 `index.html`。部署完成后，打开[在线图鉴](https://xindeyi-lab.github.io/Prompt-Atlas/)，在「每日上新」核对当日批次。
