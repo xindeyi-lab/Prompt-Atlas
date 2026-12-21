@@ -1,4 +1,5 @@
 function extraFig(d){
+ if(d.edition)return editionDiagram(d)
  let n=d.id-201, labels=d.flow
  if(n<10){
  let phase=[0,1,2,3,4,5,6,7,1,4][n],r=57,v=Math.cos(phase*Math.PI/4),a=phase<=4?1:0

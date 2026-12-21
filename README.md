@@ -8,6 +8,8 @@
 
 [在线使用](https://xindeyi-lab.github.io/Prompt-Atlas/)　·　[下载离线图鉴](https://github.com/xindeyi-lab/Prompt-Atlas/releases/latest/download/index.html)　·　[阅读手册](HANDBOOK.md)　·　[参与维护](CONTRIBUTING.md)
 
+**v1.2 新增 500 条**　点「新增 500」浏览 16 个专业中的 1,000 组用词对照。试试搜「按颜色选择」「自动闪避」或「删减诗」。这一版共收录 673 个词条和 13 个组合示例。
+
 ![一词 · Prompt Atlas 首页，展示日常用语搜索、专业目录和图解卡片](preview.png)
 
 ## 一张卡片学什么
@@ -29,7 +31,7 @@
 - 切换场景，对照两种说法。点击「复制提示词」只复制专业说法。点击「改写」可在当前卡片里改动文字。
 - 「组合示例」把多个术语放进同一项任务。「每日上新」按收录日期浏览。
 
-在线图鉴随 main 分支更新。每批新增 50 条，跨五个专业各抽测一条，测试记录见 [reviews](reviews/)。
+在线图鉴随 main 分支更新。日更每批 50 条，跨五个专业各抽测一条。这次另收录的 [500 条专题词卡](collections/2026-12-21/) 独立于日更，抽测了 [50 条文字指令](reviews/collection-2026-12-21.json)。创作软件类抽测的是操作方案。图解用于说明概念，实际输出会随素材和工具而变。
 
 要离线查看最新内容，打开 [index.html](index.html) 并点击「Download raw file」。各版离线文件见 [Releases](https://github.com/xindeyi-lab/Prompt-Atlas/releases)。
 

@@ -15,6 +15,10 @@ with sync_playwright() as pw:
     assert p.inner_text(".tagline") == "用自己的话，找到专业的说法。"
     assert Path("stage.md").read_text(encoding="utf-8").startswith("# " + p.title() + "\n")
     p.screenshot(path="page.png")
+    assert p.inner_text("#total") == str(p.evaluate("all.length"))
+    for width in (360, 390, 720, 768, 875, 990, 1180, 1360):
+        p.set_viewport_size({"width": width, "height": 860})
+        assert p.evaluate("document.body.scrollWidth <= innerWidth"), width
     for w in (1360, 390):
         mobile = w == 390
         p.set_viewport_size({"width": w, "height": 860})
@@ -54,6 +58,24 @@ with sync_playwright() as pw:
         p.click("#copyPrompt")
         p.wait_for_function("document.getElementById('status').textContent.includes('已复制')")
         p.click("#dialog [data-close]")
+        p.click('[data-nav="edition"]')
+        assert p.inner_text("#total") == "500"
+        p.click("#next")
+        assert p.locator("#items .card").count() == 36
+        for phrase in ("饼图", "反向引用", "圆周长", "按颜色选择", "第一人称叙事", "交叉轴对齐", "数值格式化"):
+            p.fill("#query", phrase)
+            assert p.evaluate("rows[0]?.cn") == phrase, phrase
+        p.keyboard.press("Enter")
+        assert "数值格式化" in p.inner_text("#detailTitle")
+        assert p.get_attribute("#dialog [data-fav]", "aria-pressed") == "false"
+        p.click("[data-v='1']")
+        p.click("#copyPrompt")
+        p.wait_for_function("document.getElementById('status').textContent.includes('已复制')")
+        p.click("#dialog [data-fav]")
+        p.keyboard.press("Escape")
+        p.click('[data-nav="save"]')
+        p.locator('[data-open="100257"] .pin').click()
+        assert p.locator('[data-open="100257"]').count() == 0
         p.click('[data-nav="daily"]')
         assert p.inner_text("#total") == "50"
         assert p.evaluate("document.body.scrollWidth<=innerWidth")
@@ -69,14 +91,17 @@ with sync_playwright() as pw:
         assert p.locator("#professional mark").count() == 1
         p.keyboard.press("Escape")
         p.click(".brand")
-        # Visit both variants. After launch, test the original corpus and newest batch.
+        # Visit every card and each paired example, including independent collections.
         print(w, p.evaluate("""()=>{
           let count=0
-          for(const d of new Set([...all.slice(0,173),...all.slice(-50),...templates])){
+          for(const d of catalog){
             openCard(d.id)
             if(!dlg.querySelector('svg title')||dlg.scrollWidth>dlg.clientWidth+1) throw Error(d.cn)
+            if(d.edition && (!dlg.querySelector('.figure svg > :not(defs,title)') ||
+               (d.topic==='design' && !designDiagram(d))))throw Error('Missing diagram: '+d.cn)
             for(let n=0;n<d.names.length;n++){
               switchPrompt(n)
+              if(dlg.scrollWidth>dlg.clientWidth+1)throw Error('Overflow: '+d.cn)
               const expected=d[n?'ex':'p']
               if($('professional').textContent!==expected || $('prompt').value!==expected ||
                  $('plain').textContent!==d.plain[n] || $('result').textContent!==d.results[n] ||

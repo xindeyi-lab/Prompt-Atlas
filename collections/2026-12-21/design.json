@@ -1,0 +1,4102 @@
+[
+  {
+    "cn": "盒模型尺寸计算",
+    "en": "box-sizing",
+    "path": [
+      "网页前端",
+      "页面布局",
+      "盒子尺寸"
+    ],
+    "alias": "盒模型",
+    "label": "MDN · CSS box-sizing",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-sizing",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "标注宽度",
+      "计入边框",
+      "核对净宽"
+    ],
+    "desc": "决定标注的宽高只算内容，还是连内边距和边框一起算。",
+    "why": "先量设计稿的边线。若标的是两侧外沿间距，就令边框和留白向内占位，避免并排时挤掉最后一列。",
+    "names": [
+      "商品卡",
+      "画框"
+    ],
+    "plain": [
+      "卡片两边加点空白但别变宽。",
+      "图片得放得下整张，边框加在外面。"
+    ],
+    "p": "用 box-sizing 设置商品卡。总宽240px，无边框，左右各留12px，算出内容宽度，写出对应的 CSS 声明。",
+    "ex": "帮我调整画框的样式。内容宽180px，四周加2px实线，算外宽，请给出 CSS 的 box-sizing 取值和效果。",
+    "results": [
+      "box-sizing:border-box; width:240px; padding:0 12px; 内容宽216px。",
+      "box-sizing:content-box; width:180px; border:2px solid; 外宽184px。"
+    ],
+    "intent": "卡片两边加点空白但别变宽",
+    "key": [
+      "box-sizing",
+      "box-sizing"
+    ],
+    "id": 100101,
+    "ch": 2
+  },
+  {
+    "cn": "最大宽度",
+    "en": "max-width",
+    "path": [
+      "网页前端",
+      "页面布局",
+      "盒子尺寸"
+    ],
+    "alias": "宽度上限",
+    "label": "MDN · CSS max-width",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/max-width",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "测量容器",
+      "设定上限",
+      "窄屏收缩"
+    ],
+    "desc": "给元素划一条宽度上限，空间不足时仍允许它变窄。",
+    "why": "宽屏正文太长容易串行。用字体大小的倍数限定行宽，字号变化时每行容纳的字数也较稳定。",
+    "names": [
+      "专栏",
+      "插图"
+    ],
+    "plain": [
+      "正文在大屏上别铺太宽。",
+      "小图按原尺寸显示，大图缩到栏内。"
+    ],
+    "p": "为专栏写一条 max-width 样式。横排正文最多约36个全角字宽，说明会看到什么。",
+    "ex": "用 CSS 的 max-width 调整插图。让无边框图片最多与父栏等宽，保持原比例，说明取值。",
+    "results": [
+      "max-width: 36em，字号16px时上限576px。",
+      "max-width: 100%; height:auto; 900px宽的图在600px栏内缩到600px。"
+    ],
+    "intent": "正文在大屏上别铺太宽",
+    "key": [
+      "max-width",
+      "max-width"
+    ],
+    "id": 100102,
+    "ch": 2
+  },
+  {
+    "cn": "最小高度",
+    "en": "min-height",
+    "path": [
+      "网页前端",
+      "页面布局",
+      "盒子尺寸"
+    ],
+    "alias": "高度下限",
+    "label": "MDN · CSS min-height",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/min-height",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "设定底线",
+      "短文占位",
+      "长文撑开"
+    ],
+    "desc": "给短内容留出稳定的占位，内容增加时允许盒子继续长高。",
+    "why": "固定高度容易让翻译后的长句溢出。把目标高度设成下限并保持高度自动，给换行留余地。",
+    "names": [
+      "评价卡",
+      "欢迎页"
+    ],
+    "plain": [
+      "只有一句评价时也别太矮。",
+      "欢迎页至少铺满一屏。"
+    ],
+    "p": "帮我调整评价卡的样式。内容区至少120px高，文字多时自然增高，请给出 CSS 的 min-height 取值和效果。",
+    "ex": "给欢迎页设置 min-height。主区域最少占满动态视口高度，允许后续内容往下排，写出 CSS 和预期效果。",
+    "results": [
+      "min-height: 120px，一行评价也占120px高的内容区。",
+      "min-height: 100dvh，手机浏览器工具栏变化时高度下限也跟着变。"
+    ],
+    "intent": "只有一句评价时也别太矮",
+    "key": [
+      "min-height",
+      "min-height"
+    ],
+    "id": 100103,
+    "ch": 2
+  },
+  {
+    "cn": "内边距",
+    "en": "padding",
+    "path": [
+      "网页前端",
+      "页面布局",
+      "盒子尺寸"
+    ],
+    "alias": "内侧留白",
+    "label": "MDN · CSS padding",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/padding",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "定位边框",
+      "向内留白",
+      "放入内容"
+    ],
+    "desc": "在内容和边框之间留出空间，背景通常也会铺进这圈空白。",
+    "why": "两个值先上下后左右。四个值从顶部起顺时针读，特别适合给底部说明留出更大的空间。",
+    "names": [
+      "按钮",
+      "图注"
+    ],
+    "plain": [
+      "按钮左右松一点。",
+      "图片下面的字离下边远些。"
+    ],
+    "p": "用 CSS 的 padding 调整按钮。上下各8px，左右各18px，说明取值。",
+    "ex": "用 padding 设置图注。顶部6px，左右12px，底部20px，写出对应的 CSS 声明。",
+    "results": [
+      "padding: 8px 18px，横向留白共36px。",
+      "padding: 6px 12px 20px，左右共用中间值。"
+    ],
+    "intent": "按钮左右松一点",
+    "key": [
+      "padding",
+      "padding"
+    ],
+    "id": 100104,
+    "ch": 2
+  },
+  {
+    "cn": "行内轴外边距",
+    "en": "margin-inline",
+    "path": [
+      "网页前端",
+      "页面布局",
+      "盒子尺寸"
+    ],
+    "alias": "逻辑外边距",
+    "label": "MDN · CSS margin-inline",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/margin-inline",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "识别方向",
+      "设置起端",
+      "设置末端"
+    ],
+    "desc": "沿文字一行铺开的方向，在盒子外侧的起点和终点留空。",
+    "why": "横排阿拉伯语从右起笔。用起点和终点描述边距，同一份样式就能跟着阅读方向翻转。",
+    "names": [
+      "正文栏",
+      "引语"
+    ],
+    "plain": [
+      "文章比屏幕窄时放中间。",
+      "多语言引语开头空得多一些。"
+    ],
+    "p": "给正文栏设置 margin-inline。横排普通块已有固定宽度，均分左右余量，写出 CSS 和预期效果。",
+    "ex": "为引语写一条 margin-inline 样式。阅读起端留2em，末端留半个字宽，说明会看到什么。",
+    "results": [
+      "margin-inline: auto，在900px栏内放600px宽正文，两侧各余150px。",
+      "margin-inline: 2em .5em，从右往左读时右边留2em。"
+    ],
+    "intent": "文章比屏幕窄时放中间",
+    "key": [
+      "margin-inline",
+      "margin-inline"
+    ],
+    "id": 100105,
+    "ch": 2
+  },
+  {
+    "cn": "弹性主轴方向",
+    "en": "flex-direction",
+    "path": [
+      "网页前端",
+      "页面布局",
+      "弹性排列"
+    ],
+    "alias": "排列方向",
+    "label": "MDN · CSS flex-direction",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/flex-direction",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "确认书写",
+      "定主轴",
+      "排子项"
+    ],
+    "desc": "指定弹性容器的子项沿一行文字或沿段落堆叠方向排列。",
+    "why": "先定主轴再调对齐。横排页面里把一行改为一列，原来沿左右分配的空间就改到上下方向。",
+    "names": [
+      "工具栏",
+      "表单"
+    ],
+    "plain": [
+      "让按钮从左到右排一行。",
+      "把姓名和邮箱上下排。"
+    ],
+    "p": "用 flex-direction 设置工具栏。横排从左读的弹性栏，按文档顺序横向排，写出对应的 CSS 声明。",
+    "ex": "帮我调整表单的样式。横排页面的弹性表单沿块方向排列，请给出 CSS 的 flex-direction 取值和效果。",
+    "results": [
+      "flex-direction: row，第一项靠左，后续项向右排。",
+      "flex-direction: column，姓名在上，邮箱在下。"
+    ],
+    "intent": "让按钮从左到右排一行",
+    "key": [
+      "flex-direction",
+      "flex-direction"
+    ],
+    "id": 100106,
+    "ch": 9
+  },
+  {
+    "cn": "弹性换行",
+    "en": "flex-wrap",
+    "path": [
+      "网页前端",
+      "页面布局",
+      "弹性排列"
+    ],
+    "alias": "多行排列",
+    "label": "MDN · CSS flex-wrap",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/flex-wrap",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "量标签",
+      "累加宽度",
+      "超宽换行"
+    ],
+    "desc": "决定一排弹性子项放不下时，后续项目能否另起一行。",
+    "why": "先给每个标签合适的起始宽度。想让标签成组换行，在父容器上设置，和标签内的文字折行分开处理。",
+    "names": [
+      "标签栏",
+      "胶片栏"
+    ],
+    "plain": [
+      "标签多了就排到下一行。",
+      "缩略图横着滑，别掉下去。"
+    ],
+    "p": "为标签栏写一条 flex-wrap 样式。弹性栏宽300px，无间距，四项各90px，允许折行，说明会看到什么。",
+    "ex": "用 CSS 的 flex-wrap 调整胶片栏。横向弹性栏里的图片禁止收缩，保持单行并允许横滚，说明取值。",
+    "results": [
+      "flex-wrap: wrap，首行三项，第四项换行。",
+      "flex-wrap: nowrap; overflow-x:auto; 超出的缩略图可横向滑入。"
+    ],
+    "intent": "标签多了就排到下一行",
+    "key": [
+      "flex-wrap",
+      "flex-wrap"
+    ],
+    "id": 100107,
+    "ch": 9
+  },
+  {
+    "cn": "弹性增长因子",
+    "en": "flex-grow",
+    "path": [
+      "网页前端",
+      "页面布局",
+      "弹性排列"
+    ],
+    "alias": "剩余空间分配",
+    "label": "MDN · CSS flex-grow",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/flex-grow",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "扣起始值",
+      "分配余量",
+      "加回原宽"
+    ],
+    "desc": "按权重把弹性容器主轴上多出来的空间分给各项。",
+    "why": "比例只作用于剩余量。先扣掉各项起始尺寸和间隔，再按权重分，最后把增量加回去。",
+    "names": [
+      "搜索框",
+      "双栏"
+    ],
+    "plain": [
+      "有空位就把搜索框拉宽。",
+      "两栏都加宽，右边多加一点。"
+    ],
+    "p": "帮我调整搜索框的样式。横向弹性栏中只有搜索框能长，原宽180px，余80px，无上限，请给出 CSS 的 flex-grow 取值和效果。",
+    "ex": "给双栏设置 flex-grow。弹性双栏起始各100px，无上限，余90px按一比二分配，写出 CSS 和预期效果。",
+    "results": [
+      "flex-grow: 1，搜索框独占80px，变为260px。",
+      "左栏 flex-grow:1，右栏 flex-grow:2，最终宽130px和160px。"
+    ],
+    "intent": "有空位就把搜索框拉宽",
+    "key": [
+      "flex-grow",
+      "flex-grow"
+    ],
+    "id": 100108,
+    "ch": 9
+  },
+  {
+    "cn": "弹性收缩因子",
+    "en": "flex-shrink",
+    "path": [
+      "网页前端",
+      "页面布局",
+      "弹性排列"
+    ],
+    "alias": "压缩权重",
+    "label": "MDN · CSS flex-shrink",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/flex-shrink",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "计算缺口",
+      "加权分摊",
+      "检查下限"
+    ],
+    "desc": "空间不足时，结合起始尺寸和权重分摊需要缩掉的长度。",
+    "why": "同样的权重下，原来较宽的一项通常让出更多空间。先查最小宽度，它可能阻止继续收缩。",
+    "names": [
+      "头像",
+      "双图"
+    ],
+    "plain": [
+      "名字再长也别压扁头像。",
+      "两张图按原比例一起缩。"
+    ],
+    "p": "用 CSS 的 flex-shrink 调整头像。横向弹性行中锁住40px宽头像的收缩量，说明取值。",
+    "ex": "用 flex-shrink 设置双图。弹性项基准宽200和100px，最小宽均为0，缺60px，同权收缩，写出对应的 CSS 声明。",
+    "results": [
+      "flex-shrink: 0，头像保持40px，其他项承担不足的空间。",
+      "flex-shrink: 1，分别减40和20px，余160和80px。"
+    ],
+    "intent": "名字再长也别压扁头像",
+    "key": [
+      "flex-shrink",
+      "flex-shrink"
+    ],
+    "id": 100109,
+    "ch": 9
+  },
+  {
+    "cn": "弹性基准尺寸",
+    "en": "flex-basis",
+    "path": [
+      "网页前端",
+      "页面布局",
+      "弹性排列"
+    ],
+    "alias": "起始宽度",
+    "label": "MDN · CSS flex-basis",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/flex-basis",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "选主轴",
+      "给起点",
+      "调整尺寸"
+    ],
+    "desc": "在弹性布局分配剩余空间之前，先确定子项沿主轴的起始尺寸。",
+    "why": "横向布局里，明确的基准值通常优先于宽度。若最后尺寸不同，再查增长、收缩和最小尺寸。",
+    "names": [
+      "侧栏",
+      "卡片"
+    ],
+    "plain": [
+      "目录先留出一段宽度再分剩下的。",
+      "手机上一行先按两张算。"
+    ],
+    "p": "给侧栏设置 flex-basis。横向弹性栏，目录以14个字号宽为分配起点，写出 CSS 和预期效果。",
+    "ex": "为卡片写一条 flex-basis 样式。宽360px的横向弹性栏无间隔无边距，每张占一半为基准，说明会看到什么。",
+    "results": [
+      "flex-basis: 14em，字号16px时从224px起算。",
+      "flex-basis: 50%，每张起始宽180px。"
+    ],
+    "intent": "目录先留出一段宽度再分剩下的",
+    "key": [
+      "flex-basis",
+      "flex-basis"
+    ],
+    "id": 100110,
+    "ch": 9
+  },
+  {
+    "cn": "主轴对齐",
+    "en": "justify-content",
+    "path": [
+      "网页前端",
+      "页面布局",
+      "对齐与间隔"
+    ],
+    "alias": "主轴分布",
+    "label": "MDN · CSS justify-content",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/justify-content",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "合计项宽",
+      "找出余量",
+      "分到空隙"
+    ],
+    "desc": "控制一行弹性项分完宽度后，剩余空间放在哪里。",
+    "why": "在子项都能增长的行里，空位可能已经用完。想让两端贴边，先看中间有没有可分配的余量。",
+    "names": [
+      "导航栏",
+      "页码"
+    ],
+    "plain": [
+      "两头贴边中间匀开。",
+      "页码和左右留白都匀开。"
+    ],
+    "p": "用 justify-content 设置导航栏。横向弹性行三项共余60px，全分给项间，写出对应的 CSS 声明。",
+    "ex": "帮我调整页码的样式。弹性行三个页码余80px，连两端共分四份，请给出 CSS 的 justify-content 取值和效果。",
+    "results": [
+      "justify-content: space-between，两道缝各30px。",
+      "justify-content: space-evenly，四处各20px。"
+    ],
+    "intent": "两头贴边中间匀开",
+    "key": [
+      "justify-content",
+      "justify-content"
+    ],
+    "id": 100111,
+    "ch": 4
+  },
+  {
+    "cn": "交叉轴对齐",
+    "en": "align-items",
+    "path": [
+      "网页前端",
+      "页面布局",
+      "对齐与间隔"
+    ],
+    "alias": "整行对齐",
+    "label": "MDN · CSS align-items",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/align-items",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "辨认主轴",
+      "找垂直轴",
+      "对齐子项"
+    ],
+    "desc": "为一组弹性子项统一规定垂直于主轴的对齐方式。",
+    "why": "图标配正文适合对准中心。大小不同的数字和单位并排时，改看字脚落在哪条基线上。",
+    "names": [
+      "工具行",
+      "温度牌"
+    ],
+    "plain": [
+      "让图标和文字一样高低。",
+      "小单位和大数字底下对齐。"
+    ],
+    "p": "为工具行写一条 align-items 样式。横向弹性行里把图标和文字的中心排平，说明会看到什么。",
+    "ex": "用 CSS 的 align-items 调整温度牌。横向弹性行中数字与单位按文字基线对齐，说明取值。",
+    "results": [
+      "align-items: center，24px和16px高的盒子顶边差4px。",
+      "align-items: baseline，28和℃的基线落在同一高度。"
+    ],
+    "intent": "让图标和文字一样高低",
+    "key": [
+      "align-items",
+      "align-items"
+    ],
+    "id": 100112,
+    "ch": 4
+  },
+  {
+    "cn": "单项对齐",
+    "en": "align-self",
+    "path": [
+      "网页前端",
+      "页面布局",
+      "对齐与间隔"
+    ],
+    "alias": "个别对齐",
+    "label": "MDN · CSS align-self",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/align-self",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "观察整行",
+      "挑出例外",
+      "单独定位"
+    ],
+    "desc": "让某个子项单独选择对齐方式，覆盖父容器的统一安排。",
+    "why": "只改例外项就够了。若交叉轴方向有自动外边距，它会先吸收空位，影响对齐效果。",
+    "names": [
+      "角标",
+      "分隔线"
+    ],
+    "plain": [
+      "把这一排的小标签放顶部。",
+      "分隔线和最高的内容一样高。"
+    ],
+    "p": "帮我调整角标的样式。横排弹性行居中，仅让角标贴顶，请给出 CSS 的 align-self 取值和效果。",
+    "ex": "给分隔线设置 align-self。横向弹性行里只把高度自动的竖线拉满，写出 CSS 和预期效果。",
+    "results": [
+      "align-self: flex-start，其他项仍居中。",
+      "align-self: stretch，竖线随本行高度延长。"
+    ],
+    "intent": "把这一排的小标签放顶部",
+    "key": [
+      "align-self",
+      "align-self"
+    ],
+    "id": 100113,
+    "ch": 4
+  },
+  {
+    "cn": "布局间隙",
+    "en": "gap",
+    "path": [
+      "网页前端",
+      "页面布局",
+      "对齐与间隔"
+    ],
+    "alias": "行列间距",
+    "label": "MDN · CSS gap",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/gap",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "数间隔",
+      "扣缝宽",
+      "再分列"
+    ],
+    "desc": "在网格轨道或弹性项之间留缝，不给容器四周加边。",
+    "why": "网格用两个值时先行后列。三列只隔两道缝，算每列宽度时先把这两道空白扣掉。",
+    "names": [
+      "相册",
+      "清单"
+    ],
+    "plain": [
+      "照片横竖都空一点。",
+      "上下松些，左右紧些。"
+    ],
+    "p": "用 CSS 的 gap 调整相册。三列网格宽320px，列等分，横竖间隔10px，说明取值。",
+    "ex": "用 gap 设置清单。网格行间距16px，列间距6px，写出对应的 CSS 声明。",
+    "results": [
+      "gap: 10px，每列宽100px。",
+      "gap: 16px 6px，同一行相邻项只隔6px。"
+    ],
+    "intent": "照片横竖都空一点",
+    "key": [
+      "gap",
+      "gap"
+    ],
+    "id": 100114,
+    "ch": 4
+  },
+  {
+    "cn": "多行对齐",
+    "en": "align-content",
+    "path": [
+      "网页前端",
+      "页面布局",
+      "对齐与间隔"
+    ],
+    "alias": "行组分布",
+    "label": "MDN · CSS align-content",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/align-content",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "生成多行",
+      "测量余高",
+      "分配行距"
+    ],
+    "desc": "控制多行弹性布局的整组行如何分配交叉轴上的空位。",
+    "why": "先开启换行并留出额外高度。行与行相隔多远和每行内部是否居中，是两个独立选择。",
+    "names": [
+      "徽章墙",
+      "控制面板"
+    ],
+    "plain": [
+      "两排徽章一起上下居中。",
+      "上下两排分别贴边。"
+    ],
+    "p": "给徽章墙设置 align-content。横向换行弹性区两行共余80px，两端均分，写出 CSS 和预期效果。",
+    "ex": "为控制面板写一条 align-content 样式。横向换行弹性区，把60px余高留在两行之间，说明会看到什么。",
+    "results": [
+      "align-content: center，顶部和底部各余40px。",
+      "align-content: space-between，两行相隔60px。"
+    ],
+    "intent": "两排徽章一起上下居中",
+    "key": [
+      "align-content",
+      "align-content"
+    ],
+    "id": 100115,
+    "ch": 4
+  },
+  {
+    "cn": "网格列模板",
+    "en": "grid-template-columns",
+    "path": [
+      "网页前端",
+      "页面布局",
+      "网格轨道"
+    ],
+    "alias": "列宽配置",
+    "label": "MDN · CSS grid-template-columns",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-template-columns",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "扣固定列",
+      "算剩余",
+      "按份分列"
+    ],
+    "desc": "从左到右或沿行文方向，依次定义网格每列的宽度。",
+    "why": "先扣固定列和间隙，再按份数分余宽。长单词可能把列撑大，允许缩小的列可把最小宽度设为零。",
+    "names": [
+      "阅读页",
+      "图墙"
+    ],
+    "plain": [
+      "左侧目录固定，正文占剩余部分。",
+      "三列一样宽。"
+    ],
+    "p": "用 grid-template-columns 设置阅读页。网格宽760px，无缝，左栏200px，右栏可缩至零，写出对应的 CSS 声明。",
+    "ex": "帮我调整图墙的样式。宽600px的无缝网格分三列，最小列宽为零，请给出 CSS 的 grid-template-columns 取值和效果。",
+    "results": [
+      "grid-template-columns: 200px minmax(0,1fr)，右栏560px。",
+      "grid-template-columns: repeat(3,minmax(0,1fr))，每列200px。"
+    ],
+    "intent": "左侧目录固定，正文占剩余部分",
+    "key": [
+      "grid-template-columns",
+      "grid-template-columns"
+    ],
+    "id": 100116,
+    "ch": 8
+  },
+  {
+    "cn": "网格行模板",
+    "en": "grid-template-rows",
+    "path": [
+      "网页前端",
+      "页面布局",
+      "网格轨道"
+    ],
+    "alias": "行高配置",
+    "label": "MDN · CSS grid-template-rows",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-template-rows",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "定总高度",
+      "排固定行",
+      "留活动行"
+    ],
+    "desc": "依次给网格各行指定固定高度、内容高度或剩余份额。",
+    "why": "上下栏固定、中间可滚动时，外层要有确定高度，中间行的最小高度要能降到零。",
+    "names": [
+      "播放器",
+      "日程格"
+    ],
+    "plain": [
+      "控制键下面留个歌词区。",
+      "上午下午各占一半。"
+    ],
+    "p": "为播放器写一条 grid-template-rows 样式。网格高300px，首行60px，歌词行占余高，可缩至零，说明会看到什么。",
+    "ex": "用 CSS 的 grid-template-rows 调整日程格。无缝网格高480px，两行平分并允许收缩，说明取值。",
+    "results": [
+      "grid-template-rows: 60px minmax(0,1fr)，歌词区240px。",
+      "grid-template-rows: repeat(2,minmax(0,1fr))，每行240px。"
+    ],
+    "intent": "控制键下面留个歌词区",
+    "key": [
+      "grid-template-rows",
+      "grid-template-rows"
+    ],
+    "id": 100117,
+    "ch": 8
+  },
+  {
+    "cn": "网格跨列",
+    "en": "grid-column",
+    "path": [
+      "网页前端",
+      "页面布局",
+      "网格轨道"
+    ],
+    "alias": "列线定位",
+    "label": "MDN · CSS grid-column",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-column",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "数列线",
+      "定起点",
+      "选终点"
+    ],
+    "desc": "用起止列线或跨越的列数指定一个网格项的水平范围。",
+    "why": "三列有四条边线。终点填的是最后一格右侧的线号，用负一可指向显式网格的末线。",
+    "names": [
+      "通栏标题",
+      "专题图"
+    ],
+    "plain": [
+      "标题铺满所有列。",
+      "大图占右边两列。"
+    ],
+    "p": "帮我调整通栏标题的样式。从显式网格首列线跨到末列线，兼容列数变化，请给出 CSS 的 grid-column 取值和效果。",
+    "ex": "给专题图设置 grid-column。在三列横排网格从第2条线起占两列，写出 CSS 和预期效果。",
+    "results": [
+      "grid-column: 1 / -1，改成四列时仍然通栏。",
+      "grid-column: 2 / span 2，止于第4条线。"
+    ],
+    "intent": "标题铺满所有列",
+    "key": [
+      "grid-column",
+      "grid-column"
+    ],
+    "id": 100118,
+    "ch": 8
+  },
+  {
+    "cn": "网格跨行",
+    "en": "grid-row",
+    "path": [
+      "网页前端",
+      "页面布局",
+      "网格轨道"
+    ],
+    "alias": "行线定位",
+    "label": "MDN · CSS grid-row",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-row",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "选择起行",
+      "跨过行缝",
+      "量总高度"
+    ],
+    "desc": "指定横排网格项由哪条行线开始，向下占几行。",
+    "why": "纵向跨越时，中间行间距也算进网格区域。计算海报高度要把经过的缝都算上。",
+    "names": [
+      "海报",
+      "日历"
+    ],
+    "plain": [
+      "海报和两行简介一样高。",
+      "课程从第二格连排三格。"
+    ],
+    "p": "用 CSS 的 grid-row 调整海报。从首行起占两行，每行100px，间隙12px，说明取值。",
+    "ex": "用 grid-row 设置日历。横排日历从第2条行线起跨三行，写出对应的 CSS 声明。",
+    "results": [
+      "grid-row: 1 / 3，区域高212px。",
+      "grid-row: 2 / span 3，占第2至第4行。"
+    ],
+    "intent": "海报和两行简介一样高",
+    "key": [
+      "grid-row",
+      "grid-row"
+    ],
+    "id": 100119,
+    "ch": 8
+  },
+  {
+    "cn": "网格自动放置",
+    "en": "grid-auto-flow",
+    "path": [
+      "网页前端",
+      "页面布局",
+      "网格轨道"
+    ],
+    "alias": "自动排格",
+    "label": "MDN · CSS grid-auto-flow",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-auto-flow",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "定行列",
+      "填空格",
+      "加新轨道"
+    ],
+    "desc": "决定没有指定格子的项目按行还是按列依次填入。",
+    "why": "先看哪个方向的格数固定。固定列数适合逐行填，固定行数适合向旁边加列。",
+    "names": [
+      "书架",
+      "名单"
+    ],
+    "plain": [
+      "一本本横着排满再往下。",
+      "先竖着读完三个人再换列。"
+    ],
+    "p": "给书架设置 grid-auto-flow。三列空网格按行安放七本单格书，写出 CSS 和预期效果。",
+    "ex": "为名单写一条 grid-auto-flow 样式。三行空网格按列放四名单格成员，说明会看到什么。",
+    "results": [
+      "grid-auto-flow: row，第七本在第三行第一列。",
+      "grid-auto-flow: column，第四名在第二列第一行。"
+    ],
+    "intent": "一本本横着排满再往下",
+    "key": [
+      "grid-auto-flow",
+      "grid-auto-flow"
+    ],
+    "id": 100120,
+    "ch": 8
+  },
+  {
+    "cn": "定位方式",
+    "en": "position",
+    "path": [
+      "网页前端",
+      "界面交互",
+      "位置与指针"
+    ],
+    "alias": "元素定位",
+    "label": "MDN · CSS position",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/position",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "寻找参照",
+      "设定模式",
+      "添加偏移"
+    ],
+    "desc": "决定元素是否保留原来的位置，以及偏移量相对哪里计算。",
+    "why": "贴顶标题要有上边界，还得看最近哪个祖先在滚动。角标则先给所属卡片设定位参照。",
+    "names": [
+      "分组标题",
+      "消息角标"
+    ],
+    "plain": [
+      "翻通讯录时组名留在顶部。",
+      "未读数贴在卡片右上。"
+    ],
+    "p": "用 position 设置分组标题。在滚动名单内，组标题随本组滚动并吸在顶端，写出对应的 CSS 声明。",
+    "ex": "帮我调整消息角标的样式。父卡片已相对定位，角标脱离排版，距上和右各6px，请给出 CSS 的 position 取值和效果。",
+    "results": [
+      "position: sticky; top:0; 下一组上来时本组标题被推走。",
+      "position: absolute; top:6px; right:6px; 角标不挤正文。"
+    ],
+    "intent": "翻通讯录时组名留在顶部",
+    "key": [
+      "position",
+      "position"
+    ],
+    "id": 100121,
+    "ch": 5
+  },
+  {
+    "cn": "堆叠层级",
+    "en": "z-index",
+    "path": [
+      "网页前端",
+      "界面交互",
+      "位置与指针"
+    ],
+    "alias": "遮挡顺序",
+    "label": "MDN · CSS z-index",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/z-index",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "找共同层",
+      "对比数值",
+      "排前后"
+    ],
+    "desc": "在同一堆叠上下文中安排重叠元素谁盖住谁。",
+    "why": "先比较各自父层。在较低层里给子项写很大的数，也无法越过整个父层的边界。",
+    "names": [
+      "浮动菜单",
+      "水印"
+    ],
+    "plain": [
+      "下拉菜单盖住横幅。",
+      "文字放在装饰花纹前面。"
+    ],
+    "p": "为浮动菜单写一条 z-index 样式。同一堆叠上下文中两个定位元素，横幅层级2，菜单高一层，说明会看到什么。",
+    "ex": "用 CSS 的 z-index 调整水印。同层定位花纹为0，文字比它高一级，说明取值。",
+    "results": [
+      "z-index: 3，交叠处看到菜单。",
+      "z-index: 1，文字覆盖花纹。"
+    ],
+    "intent": "下拉菜单盖住横幅",
+    "key": [
+      "z-index",
+      "z-index"
+    ],
+    "id": 100122,
+    "ch": 5
+  },
+  {
+    "cn": "溢出处理",
+    "en": "overflow",
+    "path": [
+      "网页前端",
+      "界面交互",
+      "位置与指针"
+    ],
+    "alias": "超框处理",
+    "label": "MDN · CSS overflow",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/overflow",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "限定边界",
+      "判断超量",
+      "选择处理"
+    ],
+    "desc": "内容超过盒子边界时，决定显示、裁掉或允许滚动。",
+    "why": "只有尺寸受限才容易出现溢出。需要读完的长文适合滚动，纯装饰越界时可以直接裁掉。",
+    "names": [
+      "聊天记录",
+      "装饰圆"
+    ],
+    "plain": [
+      "消息太多就让里面能滑。",
+      "把卡片边界以外的圆藏掉。"
+    ],
+    "p": "帮我调整聊天记录的样式。限定高度的消息区只在需要时允许内部滚动，请给出 CSS 的 overflow 取值和效果。",
+    "ex": "给装饰圆设置 overflow。裁去越界部分，避免形成滚动容器，写出 CSS 和预期效果。",
+    "results": [
+      "overflow: auto，短消息区不会多出可滚动距离。",
+      "overflow: clip，圆在卡边被整齐截断。"
+    ],
+    "intent": "消息太多就让里面能滑",
+    "key": [
+      "overflow",
+      "overflow"
+    ],
+    "id": 100123,
+    "ch": 5
+  },
+  {
+    "cn": "手动调整尺寸",
+    "en": "resize",
+    "path": [
+      "网页前端",
+      "界面交互",
+      "位置与指针"
+    ],
+    "alias": "拖拽改大小",
+    "label": "MDN · CSS resize",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/resize",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "启用溢出",
+      "限定方向",
+      "设置上限"
+    ],
+    "desc": "让支持此功能的浏览器提供拖动手柄，允许用户调节盒子宽高。",
+    "why": "在内容可滚动的面板上指定允许拖动的轴，再加尺寸上限，防止挤占其余操作区。",
+    "names": [
+      "留言框",
+      "预览窗"
+    ],
+    "plain": [
+      "让留言框只能往下拉大。",
+      "让我自己拖宽代码预览。"
+    ],
+    "p": "用 CSS 的 resize 调整留言框。桌面浏览器中可滚动文本框只许调高度，说明取值。",
+    "ex": "用 resize 设置预览窗。允许可滚动面板横向调节，宽度不超600px，写出对应的 CSS 声明。",
+    "results": [
+      "resize: vertical，拖角时宽度保持不变。",
+      "resize: horizontal; max-width:600px; 高度保持不变。"
+    ],
+    "intent": "让留言框只能往下拉大",
+    "key": [
+      "resize",
+      "resize"
+    ],
+    "id": 100124,
+    "ch": 5
+  },
+  {
+    "cn": "指针形状",
+    "en": "cursor",
+    "path": [
+      "网页前端",
+      "界面交互",
+      "位置与指针"
+    ],
+    "alias": "鼠标光标",
+    "label": "MDN · CSS cursor",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/cursor",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "识别动作",
+      "选指针",
+      "切换状态"
+    ],
+    "desc": "用不同的鼠标形状提示当前区域支持哪种操作。",
+    "why": "指针只负责传达动作。拖动已经实现时，按下前后换两种手势，用户就能看出是否已抓住。",
+    "names": [
+      "拖动把手",
+      "列分隔条"
+    ],
+    "plain": [
+      "告诉我这里可以抓起来移。",
+      "让人看出这根线能左右拉。"
+    ],
+    "p": "给拖动把手设置 cursor。已支持拖拽，给按下前的把手配张开的手形，写出 CSS 和预期效果。",
+    "ex": "为列分隔条写一条 cursor 样式。给支持列宽调节的分隔条显示调列宽光标，说明会看到什么。",
+    "results": [
+      "cursor: grab，悬停时提示可抓取。",
+      "cursor: col-resize，指针提示横向调整。"
+    ],
+    "intent": "告诉我这里可以抓起来移",
+    "key": [
+      "cursor",
+      "cursor"
+    ],
+    "id": 100125,
+    "ch": 5
+  },
+  {
+    "cn": "滚动吸附模式",
+    "en": "scroll-snap-type",
+    "path": [
+      "网页前端",
+      "界面交互",
+      "滚动定位"
+    ],
+    "alias": "滑动停靠",
+    "label": "MDN · CSS scroll-snap-type",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/scroll-snap-type",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "选滚动轴",
+      "设强度",
+      "配停靠点"
+    ],
+    "desc": "在滚动容器上指定沿哪个轴、以多大强度吸附到停靠点。",
+    "why": "先在子项上标出停靠位置。整屏卡片适合强制停靠，长文则要让读者能在两章中间停留。",
+    "names": [
+      "相册",
+      "文集"
+    ],
+    "plain": [
+      "滑完总要对着一张照片。",
+      "快到章节开头才帮我对齐。"
+    ],
+    "p": "用 scroll-snap-type 设置相册。横向滚动，图片已有居中吸附点，要求强制吸附，写出对应的 CSS 声明。",
+    "ex": "帮我调整文集的样式。纵向滚动，章首已有吸附点，只在附近吸附，请给出 CSS 的 scroll-snap-type 取值和效果。",
+    "results": [
+      "scroll-snap-type: x mandatory，停在可达的照片吸附点。",
+      "scroll-snap-type: y proximity，远离章首时可自由停留。"
+    ],
+    "intent": "滑完总要对着一张照片",
+    "key": [
+      "scroll-snap-type",
+      "scroll-snap-type"
+    ],
+    "id": 100126,
+    "ch": 13
+  },
+  {
+    "cn": "滚动吸附对齐",
+    "en": "scroll-snap-align",
+    "path": [
+      "网页前端",
+      "界面交互",
+      "滚动定位"
+    ],
+    "alias": "停靠位置",
+    "label": "MDN · CSS scroll-snap-align",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/scroll-snap-align",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "找到子项",
+      "指定对齐",
+      "检查首尾"
+    ],
+    "desc": "在滚动内容上标出希望对准可视区域哪一处的位置。",
+    "why": "容器决定是否吸附，子项决定对齐哪条边。首尾项想居中还要预留足够的滚动距离。",
+    "names": [
+      "封面墙",
+      "周历"
+    ],
+    "plain": [
+      "每次停下让封面在正中。",
+      "每一周从左边开始。"
+    ],
+    "p": "为封面墙写一条 scroll-snap-align 样式。横向吸附栏内，中间的封面按中心停靠，说明会看到什么。",
+    "ex": "用 CSS 的 scroll-snap-align 调整周历。横排从左读的吸附日历，让每周卡片靠起点，说明取值。",
+    "results": [
+      "scroll-snap-align: center，封面中心与栏中心对齐。",
+      "scroll-snap-align: start，周卡左缘贴吸附区左侧。"
+    ],
+    "intent": "每次停下让封面在正中",
+    "key": [
+      "scroll-snap-align",
+      "scroll-snap-align"
+    ],
+    "id": 100127,
+    "ch": 13
+  },
+  {
+    "cn": "滚动区顶部预留",
+    "en": "scroll-padding-top",
+    "path": [
+      "网页前端",
+      "界面交互",
+      "滚动定位"
+    ],
+    "alias": "容器滚动内距",
+    "label": "MDN · CSS scroll-padding-top",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/scroll-padding-top",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "量遮挡",
+      "设容器",
+      "跳到标题"
+    ],
+    "desc": "在滚动容器顶部划出一段区域，给定位时需要避开的遮挡物留空。",
+    "why": "标题都被同一根工具栏挡住时，只在滚动容器上设置一次。普通浏览时页面不会多出这段空白。",
+    "names": [
+      "手册",
+      "侧窗"
+    ],
+    "plain": [
+      "目录跳转后别被顶栏挡住。",
+      "搜索结果跳转时露出首行。"
+    ],
+    "p": "帮我调整手册的样式。页面根滚动区避开64px固定栏，按起点定位，请给出 CSS 的 scroll-padding-top 取值和效果。",
+    "ex": "给侧窗设置 scroll-padding-top。滚动侧窗避开40px浮动搜索框，再留8px，写出 CSS 和预期效果。",
+    "results": [
+      "scroll-padding-top: 64px，空间足够时目标顶部距视口顶64px。",
+      "scroll-padding-top: 48px，结果起点在搜索框下方8px。"
+    ],
+    "intent": "目录跳转后别被顶栏挡住",
+    "key": [
+      "scroll-padding-top",
+      "scroll-padding-top"
+    ],
+    "id": 100128,
+    "ch": 13
+  },
+  {
+    "cn": "滚动目标顶距",
+    "en": "scroll-margin-top",
+    "path": [
+      "网页前端",
+      "界面交互",
+      "滚动定位"
+    ],
+    "alias": "锚点留白",
+    "label": "MDN · CSS scroll-margin-top",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/scroll-margin-top",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "定位目标",
+      "扩展上沿",
+      "留出空白"
+    ],
+    "desc": "在单个目标的上方扩展滚动定位区域，改变它停下时的位置。",
+    "why": "只想调整某个标题时，把距离写在目标上。若容器也有顶部预留，按起点跳转时两段会叠加。",
+    "names": [
+      "脚注",
+      "锚点"
+    ],
+    "plain": [
+      "跳到注释时上面空一行。",
+      "容器已让开顶栏，标题再往下点。"
+    ],
+    "p": "用 CSS 的 scroll-margin-top 调整脚注。按起点滚到脚注，容器无预留，顶部留24px，说明取值。",
+    "ex": "用 scroll-margin-top 设置锚点。容器顶部预留50px，按起点定位，目标再留10px，写出对应的 CSS 声明。",
+    "results": [
+      "scroll-margin-top: 24px，滚动空间足够时注释上方露出24px。",
+      "scroll-margin-top: 10px，可滚动范围内标题距顶共60px。"
+    ],
+    "intent": "跳到注释时上面空一行",
+    "key": [
+      "scroll-margin-top",
+      "scroll-margin-top"
+    ],
+    "id": 100129,
+    "ch": 13
+  },
+  {
+    "cn": "滚动链控制",
+    "en": "overscroll-behavior",
+    "path": [
+      "网页前端",
+      "界面交互",
+      "滚动定位"
+    ],
+    "alias": "滚动传递",
+    "label": "MDN · CSS overscroll-behavior",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/overscroll-behavior",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "滚动内层",
+      "抵达边缘",
+      "决定传递"
+    ],
+    "desc": "当内层滚到尽头时，控制滚动动作是否继续传给外层。",
+    "why": "弹窗里读完评论后，手指可能继续滑动。把限制写在真正滚动的那层，才有明确的边界。",
+    "names": [
+      "评论窗",
+      "图册"
+    ],
+    "plain": [
+      "刷到底别带着背后页面跑。",
+      "滑到头也别弹一下。"
+    ],
+    "p": "给评论窗设置 overscroll-behavior。滚动评论区阻断向外传递，允许本地边缘反馈，写出 CSS 和预期效果。",
+    "ex": "为图册写一条 overscroll-behavior 样式。滚动图册阻断传递，同时关闭默认越界反馈，说明会看到什么。",
+    "results": [
+      "overscroll-behavior: contain，到底后外页不接着滚。",
+      "overscroll-behavior: none，边界处不触发默认回弹。"
+    ],
+    "intent": "刷到底别带着背后页面跑",
+    "key": [
+      "overscroll-behavior",
+      "overscroll-behavior"
+    ],
+    "id": 100130,
+    "ch": 13
+  },
+  {
+    "cn": "边框圆角",
+    "en": "border-radius",
+    "path": [
+      "网页前端",
+      "视觉效果",
+      "边框与背景"
+    ],
+    "alias": "圆角半径",
+    "label": "MDN · CSS border-radius",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/border-radius",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "量边长",
+      "定半径",
+      "看直边"
+    ],
+    "desc": "给盒子各个外角指定水平和垂直方向的圆弧半径。",
+    "why": "正方形配百分之五十可画圆，长方形同样设置会画椭圆。要做胶囊，让半径等于高度的一半。",
+    "names": [
+      "头像",
+      "标签"
+    ],
+    "plain": [
+      "把方形底板变成圆。",
+      "标签两头做成半圆。"
+    ],
+    "p": "用 border-radius 设置头像。48px正方形底板，四角半径取边长一半，写出对应的 CSS 声明。",
+    "ex": "帮我调整标签的样式。100px宽32px高的标签，两端各做半圆，请给出 CSS 的 border-radius 取值和效果。",
+    "results": [
+      "border-radius: 50%，圆的直径48px。",
+      "border-radius: 16px，上边保留68px直线。"
+    ],
+    "intent": "把方形底板变成圆",
+    "key": [
+      "border-radius",
+      "border-radius"
+    ],
+    "id": 100131,
+    "ch": 7
+  },
+  {
+    "cn": "盒子阴影",
+    "en": "box-shadow",
+    "path": [
+      "网页前端",
+      "视觉效果",
+      "边框与背景"
+    ],
+    "alias": "框阴影",
+    "label": "MDN · CSS box-shadow",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-shadow",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "定光向",
+      "设偏移",
+      "调软硬"
+    ],
+    "desc": "沿盒子外形投影，可控制偏移、模糊程度和向外扩展的距离。",
+    "why": "前两个长度管左右和上下，第三个管模糊。想要硬边彩色底板，就把模糊值设为零。",
+    "names": [
+      "便签",
+      "浮窗"
+    ],
+    "plain": [
+      "右下角露出一层蓝色硬边。",
+      "让窗口轻轻浮起来。"
+    ],
+    "p": "为便签写一条 box-shadow 样式。向右4px、下移6px，蓝色无模糊投影，说明会看到什么。",
+    "ex": "用 CSS 的 box-shadow 调整浮窗。向下4px，模糊12px，黑色两成不透明，说明取值。",
+    "results": [
+      "box-shadow: 4px 6px 0 blue，右边露4px，底部露6px。",
+      "box-shadow: 0 4px 12px rgb(0 0 0 / 20%)，下方阴影更明显。"
+    ],
+    "intent": "右下角露出一层蓝色硬边",
+    "key": [
+      "box-shadow",
+      "box-shadow"
+    ],
+    "id": 100132,
+    "ch": 7
+  },
+  {
+    "cn": "轮廓偏移",
+    "en": "outline-offset",
+    "path": [
+      "网页前端",
+      "视觉效果",
+      "边框与背景"
+    ],
+    "alias": "外框距离",
+    "label": "MDN · CSS outline-offset",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/outline-offset",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "画轮廓",
+      "选择方向",
+      "分开边线"
+    ],
+    "desc": "设置轮廓线与边框的距离，正值向外，负值向内。",
+    "why": "先画轮廓再改偏移量。偏移区域能透出背景，而且轮廓的变化不会推开旁边的元素。",
+    "names": [
+      "选中色块",
+      "票根"
+    ],
+    "plain": [
+      "选中圈和色块隔开一点。",
+      "往票内收一道虚线。"
+    ],
+    "p": "帮我调整选中色块的样式。已有实线轮廓，在外侧留3px缝，请给出 CSS 的 outline-offset 取值和效果。",
+    "ex": "给票根设置 outline-offset。已有虚线轮廓，向内偏移6px，写出 CSS 和预期效果。",
+    "results": [
+      "outline-offset: 3px，边框与轮廓之间露出背景。",
+      "outline-offset: -6px，虚线落进票面。"
+    ],
+    "intent": "选中圈和色块隔开一点",
+    "key": [
+      "outline-offset",
+      "outline-offset"
+    ],
+    "id": 100133,
+    "ch": 7
+  },
+  {
+    "cn": "背景图尺寸",
+    "en": "background-size",
+    "path": [
+      "网页前端",
+      "视觉效果",
+      "边框与背景"
+    ],
+    "alias": "背景缩放",
+    "label": "MDN · CSS background-size",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/background-size",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "量容器",
+      "等比缩放",
+      "检查余边"
+    ],
+    "desc": "指定背景画在多大范围内，可以等比铺满也可以完整放入。",
+    "why": "比较图片和容器的宽高比。装饰图能裁边，带字图要完整，后者记得关掉重复平铺。",
+    "names": [
+      "横幅",
+      "徽标"
+    ],
+    "plain": [
+      "让风景铺满方块。",
+      "标志全部露出来。"
+    ],
+    "p": "用 CSS 的 background-size 调整横幅。2比1背景铺满200px方块，保持比例，说明取值。",
+    "ex": "用 background-size 设置徽标。2比1背景放进200px方块，完整显示一次，写出对应的 CSS 声明。",
+    "results": [
+      "background-size: cover，图铺成400×200px，横向共裁去200px。",
+      "background-size: contain; background-repeat:no-repeat; 图为200×100px。"
+    ],
+    "intent": "让风景铺满方块",
+    "key": [
+      "background-size",
+      "background-size"
+    ],
+    "id": 100134,
+    "ch": 7
+  },
+  {
+    "cn": "背景图定位",
+    "en": "background-position",
+    "path": [
+      "网页前端",
+      "视觉效果",
+      "边框与背景"
+    ],
+    "alias": "背景锚点",
+    "label": "MDN · CSS background-position",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/background-position",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "算尺寸差",
+      "选比例",
+      "定起点"
+    ],
+    "desc": "让背景图上的某个点与背景定位区的对应点相对齐。",
+    "why": "百分比作用在容器与图片的尺寸差上。例如容器宽300、图宽100，居中时左侧余100。",
+    "names": [
+      "印章",
+      "图案"
+    ],
+    "plain": [
+      "印章放在卡片右下角。",
+      "图案靠左一些。"
+    ],
+    "p": "给印章设置 background-position。非重复背景从右边退12px、底边退8px，写出 CSS 和预期效果。",
+    "ex": "为图案写一条 background-position 样式。非重复背景宽100px，定位区宽300px，横向取余量四分之一，垂直居中，说明会看到什么。",
+    "results": [
+      "background-position: right 12px bottom 8px，印章与两边均有空隙。",
+      "background-position: 25% center，图案左侧空50px。"
+    ],
+    "intent": "印章放在卡片右下角",
+    "key": [
+      "background-position",
+      "background-position"
+    ],
+    "id": 100135,
+    "ch": 7
+  },
+  {
+    "cn": "图像适配",
+    "en": "object-fit",
+    "path": [
+      "网页前端",
+      "视觉效果",
+      "图像与变换"
+    ],
+    "alias": "内容缩放",
+    "label": "MDN · CSS object-fit",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/object-fit",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "确定外框",
+      "选缩放法",
+      "检查边缘"
+    ],
+    "desc": "决定图片或视频在已设宽高的元素框里如何缩放。",
+    "why": "先固定元素框尺寸，再选缩放方式。铺满会裁切，完整放入会露出空白，这一步只改变框内内容。",
+    "names": [
+      "封面",
+      "课件"
+    ],
+    "plain": [
+      "把竖图塞满方框。",
+      "宽屏演示稿不要裁字。"
+    ],
+    "p": "用 object-fit 设置封面。宽高比一比二的图片填满120px方框，保持比例，写出对应的 CSS 声明。",
+    "ex": "帮我调整课件的样式。16比9视频完整放进320px方框，请给出 CSS 的 object-fit 取值和效果。",
+    "results": [
+      "object-fit: cover，图像变成120×240px，上下合计裁120px。",
+      "object-fit: contain，画面320×180px，上下合计余140px。"
+    ],
+    "intent": "把竖图塞满方框",
+    "key": [
+      "object-fit",
+      "object-fit"
+    ],
+    "id": 100136,
+    "ch": 11
+  },
+  {
+    "cn": "图像内容定位",
+    "en": "object-position",
+    "path": [
+      "网页前端",
+      "视觉效果",
+      "图像与变换"
+    ],
+    "alias": "裁切焦点",
+    "label": "MDN · CSS object-position",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/object-position",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "判断余量",
+      "选方向",
+      "对齐边缘"
+    ],
+    "desc": "指定图片或视频内容在自身盒子内偏向哪一边。",
+    "why": "当内容和框一样大时，改变位置看不出差异。先查哪一轴有溢出或空隙，再移动那一轴。",
+    "names": [
+      "头像",
+      "比赛画面"
+    ],
+    "plain": [
+      "头像上面的帽子要露出来。",
+      "留住右边的比分。"
+    ],
+    "p": "为头像写一条 object-position 样式。竖图等比铺满方框，水平居中并优先保留顶部，说明会看到什么。",
+    "ex": "用 CSS 的 object-position 调整比赛画面。横向视频等比铺满竖框，内容靠右且垂直居中，说明取值。",
+    "results": [
+      "object-position: center top，裁切集中在下方。",
+      "object-position: right center，左边超出的部分被裁。"
+    ],
+    "intent": "头像上面的帽子要露出来",
+    "key": [
+      "object-position",
+      "object-position"
+    ],
+    "id": 100137,
+    "ch": 11
+  },
+  {
+    "cn": "变换原点",
+    "en": "transform-origin",
+    "path": [
+      "网页前端",
+      "视觉效果",
+      "图像与变换"
+    ],
+    "alias": "旋转支点",
+    "label": "MDN · CSS transform-origin",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transform-origin",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "找轴心",
+      "标坐标",
+      "做变换"
+    ],
+    "desc": "设定网页元素旋转或缩放时保持原位的参照点。",
+    "why": "先找现实物体的轴心。时针的支点在根部，翻页的支点在书脊，换支点比追加平移更直接。",
+    "names": [
+      "表针",
+      "菜单"
+    ],
+    "plain": [
+      "让针绕底端转。",
+      "展开时从左上角长出来。"
+    ],
+    "p": "帮我调整表针的样式。竖直表针绕底边中点旋转，请给出 CSS 的 transform-origin 取值和效果。",
+    "ex": "给菜单设置 transform-origin。以菜单盒左上角为缩放起点，写出 CSS 和预期效果。",
+    "results": [
+      "transform-origin: 50% 100%，转动时针根不跑。",
+      "transform-origin: 0 0，缩放过程中左上角固定。"
+    ],
+    "intent": "让针绕底端转",
+    "key": [
+      "transform-origin",
+      "transform-origin"
+    ],
+    "id": 100138,
+    "ch": 11
+  },
+  {
+    "cn": "独立平移",
+    "en": "translate",
+    "path": [
+      "网页前端",
+      "视觉效果",
+      "图像与变换"
+    ],
+    "alias": "视觉位移",
+    "label": "MDN · CSS translate",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/translate",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "保留占位",
+      "定偏移",
+      "移动画面"
+    ],
+    "desc": "单独改变元素的显示位置，文档流里的原占位保持不变。",
+    "why": "百分比按自身参照框的宽高计算。把元素左上角先定位到目标中心，再各退半个自身尺寸即可居中。",
+    "names": [
+      "图标",
+      "浮签"
+    ],
+    "plain": [
+      "小箭头往上挪一点。",
+      "把标签中心压到地图点上。"
+    ],
+    "p": "用 CSS 的 translate 调整图标。块级箭头只向上移动3px，说明取值。",
+    "ex": "用 translate 设置浮签。80×24px标签左上角已对准点，两轴各退自身一半，写出对应的 CSS 声明。",
+    "results": [
+      "translate: 0 -3px，旁边文字不移动。",
+      "translate: -50% -50%，向左40px、向上12px。"
+    ],
+    "intent": "小箭头往上挪一点",
+    "key": [
+      "translate",
+      "translate"
+    ],
+    "id": 100139,
+    "ch": 11
+  },
+  {
+    "cn": "独立旋转",
+    "en": "rotate",
+    "path": [
+      "网页前端",
+      "视觉效果",
+      "图像与变换"
+    ],
+    "alias": "转角",
+    "label": "MDN · CSS rotate",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/rotate",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "认起向",
+      "选正负",
+      "设角度"
+    ],
+    "desc": "单独设置元素绕支点转动的角度，保留布局位置。",
+    "why": "先看图形起始朝向。默认从左往右的横排网页中，正角度顺时针，负角度反向。",
+    "names": [
+      "展开箭头",
+      "便笺"
+    ],
+    "plain": [
+      "右箭头变朝下。",
+      "让卡片左边略低。"
+    ],
+    "p": "给展开箭头设置 rotate。从左往右排版，右箭头绕中心顺时针转四分之一圈，写出 CSS 和预期效果。",
+    "ex": "为便笺写一条 rotate 样式。从左往右排版，卡片绕中心逆时针转五度，说明会看到什么。",
+    "results": [
+      "rotate: 90deg，箭头朝下。",
+      "rotate: -5deg，右上角抬高。"
+    ],
+    "intent": "右箭头变朝下",
+    "key": [
+      "rotate",
+      "rotate"
+    ],
+    "id": 100140,
+    "ch": 11
+  },
+  {
+    "cn": "过渡时长",
+    "en": "transition-duration",
+    "path": [
+      "网页前端",
+      "视觉效果",
+      "动效节奏"
+    ],
+    "alias": "变化耗时",
+    "label": "MDN · CSS transition-duration",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transition-duration",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "样式改变",
+      "开始过渡",
+      "到达新值"
+    ],
+    "desc": "指定样式从旧值逐步变化到新值需要的时间。",
+    "why": "先分清等待多久和移动多久。若透明度与位移要分开控制，时间列表按属性列表的顺序对应。",
+    "names": [
+      "按钮",
+      "抽屉"
+    ],
+    "plain": [
+      "底色很快变亮。",
+      "先显出来再滑到位。"
+    ],
+    "p": "用 transition-duration 设置按钮。背景色过渡用时0.15秒，写出对应的 CSS 声明。",
+    "ex": "帮我调整抽屉的样式。过渡属性依次为透明度和平移，同时开始，分别用时120和300毫秒，请给出 CSS 的 transition-duration 取值和效果。",
+    "results": [
+      "transition-duration: 150ms，开始后约0.15秒到达新颜色。",
+      "transition-duration: 120ms, 300ms，显现结束后还有180ms位移。"
+    ],
+    "intent": "底色很快变亮",
+    "key": [
+      "transition-duration",
+      "transition-duration"
+    ],
+    "id": 100141,
+    "ch": 10
+  },
+  {
+    "cn": "过渡延迟",
+    "en": "transition-delay",
+    "path": [
+      "网页前端",
+      "视觉效果",
+      "动效节奏"
+    ],
+    "alias": "启动等待",
+    "label": "MDN · CSS transition-delay",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transition-delay",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "触发变化",
+      "调整起点",
+      "进入过渡"
+    ],
+    "desc": "设定样式改变后等待多久才开始过渡，也能跳过开头的一段。",
+    "why": "正数让画面先停在原处。负数让动画像已播放了一段，可用来错开重复元素的起步位置。",
+    "names": [
+      "提示框",
+      "进度条"
+    ],
+    "plain": [
+      "鼠标停一会儿才显示。",
+      "一开始就走到一半。"
+    ],
+    "p": "为提示框写一条 transition-delay 样式。悬停等待半秒再开始淡入，说明会看到什么。",
+    "ex": "用 CSS 的 transition-delay 调整进度条。一秒线性过渡从已过半秒的状态开始，说明取值。",
+    "results": [
+      "transition-delay: 500ms，前半秒保持原样。",
+      "transition-delay: -500ms，首次呈现约在中点，余半秒结束。"
+    ],
+    "intent": "鼠标停一会儿才显示",
+    "key": [
+      "transition-delay",
+      "transition-delay"
+    ],
+    "id": 100142,
+    "ch": 10
+  },
+  {
+    "cn": "过渡时间函数",
+    "en": "transition-timing-function",
+    "path": [
+      "网页前端",
+      "视觉效果",
+      "动效节奏"
+    ],
+    "alias": "缓动曲线",
+    "label": "MDN · CSS transition-timing-function",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transition-timing-function",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "固定总时长",
+      "分配进度",
+      "观察收尾"
+    ],
+    "desc": "规定一次过渡中，各时刻应完成起点到终点的多少变化。",
+    "why": "从起步和收尾来挑曲线。匀速条应按时间等量推进，滑入面板则可先快后慢地停下。",
+    "names": [
+      "计时条",
+      "侧栏"
+    ],
+    "plain": [
+      "每秒走一样远。",
+      "刚滑进来快一些，最后轻轻停住。"
+    ],
+    "p": "帮我调整计时条的样式。4秒内平移200px，按时间匀速，请给出 CSS 的 transition-timing-function 取值和效果。",
+    "ex": "给侧栏设置 transition-timing-function。滑入全程300毫秒，连续减速收尾，写出 CSS 和预期效果。",
+    "results": [
+      "transition-timing-function: linear，每秒50px。",
+      "transition-timing-function: ease-out，前半程走过的距离比后半程长。"
+    ],
+    "intent": "每秒走一样远",
+    "key": [
+      "transition-timing-function",
+      "transition-timing-function"
+    ],
+    "id": 100143,
+    "ch": 10
+  },
+  {
+    "cn": "动画播放方向",
+    "en": "animation-direction",
+    "path": [
+      "网页前端",
+      "视觉效果",
+      "动效节奏"
+    ],
+    "alias": "关键帧方向",
+    "label": "MDN · CSS animation-direction",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/animation-direction",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "列关键帧",
+      "决定首轮",
+      "安排次轮"
+    ],
+    "desc": "指定每轮动画沿关键帧正放、倒放，还是来回交替。",
+    "why": "来回一个周期含两轮。若设计要求两秒完成一次往返，每轮就设一秒，再开启交替方向。",
+    "names": [
+      "呼吸灯",
+      "进场卡"
+    ],
+    "plain": [
+      "灯先亮再暗。",
+      "复用进场动作让它退场。"
+    ],
+    "p": "用 CSS 的 animation-direction 调整呼吸灯。从暗到亮的关键帧，每轮1秒，重复两轮，先正放后倒放，说明取值。",
+    "ex": "用 animation-direction 设置进场卡。把由画外进入的关键帧从尾到头播一轮，写出对应的 CSS 声明。",
+    "results": [
+      "animation-direction: alternate，第一秒到最亮，第二秒末回暗。",
+      "animation-direction: reverse，从到位状态退回画外。"
+    ],
+    "intent": "灯先亮再暗",
+    "key": [
+      "animation-direction",
+      "animation-direction"
+    ],
+    "id": 100144,
+    "ch": 10
+  },
+  {
+    "cn": "动画迭代次数",
+    "en": "animation-iteration-count",
+    "path": [
+      "网页前端",
+      "视觉效果",
+      "动效节奏"
+    ],
+    "alias": "播放轮数",
+    "label": "MDN · CSS animation-iteration-count",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/animation-iteration-count",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "量单轮",
+      "定次数",
+      "算耗时"
+    ],
+    "desc": "控制一段关键帧动画要重复几轮，可指定不足一整轮的尾段。",
+    "why": "先算单轮时长再乘轮数。若要保留最后画面，还要单独决定动画结束后是否保留末态。",
+    "names": [
+      "提醒点",
+      "转盘"
+    ],
+    "plain": [
+      "闪三下就停。",
+      "转两圈半。"
+    ],
+    "p": "给提醒点设置 animation-iteration-count。每轮闪一次，用时400毫秒，共三轮，无延迟，写出 CSS 和预期效果。",
+    "ex": "为转盘写一条 animation-iteration-count 样式。每轮正向匀速一圈，用时2秒，播放两轮半，说明会看到什么。",
+    "results": [
+      "animation-iteration-count: 3，总用时1.2秒。",
+      "animation-iteration-count: 2.5，5秒时最后一帧转过半圈。"
+    ],
+    "intent": "闪三下就停",
+    "key": [
+      "animation-iteration-count",
+      "animation-iteration-count"
+    ],
+    "id": 100145,
+    "ch": 10
+  },
+  {
+    "cn": "字重",
+    "en": "font-weight",
+    "path": [
+      "网页排版",
+      "字体选择",
+      "字形变化"
+    ],
+    "alias": "笔画粗细",
+    "label": "MDN · CSS font-weight",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-weight",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "查字体",
+      "定层次",
+      "选粗细"
+    ],
+    "desc": "选择字体家族中不同粗细的字形，常用数字标明档位。",
+    "why": "先查字体提供哪些档位。只有常规和粗体时，相邻的两个数可能最终显示为同一档。",
+    "names": [
+      "章节名",
+      "图注"
+    ],
+    "plain": [
+      "标题比正文粗一档。",
+      "让图注回到普通粗细。"
+    ],
+    "p": "用 font-weight 设置章节名。字体支持400和700，标题选粗体，写出对应的 CSS 声明。",
+    "ex": "帮我调整图注的样式。取消继承的粗体，指定常规字重数值，请给出 CSS 的 font-weight 取值和效果。",
+    "results": [
+      "font-weight: 700，标题笔画加粗。",
+      "font-weight: 400，图注恢复常规粗细。"
+    ],
+    "intent": "标题比正文粗一档",
+    "key": [
+      "font-weight",
+      "font-weight"
+    ],
+    "id": 100146,
+    "ch": 2
+  },
+  {
+    "cn": "字宽变体",
+    "en": "font-stretch",
+    "path": [
+      "网页排版",
+      "字体选择",
+      "字形变化"
+    ],
+    "alias": "宽窄体",
+    "label": "MDN · CSS font-stretch",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-stretch",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "查宽度轴",
+      "选宽窄",
+      "复核字形"
+    ],
+    "desc": "选择同一家族内为窄版或宽版专门绘制的字形。",
+    "why": "字体须有宽窄变体或宽度轴。规范中的新名称是 font-width，旧名仍作为兼容别名。",
+    "names": [
+      "车票",
+      "海报"
+    ],
+    "plain": [
+      "让长站名挤进窄栏。",
+      "短标题横向舒展些。"
+    ],
+    "p": "为车票写一条 font-stretch 样式。字体提供紧缩体，为英文站名选用该字宽，说明会看到什么。",
+    "ex": "用 CSS 的 font-stretch 调整海报。字体提供扩展体，为英文标题选用该字宽，说明取值。",
+    "results": [
+      "font-stretch: condensed，字形较常规版窄。",
+      "font-stretch: expanded，字身变宽。"
+    ],
+    "intent": "让长站名挤进窄栏",
+    "key": [
+      "font-stretch",
+      "font-stretch"
+    ],
+    "id": 100147,
+    "ch": 2
+  },
+  {
+    "cn": "字体样式",
+    "en": "font-style",
+    "path": [
+      "网页排版",
+      "字体选择",
+      "字形变化"
+    ],
+    "alias": "正斜体",
+    "label": "MDN · CSS font-style",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-style",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "看字母",
+      "选字形",
+      "查斜度"
+    ],
+    "desc": "选择同一字体家族里的直立体、意大利斜体或倾斜体。",
+    "why": "意大利斜体里某些字母的写法也会变。若只想保持原有轮廓并倾斜，可选择倾斜体。",
+    "names": [
+      "书目",
+      "注释"
+    ],
+    "plain": [
+      "外文书名用斜体。",
+      "斜体引用里的编号摆正。"
+    ],
+    "p": "帮我调整书目的样式。为有原生意大利斜体的西文字体调用对应字形，请给出 CSS 的 font-style 取值和效果。",
+    "ex": "给注释设置 font-style。让编号覆盖父级斜体，改用直立样式，写出 CSS 和预期效果。",
+    "results": [
+      "font-style: italic，书名切到原生斜体。",
+      "font-style: normal，编号直立而引文仍倾斜。"
+    ],
+    "intent": "外文书名用斜体",
+    "key": [
+      "font-style",
+      "font-style"
+    ],
+    "id": 100148,
+    "ch": 2
+  },
+  {
+    "cn": "数字字形变体",
+    "en": "font-variant-numeric",
+    "path": [
+      "网页排版",
+      "字体选择",
+      "字形变化"
+    ],
+    "alias": "数字排印",
+    "label": "MDN · CSS font-variant-numeric",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-variant-numeric",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "看用途",
+      "查字库",
+      "选数字"
+    ],
+    "desc": "调用字体内为表格、分数等用途绘制的数字替代字形。",
+    "why": "计时器逐秒更新时，数字宽度变化会带动旁边符号跳动。选支持等宽数字的字体即可稳定列宽。",
+    "names": [
+      "秒表",
+      "食谱"
+    ],
+    "plain": [
+      "秒数变了别让冒号乱跳。",
+      "把斜杠分数排得像印刷品。"
+    ],
+    "p": "用 CSS 的 font-variant-numeric 调整秒表。字体支持等宽数字，让各位数字占宽一致，说明取值。",
+    "ex": "用 font-variant-numeric 设置食谱。字体支持斜分数，给1/2启用对应字形，写出对应的 CSS 声明。",
+    "results": [
+      "font-variant-numeric: tabular-nums，11和88占宽相同。",
+      "font-variant-numeric: diagonal-fractions，分子升高，分母降低。"
+    ],
+    "intent": "秒数变了别让冒号乱跳",
+    "key": [
+      "font-variant-numeric",
+      "font-variant-numeric"
+    ],
+    "id": 100149,
+    "ch": 2
+  },
+  {
+    "cn": "小型大写",
+    "en": "font-variant-caps",
+    "path": [
+      "网页排版",
+      "字体选择",
+      "字形变化"
+    ],
+    "alias": "小大写体",
+    "label": "MDN · CSS font-variant-caps",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-variant-caps",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "检查大小写",
+      "选作用范围",
+      "对比字高"
+    ],
+    "desc": "用较小的大写字形表现小写字母，保留大写的轮廓特征。",
+    "why": "要区分首字母，就只替换小写。若缩略词全为大写且显得过重，可把所有字母都换成小型大写。",
+    "names": [
+      "章名",
+      "缩写"
+    ],
+    "plain": [
+      "保留英文首字母的高度。",
+      "正文里的NASA别太抢眼。"
+    ],
+    "p": "给章名设置 font-variant-caps。支持小型大写的字体中，只替换Atlas的小写部分，写出 CSS 和预期效果。",
+    "ex": "为缩写写一条 font-variant-caps 样式。字体支持全套小型大写，把四个大写字母也缩到该字高，说明会看到什么。",
+    "results": [
+      "font-variant-caps: small-caps，A高于后面四个字母。",
+      "font-variant-caps: all-small-caps，四个字母统一改为小型大写。"
+    ],
+    "intent": "保留英文首字母的高度",
+    "key": [
+      "font-variant-caps",
+      "font-variant-caps"
+    ],
+    "id": 100150,
+    "ch": 2
+  },
+  {
+    "cn": "行高",
+    "en": "line-height",
+    "path": [
+      "网页排版",
+      "文字编排",
+      "行与段落"
+    ],
+    "alias": "行框高度",
+    "label": "MDN · CSS line-height",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/line-height",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "读字号",
+      "乘倍数",
+      "看行高"
+    ],
+    "desc": "在横排文字中规定一行所用的高度，影响上下行之间的距离。",
+    "why": "用无单位倍数时，子元素会按自己的字号重算行高。标题和正文混排时比共用固定高度灵活。",
+    "names": [
+      "长文",
+      "标题"
+    ],
+    "plain": [
+      "正文行间再松些。",
+      "大标题分两行时紧凑些。"
+    ],
+    "p": "用 line-height 设置长文。字号18px，单一字体行高取字号的1.6倍，写出对应的 CSS 声明。",
+    "ex": "帮我调整标题的样式。字号40px，行高取字号的1.2倍，请给出 CSS 的 line-height 取值和效果。",
+    "results": [
+      "line-height: 1.6，每行28.8px。",
+      "line-height: 1.2，每行48px。"
+    ],
+    "intent": "正文行间再松些",
+    "key": [
+      "line-height",
+      "line-height"
+    ],
+    "id": 100151,
+    "ch": 9
+  },
+  {
+    "cn": "字距",
+    "en": "letter-spacing",
+    "path": [
+      "网页排版",
+      "文字编排",
+      "行与段落"
+    ],
+    "alias": "字符间距",
+    "label": "MDN · CSS letter-spacing",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/letter-spacing",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "量字号",
+      "定比例",
+      "看字缝"
+    ],
+    "desc": "在字体自然间距基础上增加或减少相邻字符间的距离。",
+    "why": "按字号比例调整，可让大小不同的标题保持相似节奏。负值宜逐步减小，观察相邻笔画有无相碰。",
+    "names": [
+      "刊名",
+      "大标题"
+    ],
+    "plain": [
+      "四个字稍微排开。",
+      "英文大字收紧些。"
+    ],
+    "p": "为刊名写一条 letter-spacing 样式。字号32px，每处字距增加字号的八分之一，说明会看到什么。",
+    "ex": "用 CSS 的 letter-spacing 调整大标题。字号50px，字距减少字号的百分之二，说明取值。",
+    "results": [
+      "letter-spacing: .125em，字距增加4px。",
+      "letter-spacing: -.02em，字距减少1px。"
+    ],
+    "intent": "四个字稍微排开",
+    "key": [
+      "letter-spacing",
+      "letter-spacing"
+    ],
+    "id": 100152,
+    "ch": 9
+  },
+  {
+    "cn": "词距",
+    "en": "word-spacing",
+    "path": [
+      "网页排版",
+      "文字编排",
+      "行与段落"
+    ],
+    "alias": "单词间距",
+    "label": "MDN · CSS word-spacing",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/word-spacing",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "找空格",
+      "加减距离",
+      "检查词组"
+    ],
+    "desc": "在原有分词空格上调整额外距离，尽量保持单词内部间距不变。",
+    "why": "先看文字是否使用空格分词。英文标题可只调词间，连续书写的中文通常要另调字距。",
+    "names": [
+      "英文菜单",
+      "引题"
+    ],
+    "plain": [
+      "菜名的单词分开点。",
+      "英文短句的空格太宽。"
+    ],
+    "p": "帮我调整英文菜单的样式。字号20px，在原有词距上增加四分之一个字号，请给出 CSS 的 word-spacing 取值和效果。",
+    "ex": "英文引题用普通空格分词。用 word-spacing 把自然词距缩短 1px，保持词内字距，写出 CSS 和预期效果。",
+    "results": [
+      "word-spacing: .25em，每个分词空格增宽5px。",
+      "word-spacing: -1px，词间空白减少1px。"
+    ],
+    "intent": "菜名的单词分开点",
+    "key": [
+      "word-spacing",
+      "word-spacing"
+    ],
+    "id": 100153,
+    "ch": 9
+  },
+  {
+    "cn": "首行缩进",
+    "en": "text-indent",
+    "path": [
+      "网页排版",
+      "文字编排",
+      "行与段落"
+    ],
+    "alias": "段首空格",
+    "label": "MDN · CSS text-indent",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-indent",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "确定行首",
+      "量字号",
+      "调首行"
+    ],
+    "desc": "从段落行首留出指定距离，默认只影响首个排版行。",
+    "why": "用字号倍数比敲空格稳定。需要悬挂编号时，给整段加起端留白，再用等量负缩进拉回首行。",
+    "names": [
+      "小说",
+      "条目"
+    ],
+    "plain": [
+      "每段开头空两格。",
+      "编号凸出来，后面文字对齐。"
+    ],
+    "p": "用 CSS 的 text-indent 调整小说。横排正文首行空两个全角字宽，说明取值。",
+    "ex": "用 text-indent 设置条目。段落已有2em起端内距，首行往回拉2em，写出对应的 CSS 声明。",
+    "results": [
+      "text-indent: 2em，字号18px时首行缩进36px。",
+      "text-indent: -2em，后续行仍缩进2em。"
+    ],
+    "intent": "每段开头空两格",
+    "key": [
+      "text-indent",
+      "text-indent"
+    ],
+    "id": 100154,
+    "ch": 9
+  },
+  {
+    "cn": "段内对齐",
+    "en": "text-align",
+    "path": [
+      "网页排版",
+      "文字编排",
+      "行与段落"
+    ],
+    "alias": "行内对齐",
+    "label": "MDN · CSS text-align",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-align",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "确定栏宽",
+      "选择基准",
+      "排各行"
+    ],
+    "desc": "控制一段里的文字相对行首、行尾或中心如何摆放。",
+    "why": "调整的是盒子里的行。想让整个窄栏居中，需要另外安排盒子本身的位置。",
+    "names": [
+      "诗题",
+      "双语说明"
+    ],
+    "plain": [
+      "每行标题都在正中。",
+      "两种语言都从阅读起点排。"
+    ],
+    "p": "给诗题设置 text-align。标题块里每行文字分别居中，写出 CSS 和预期效果。",
+    "ex": "为双语说明写一条 text-align 样式。段落方向已设置，文字对齐逻辑起端，说明会看到什么。",
+    "results": [
+      "text-align: center，短行两边余白相等。",
+      "text-align: start，中文靠左，阿拉伯语靠右。"
+    ],
+    "intent": "每行标题都在正中",
+    "key": [
+      "text-align",
+      "text-align"
+    ],
+    "id": 100155,
+    "ch": 9
+  },
+  {
+    "cn": "装饰线样式",
+    "en": "text-decoration-style",
+    "path": [
+      "网页排版",
+      "文字编排",
+      "装饰与强调"
+    ],
+    "alias": "下划线线型",
+    "label": "MDN · CSS text-decoration-style",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-decoration-style",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "先画线",
+      "换线型",
+      "对照含义"
+    ],
+    "desc": "为已有的下划线或删除线选择直线、虚线等线型。",
+    "why": "先设置要画哪条线，再选线型。波浪线常让人想到校对，双线则更适合标出需反复查看的部分。",
+    "names": [
+      "校样",
+      "术语"
+    ],
+    "plain": [
+      "拼错的词下面画波浪。",
+      "可查释义的词下加小点。"
+    ],
+    "p": "用 text-decoration-style 设置校样。已有下划线，把线型改成波浪，写出对应的 CSS 声明。",
+    "ex": "帮我调整术语的样式。已有下划线，改为点线，请给出 CSS 的 text-decoration-style 取值和效果。",
+    "results": [
+      "text-decoration-style: wavy，词底变成连续波纹。",
+      "text-decoration-style: dotted，词底出现一排细点。"
+    ],
+    "intent": "拼错的词下面画波浪",
+    "key": [
+      "text-decoration-style",
+      "text-decoration-style"
+    ],
+    "id": 100156,
+    "ch": 4
+  },
+  {
+    "cn": "下划线偏移",
+    "en": "text-underline-offset",
+    "path": [
+      "网页排版",
+      "文字编排",
+      "装饰与强调"
+    ],
+    "alias": "下划线距离",
+    "label": "MDN · CSS text-underline-offset",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-underline-offset",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "找到字脚",
+      "设距离",
+      "看线位"
+    ],
+    "desc": "沿垂直于文字行的方向移动下划线，调整线与字形的间隔。",
+    "why": "先观察英文小写字母向下伸出的笔画。想让线离字远一些，只移动线就能保留原来的行高。",
+    "names": [
+      "链接",
+      "页签"
+    ],
+    "plain": [
+      "链接下的线再低一些。",
+      "线和字之间跟着字号留空。"
+    ],
+    "p": "为链接写一条 text-underline-offset 样式。已有下划线，横排向下偏移3px，说明会看到什么。",
+    "ex": "用 CSS 的 text-underline-offset 调整页签。字号24px，已有下划线偏移四分之一个字号，说明取值。",
+    "results": [
+      "text-underline-offset: 3px，下划线下移，文字不动。",
+      "text-underline-offset: .25em，偏移量为6px。"
+    ],
+    "intent": "链接下的线再低一些",
+    "key": [
+      "text-underline-offset",
+      "text-underline-offset"
+    ],
+    "id": 100157,
+    "ch": 4
+  },
+  {
+    "cn": "装饰线粗细",
+    "en": "text-decoration-thickness",
+    "path": [
+      "网页排版",
+      "文字编排",
+      "装饰与强调"
+    ],
+    "alias": "下划线厚度",
+    "label": "MDN · CSS text-decoration-thickness",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-decoration-thickness",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "量字号",
+      "选线宽",
+      "比字重"
+    ],
+    "desc": "单独控制文字装饰线的笔画厚度，让文字本身保持原字重。",
+    "why": "字体自带线宽合适时可以直接采用。做整套标题时，按字号比例设置能让粗细随标题同步变化。",
+    "names": [
+      "重点句",
+      "栏目标题"
+    ],
+    "plain": [
+      "下面划条粗线。",
+      "标题越大底线也越厚。"
+    ],
+    "p": "帮我调整重点句的样式。已有下划线，固定为3px粗，请给出 CSS 的 text-decoration-thickness 取值和效果。",
+    "ex": "给栏目标题设置 text-decoration-thickness。已有下划线，厚度取字号十分之一，写出 CSS 和预期效果。",
+    "results": [
+      "text-decoration-thickness: 3px，字形笔画不变。",
+      "text-decoration-thickness: .1em，40px标题配4px线。"
+    ],
+    "intent": "下面划条粗线",
+    "key": [
+      "text-decoration-thickness",
+      "text-decoration-thickness"
+    ],
+    "id": 100158,
+    "ch": 4
+  },
+  {
+    "cn": "文字阴影",
+    "en": "text-shadow",
+    "path": [
+      "网页排版",
+      "文字编排",
+      "装饰与强调"
+    ],
+    "alias": "字形投影",
+    "label": "MDN · CSS text-shadow",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-shadow",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "取字形",
+      "定偏移",
+      "调模糊"
+    ],
+    "desc": "沿字形投射阴影，可分别调整水平位移、垂直位移和模糊。",
+    "why": "模糊为零能形成清晰的套色边。做发光字时让水平和垂直位移都归零，使光从文字周围散开。",
+    "names": [
+      "复古招贴",
+      "灯牌"
+    ],
+    "plain": [
+      "字的右下露出红色影子。",
+      "字周围泛蓝光。"
+    ],
+    "p": "用 CSS 的 text-shadow 调整复古招贴。向右和向下各2px，红色硬边投影，说明取值。",
+    "ex": "用 text-shadow 设置灯牌。蓝色阴影无位移，模糊半径6px，写出对应的 CSS 声明。",
+    "results": [
+      "text-shadow: 2px 2px 0 red，像错开印了一次。",
+      "text-shadow: 0 0 6px blue，蓝光环绕字形。"
+    ],
+    "intent": "字的右下露出红色影子",
+    "key": [
+      "text-shadow",
+      "text-shadow"
+    ],
+    "id": 100159,
+    "ch": 4
+  },
+  {
+    "cn": "大小写转换",
+    "en": "text-transform",
+    "path": [
+      "网页排版",
+      "文字编排",
+      "装饰与强调"
+    ],
+    "alias": "大小写显示",
+    "label": "MDN · CSS text-transform",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-transform",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "识别语言",
+      "选形式",
+      "看显示"
+    ],
+    "desc": "改变字母显示时的大小写形式，原始文字仍然保留。",
+    "why": "给多语言页面标好语言。不同语言的字母大小写对应关系可能不同，显示规则会受语言影响。",
+    "names": [
+      "徽标",
+      "署名"
+    ],
+    "plain": [
+      "把Atlas显示成大写。",
+      "英文名字每个词开头大写。"
+    ],
+    "p": "给徽标设置 text-transform。仅在样式层把Atlas全部转大写，写出 CSS 和预期效果。",
+    "ex": "为署名写一条 text-transform 样式。把全小写的lin chen各词首字母转大写，说明会看到什么。",
+    "results": [
+      "text-transform: uppercase，显示ATLAS。",
+      "text-transform: capitalize，显示Lin Chen。"
+    ],
+    "intent": "把Atlas显示成大写",
+    "key": [
+      "text-transform",
+      "text-transform"
+    ],
+    "id": 100160,
+    "ch": 4
+  },
+  {
+    "cn": "空白处理",
+    "en": "white-space",
+    "path": [
+      "网页排版",
+      "阅读方向",
+      "换行与竖排"
+    ],
+    "alias": "空格与折行",
+    "label": "MDN · CSS white-space",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/white-space",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "识别空白",
+      "保留换行",
+      "选择折行"
+    ],
+    "desc": "决定连续空格和换行符如何保留，以及文字是否自动折行。",
+    "why": "要保留代码缩进同时适应窄栏，可保留空格并允许自动换行。诗句若只需保留断行，可合并多余空格。",
+    "names": [
+      "代码示例",
+      "短诗"
+    ],
+    "plain": [
+      "留住缩进，行太长就折行。",
+      "每句按原稿断开，多敲的空格收起来。"
+    ],
+    "p": "用 white-space 设置代码示例。保留原空格与换行，允许在断行机会处换行，写出对应的 CSS 声明。",
+    "ex": "帮我调整短诗的样式。保留换行符，合并连续普通空格，请给出 CSS 的 white-space 取值和效果。",
+    "results": [
+      "white-space: pre-wrap，行首四个空格仍在。",
+      "white-space: pre-line，诗句分行，词间多个空格合一。"
+    ],
+    "intent": "留住缩进，行太长就折行",
+    "key": [
+      "white-space",
+      "white-space"
+    ],
+    "id": 100161,
+    "ch": 8
+  },
+  {
+    "cn": "长串断行",
+    "en": "overflow-wrap",
+    "path": [
+      "网页排版",
+      "阅读方向",
+      "换行与竖排"
+    ],
+    "alias": "紧急换行",
+    "label": "MDN · CSS overflow-wrap",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/overflow-wrap",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "发现长串",
+      "检查断点",
+      "必要时折行"
+    ],
+    "desc": "当一整串字符没有正常断点时，允许浏览器在串内换行。",
+    "why": "长编号撑开网格时，要兼顾最小内容宽度。允许任意处应急断行，可让列宽计算也考虑新的断点。",
+    "names": [
+      "订单号",
+      "序列码"
+    ],
+    "plain": [
+      "一长串编号别挤宽卡片。",
+      "保留自然断点，实在放不下才切开。"
+    ],
+    "p": "为订单号写一条 overflow-wrap 样式。允许超长编号内部断行，并计入最小内容宽度，说明会看到什么。",
+    "ex": "用 CSS 的 overflow-wrap 调整序列码。固定宽度内允许紧急断行，计算最小内容宽度时忽略新断点，说明取值。",
+    "results": [
+      "overflow-wrap: anywhere，编号可折到下一行。",
+      "overflow-wrap: break-word，过长的码可以从中间折行。"
+    ],
+    "intent": "一长串编号别挤宽卡片",
+    "key": [
+      "overflow-wrap",
+      "overflow-wrap"
+    ],
+    "id": 100162,
+    "ch": 8
+  },
+  {
+    "cn": "文本溢出标记",
+    "en": "text-overflow",
+    "path": [
+      "网页排版",
+      "阅读方向",
+      "换行与竖排"
+    ],
+    "alias": "省略号截断",
+    "label": "MDN · CSS text-overflow",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-overflow",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "限宽",
+      "禁止换行",
+      "标出截断"
+    ],
+    "desc": "指定单行末端被裁掉的文字是否显示省略号提示。",
+    "why": "先限制宽度，再禁止换行和隐藏溢出。只有真正超出行末，省略标记才有机会显示。",
+    "names": [
+      "歌名",
+      "滚动字带"
+    ],
+    "plain": [
+      "歌名太长尾巴加三个点。",
+      "字带到窗边就直接切掉。"
+    ],
+    "p": "帮我调整歌名的样式。限宽单行，已隐藏溢出，行尾显示省略号，请给出 CSS 的 text-overflow 取值和效果。",
+    "ex": "给滚动字带设置 text-overflow。限宽单行且隐藏溢出，行尾裁切不加标记，写出 CSS 和预期效果。",
+    "results": [
+      "text-overflow: ellipsis，长歌名显示成「夏夜的…」。",
+      "text-overflow: clip，文字在窗口边缘截断。"
+    ],
+    "intent": "歌名太长尾巴加三个点",
+    "key": [
+      "text-overflow",
+      "text-overflow"
+    ],
+    "id": 100163,
+    "ch": 8
+  },
+  {
+    "cn": "书写模式",
+    "en": "writing-mode",
+    "path": [
+      "网页排版",
+      "阅读方向",
+      "换行与竖排"
+    ],
+    "alias": "横排竖排",
+    "label": "MDN · CSS writing-mode",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/writing-mode",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "定行方向",
+      "选换列侧",
+      "读取次序"
+    ],
+    "desc": "确定文字按行还是按列铺开，以及下一行或下一列接在哪侧。",
+    "why": "竖排还要指定新列往左还是往右。用两列短句测试，就能看出首列是否在预期的一边。",
+    "names": [
+      "诗笺",
+      "展签"
+    ],
+    "plain": [
+      "古诗从右边起一列列读。",
+      "说明文字竖排，从左往右添列。"
+    ],
+    "p": "用 CSS 的 writing-mode 调整诗笺。中文自上而下排，下一列在左边，说明取值。",
+    "ex": "用 writing-mode 设置展签。中文自上而下排，换列时向右，写出对应的 CSS 声明。",
+    "results": [
+      "writing-mode: vertical-rl，首列居右。",
+      "writing-mode: vertical-lr，首列居左。"
+    ],
+    "intent": "古诗从右边起一列列读",
+    "key": [
+      "writing-mode",
+      "writing-mode"
+    ],
+    "id": 100164,
+    "ch": 8
+  },
+  {
+    "cn": "竖排字形朝向",
+    "en": "text-orientation",
+    "path": [
+      "网页排版",
+      "阅读方向",
+      "换行与竖排"
+    ],
+    "alias": "竖排西文",
+    "label": "MDN · CSS text-orientation",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-orientation",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "进入竖排",
+      "找西文",
+      "选字向"
+    ],
+    "desc": "控制竖排行内的字符保持直立还是侧转，常用于中西文混排。",
+    "why": "先开启竖排。短缩写可以逐字直立，较长的英文词侧转后更容易被辨认为一个整体。",
+    "names": [
+      "书脊",
+      "展板"
+    ],
+    "plain": [
+      "让AI两个字母正着上下排。",
+      "竖排中保留英文词的整体形状。"
+    ],
+    "p": "给书脊设置 text-orientation。中文竖排中让英文缩写的字母逐个直立，写出 CSS 和预期效果。",
+    "ex": "为展板写一条 text-orientation 样式。竖排混合文字，汉字直立，普通拉丁字母侧转，说明会看到什么。",
+    "results": [
+      "text-orientation: upright，A在上，I在下。",
+      "text-orientation: mixed，Atlas整体侧转，汉字保持正向。"
+    ],
+    "intent": "让AI两个字母正着上下排",
+    "key": [
+      "text-orientation",
+      "text-orientation"
+    ],
+    "id": 100165,
+    "ch": 8
+  },
+  {
+    "cn": "矢量矩形",
+    "en": "rect",
+    "path": [
+      "矢量设计",
+      "SVG绘图",
+      "几何图形"
+    ],
+    "alias": "矩形元素",
+    "label": "MDN · SVG rect",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/rect",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "定左上",
+      "给宽高",
+      "算右下"
+    ],
+    "desc": "从一个起始角出发，用宽和高确定矩形的占地范围。",
+    "why": "横排默认坐标中，向右和向下是正方向。要对齐右边界，把起点横坐标和宽度相加即可。",
+    "names": [
+      "进度槽",
+      "按钮底"
+    ],
+    "plain": [
+      "从左边空一点再画长条。",
+      "画四角柔和的按钮底板。"
+    ],
+    "p": "为进度槽配置 SVG 的 rect 元素。左上角在(8,4)，宽80高6，求右下角。",
+    "ex": "为按钮底配置 SVG 的 rect 元素。从原点画宽90高32的矩形，四角半径8。",
+    "results": [
+      "x=\"8\" y=\"4\" width=\"80\" height=\"6\"，右下角在(88,10)。",
+      "width=\"90\" height=\"32\" rx=\"8\"，四角为圆弧。"
+    ],
+    "intent": "从左边空一点再画长条",
+    "key": [
+      "rect 元素",
+      "rect 元素"
+    ],
+    "id": 100166,
+    "ch": 5
+  },
+  {
+    "cn": "矢量圆",
+    "en": "circle",
+    "path": [
+      "矢量设计",
+      "SVG绘图",
+      "几何图形"
+    ],
+    "alias": "圆形元素",
+    "label": "MDN · SVG circle",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/circle",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "定圆心",
+      "量半径",
+      "核边界"
+    ],
+    "desc": "用圆心的两个坐标和一个半径，确定圆的位置和大小。",
+    "why": "先定直径再除以二。圆心到四边至少留一个半径，有描边时再给外侧半个线宽留空间。",
+    "names": [
+      "在线点",
+      "唱片"
+    ],
+    "plain": [
+      "画一个直径八的小圆点。",
+      "在方框里放一个大圆。"
+    ],
+    "p": "为在线点配置 SVG 的 circle 元素。圆心(12,10)，直径8，无描边。",
+    "ex": "为唱片配置 SVG 的 circle 元素。原点起算的40方框四边各留2，圆无描边。",
+    "results": [
+      "cx=\"12\" cy=\"10\" r=\"4\"，左右边界为8和16。",
+      "cx=\"20\" cy=\"20\" r=\"18\"，直径36。"
+    ],
+    "intent": "画一个直径八的小圆点",
+    "key": [
+      "circle 元素",
+      "circle 元素"
+    ],
+    "id": 100167,
+    "ch": 5
+  },
+  {
+    "cn": "矢量椭圆",
+    "en": "ellipse",
+    "path": [
+      "矢量设计",
+      "SVG绘图",
+      "几何图形"
+    ],
+    "alias": "椭圆元素",
+    "label": "MDN · SVG ellipse",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/ellipse",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "找中心",
+      "定横半径",
+      "定纵半径"
+    ],
+    "desc": "用圆心和横纵两个半径独立控制椭圆的宽扁程度。",
+    "why": "横半径对应总宽的一半，纵半径对应总高的一半。想让地面投影更扁，可单独减小纵半径。",
+    "names": [
+      "投影",
+      "气球"
+    ],
+    "plain": [
+      "画一道扁扁的脚下阴影。",
+      "画个竖长的气球轮廓。"
+    ],
+    "p": "为投影配置 SVG 的 ellipse 元素。中心(50,80)，总宽60总高12。",
+    "ex": "为气球配置 SVG 的 ellipse 元素。中心(24,32)，总宽32总高48。",
+    "results": [
+      "cx=\"50\" cy=\"80\" rx=\"30\" ry=\"6\"，横向展开。",
+      "cx=\"24\" cy=\"32\" rx=\"16\" ry=\"24\"，纵向较长。"
+    ],
+    "intent": "画一道扁扁的脚下阴影",
+    "key": [
+      "ellipse 元素",
+      "ellipse 元素"
+    ],
+    "id": 100168,
+    "ch": 5
+  },
+  {
+    "cn": "矢量线段",
+    "en": "line",
+    "path": [
+      "矢量设计",
+      "SVG绘图",
+      "几何图形"
+    ],
+    "alias": "直线元素",
+    "label": "MDN · SVG line",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/line",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "定起点",
+      "定终点",
+      "加描边"
+    ],
+    "desc": "给出起点和终点，绘制一条没有内部面积的直线。",
+    "why": "先设描边颜色，否则直线可能看不见。水平线的两端纵坐标相同，竖线则固定横坐标。",
+    "names": [
+      "分隔线",
+      "刻度"
+    ],
+    "plain": [
+      "画黑色横线隔开两组字。",
+      "画一根短蓝刻度。"
+    ],
+    "p": "为分隔线配置 SVG 的 line 元素。从(8,20)到(88,20)，黑色描边。",
+    "ex": "为刻度配置 SVG 的 line 元素。从(12,0)竖直向下6，蓝色描边。",
+    "results": [
+      "x1=\"8\" y1=\"20\" x2=\"88\" y2=\"20\" stroke=\"black\"，线长80。",
+      "x1=\"12\" y1=\"0\" x2=\"12\" y2=\"6\" stroke=\"blue\"。"
+    ],
+    "intent": "画黑色横线隔开两组字",
+    "key": [
+      "line 元素",
+      "line 元素"
+    ],
+    "id": 100169,
+    "ch": 5
+  },
+  {
+    "cn": "开放折线",
+    "en": "polyline",
+    "path": [
+      "矢量设计",
+      "SVG绘图",
+      "几何图形"
+    ],
+    "alias": "多段线",
+    "label": "MDN · SVG polyline",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/polyline",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "列坐标",
+      "依次连接",
+      "保持开口"
+    ],
+    "desc": "按给定点列逐段连直线，末端不会自动画回起点的描边。",
+    "why": "画趋势线时关掉填充，否则开放线段之间也可能被着色。默认坐标里点越高，纵坐标越小。",
+    "names": [
+      "趋势图",
+      "勾号"
+    ],
+    "plain": [
+      "一条线先升后降。",
+      "画个绿色对勾。"
+    ],
+    "p": "为趋势图配置 SVG 的 polyline 元素。黑色无填充，依次连(0,20)、(10,4)、(20,12)。",
+    "ex": "为勾号配置 SVG 的 polyline 元素。绿色无填充，从(2,10)到(8,16)再到(20,4)。",
+    "results": [
+      "points=\"0,20 10,4 20,12\" fill=\"none\" stroke=\"black\"，最高点位于中间。",
+      "points=\"2,10 8,16 20,4\" fill=\"none\" stroke=\"green\"，右边一笔更长。"
+    ],
+    "intent": "一条线先升后降",
+    "key": [
+      "polyline 元素",
+      "polyline 元素"
+    ],
+    "id": 100170,
+    "ch": 5
+  },
+  {
+    "cn": "闭合多边形",
+    "en": "polygon",
+    "path": [
+      "矢量设计",
+      "SVG绘图",
+      "几何图形"
+    ],
+    "alias": "多边形元素",
+    "label": "MDN · SVG polygon",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/polygon",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "列顶点",
+      "沿边走",
+      "自动合围"
+    ],
+    "desc": "依次连接多个顶点，并自动从最后一点回到第一点。",
+    "why": "沿轮廓按顺序列点。若把对角点交替写入，路径会穿过内部，产生意外的交叉面。",
+    "names": [
+      "播放键",
+      "菱形标"
+    ],
+    "plain": [
+      "做个朝右的三角。",
+      "画个四个角对准边中点的菱形。"
+    ],
+    "p": "为播放键配置 SVG 的 polygon 元素。左边上下端在(0,0)和(0,20)，尖端(16,10)。",
+    "ex": "为菱形标配置 SVG 的 polygon 元素。取原点起算的20方框四边中点，顺时针相连。",
+    "results": [
+      "points=\"0,0 16,10 0,20\"，左侧自动闭合。",
+      "points=\"10,0 20,10 10,20 0,10\"，四边等长。"
+    ],
+    "intent": "做个朝右的三角",
+    "key": [
+      "polygon 元素",
+      "polygon 元素"
+    ],
+    "id": 100171,
+    "ch": 13
+  },
+  {
+    "cn": "路径指令",
+    "en": "path",
+    "path": [
+      "矢量设计",
+      "SVG绘图",
+      "几何图形"
+    ],
+    "alias": "路径数据",
+    "label": "MDN · SVG path",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/path",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "移到起点",
+      "追加笔画",
+      "决定闭合"
+    ],
+    "desc": "用移动、直线和曲线等指令组合成可自由绘制的轮廓。",
+    "why": "先移动画笔到起点。大写字母后通常跟绝对坐标，小写字母则便于从当前位置按增量接着画。",
+    "names": [
+      "台阶",
+      "拱线"
+    ],
+    "plain": [
+      "画一个往右上走的台阶。",
+      "画左右对称的弧形拱顶。"
+    ],
+    "p": "为台阶配置 SVG 的 path 元素。从(2,12)起向右6、向上6、向右6，给出相对线段指令。",
+    "ex": "为拱线配置 SVG 的 path 元素。从(0,20)到(40,20)，二次贝塞尔控制点(20,0)。",
+    "results": [
+      "d=\"M2 12 h6 v-6 h6\" fill=\"none\" stroke=\"black\"，终点(14,6)。",
+      "d=\"M0 20 Q20 0 40 20\" fill=\"none\" stroke=\"black\"，顶点在(20,10)。"
+    ],
+    "intent": "画一个往右上走的台阶",
+    "key": [
+      "path 元素",
+      "path 元素"
+    ],
+    "id": 100172,
+    "ch": 13
+  },
+  {
+    "cn": "图形编组",
+    "en": "g",
+    "path": [
+      "矢量设计",
+      "SVG绘图",
+      "组合复用"
+    ],
+    "alias": "组容器",
+    "label": "MDN · SVG g",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/g",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "收拢对象",
+      "应用组属性",
+      "核对子项"
+    ],
+    "desc": "将多个绘图元素归入同组，一次移动或统一指定可继承样式。",
+    "why": "批量改色前，检查子项是否已指定自己的颜色。明确设置的子项会保留自己的值。",
+    "names": [
+      "车轮",
+      "图例"
+    ],
+    "plain": [
+      "把两个轮子一起右移。",
+      "三个点只给重点留红色。"
+    ],
+    "p": "为车轮配置 SVG 的 g 元素。两个圆心横坐标为10和50，整组向右移8。",
+    "ex": "为图例配置 SVG 的 g 元素。组填蓝，只有最后一个圆单独指定红色。",
+    "results": [
+      "组上设 transform=\"translate(8 0)\"，新横坐标为18和58。",
+      "组设 fill=\"blue\"，末圆设 fill=\"red\"，依次蓝蓝红。"
+    ],
+    "intent": "把两个轮子一起右移",
+    "key": [
+      "g 元素",
+      "g 元素"
+    ],
+    "id": 100173,
+    "ch": 13
+  },
+  {
+    "cn": "图形实例引用",
+    "en": "use",
+    "path": [
+      "矢量设计",
+      "SVG绘图",
+      "组合复用"
+    ],
+    "alias": "图形复用",
+    "label": "MDN · SVG use",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/use",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "定义原图",
+      "引用标识",
+      "加位置"
+    ],
+    "desc": "引用已有图形定义，在新位置显示共享同一来源的实例。",
+    "why": "把重复图形放在定义区，实例只写引用和偏移。以后修改原图，就能同步更新所有实例。",
+    "names": [
+      "星标",
+      "座位图"
+    ],
+    "plain": [
+      "把同一颗星放到右边。",
+      "在下一排也放一把椅子。"
+    ],
+    "p": "为星标配置 SVG 的 use 元素。定义区的星标标识为star，向右偏移30。",
+    "ex": "为座位图配置 SVG 的 use 元素。座椅标识seat，实例右移12下移24。",
+    "results": [
+      "href=\"#star\" x=\"30\"，星形整体右移30。",
+      "href=\"#seat\" x=\"12\" y=\"24\"，原图不变。"
+    ],
+    "intent": "把同一颗星放到右边",
+    "key": [
+      "use 元素",
+      "use 元素"
+    ],
+    "id": 100174,
+    "ch": 13
+  },
+  {
+    "cn": "图形符号模板",
+    "en": "symbol",
+    "path": [
+      "矢量设计",
+      "SVG绘图",
+      "组合复用"
+    ],
+    "alias": "符号元素",
+    "label": "MDN · SVG symbol",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/symbol",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "设坐标",
+      "存模板",
+      "实例化"
+    ],
+    "desc": "把一套图形和内部坐标范围保存为可重复实例化的模板。",
+    "why": "先给模板定好内部坐标，再通过引用端指定显示尺寸。模板单独存在时不会直接画出来。",
+    "names": [
+      "图标库",
+      "横标"
+    ],
+    "plain": [
+      "同一枚星星显示两种大小。",
+      "把一套横标缩成一半。"
+    ],
+    "p": "为图标库配置 SVG 的 symbol 元素。标识star，内部方框24见方，分别引用为16和32见方。",
+    "ex": "为横标配置 SVG 的 symbol 元素。模板标识brand，内部范围从原点起宽120高40，等比缩半。",
+    "results": [
+      "模板 viewBox=\"0 0 24 24\"，两个实例边长相差一倍。",
+      "模板 viewBox=\"0 0 120 40\"，实例宽60高20。"
+    ],
+    "intent": "同一枚星星显示两种大小",
+    "key": [
+      "symbol 元素",
+      "symbol 元素"
+    ],
+    "id": 100175,
+    "ch": 13
+  },
+  {
+    "cn": "线性渐变",
+    "en": "linearGradient",
+    "path": [
+      "矢量设计",
+      "SVG着色",
+      "渐变与图案"
+    ],
+    "alias": "直线渐变",
+    "label": "MDN · SVG linearGradient",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/linearGradient",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "定起点",
+      "定终点",
+      "铺色"
+    ],
+    "desc": "沿一根指定方向的轴，让填充色从起点逐步过渡到终点。",
+    "why": "先在图形范围内确定轴的两个端点。把轴从水平改成竖直，同一组颜色就会改为上下过渡。",
+    "names": [
+      "天空",
+      "彩带"
+    ],
+    "plain": [
+      "上蓝下白。",
+      "颜色从左下走向右上。"
+    ],
+    "p": "为天空配置 SVG 的 linearGradient 元素。按图形包围盒，从顶部蓝过渡到底部白，给出轴端点。",
+    "ex": "为彩带配置 SVG 的 linearGradient 元素。按包围盒，红色起于左下，黄色止于右上，给出轴端点。",
+    "results": [
+      "x1=\"0%\" y1=\"0%\" x2=\"0%\" y2=\"100%\"，轴朝下。",
+      "x1=\"0%\" y1=\"100%\" x2=\"100%\" y2=\"0%\"，右上角最黄。"
+    ],
+    "intent": "上蓝下白",
+    "key": [
+      "linearGradient 元素",
+      "linearGradient 元素"
+    ],
+    "id": 100176,
+    "ch": 7
+  },
+  {
+    "cn": "径向渐变",
+    "en": "radialGradient",
+    "path": [
+      "矢量设计",
+      "SVG着色",
+      "渐变与图案"
+    ],
+    "alias": "放射渐变",
+    "label": "MDN · SVG radialGradient",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/radialGradient",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "定外圈",
+      "选焦点",
+      "过渡着色"
+    ],
+    "desc": "从焦点附近向外缘过渡颜色，可以表现发光或球面起伏。",
+    "why": "中心控制外圈位置，焦点控制起始色所在位置。先固定外圈，再移动焦点来改变亮部方向。",
+    "names": [
+      "玻璃珠",
+      "光晕"
+    ],
+    "plain": [
+      "高光靠左上一点。",
+      "光从正中散到圆边。"
+    ],
+    "p": "为玻璃珠配置 SVG 的 radialGradient 元素。在圆的包围盒内，圆心两坐标和半径均取50%，亮色焦点在左上四分之一处。",
+    "ex": "为光晕配置 SVG 的 radialGradient 元素。方形包围盒正中为圆心和焦点，半径为边长一半。",
+    "results": [
+      "fx=\"25%\" fy=\"25%\"，亮斑移向左上。",
+      "cx=\"50%\" cy=\"50%\" r=\"50%\"，四边中点到达末色。"
+    ],
+    "intent": "高光靠左上一点",
+    "key": [
+      "radialGradient 元素",
+      "radialGradient 元素"
+    ],
+    "id": 100177,
+    "ch": 7
+  },
+  {
+    "cn": "渐变色标",
+    "en": "stop",
+    "path": [
+      "矢量设计",
+      "SVG着色",
+      "渐变与图案"
+    ],
+    "alias": "色阶停点",
+    "label": "MDN · SVG stop",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/stop",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "标位置",
+      "放颜色",
+      "调过渡"
+    ],
+    "desc": "在渐变的指定位置放入颜色和透明度，控制色彩过渡节奏。",
+    "why": "把两个不同颜色的色标放在同一位置，过渡距离就变成零，可在连续渐变中做出清楚分界。",
+    "names": [
+      "色带",
+      "薄雾"
+    ],
+    "plain": [
+      "前三成红后面蓝，交界要硬。",
+      "末端的白雾淡到完全透明。"
+    ],
+    "p": "为色带配置 SVG 的 stop 元素。只用两个红蓝色标，在轴上30%处瞬间换色。",
+    "ex": "为薄雾配置 SVG 的 stop 元素。起点白色不透明，写出终点的白色色标参数。",
+    "results": [
+      "红标和蓝标的 offset 都为30%，红在前，蓝在后。",
+      "offset=\"100%\" stop-color=\"white\" stop-opacity=\"0\"，末端透底。"
+    ],
+    "intent": "前三成红后面蓝，交界要硬",
+    "key": [
+      "stop 元素",
+      "stop 元素"
+    ],
+    "id": 100178,
+    "ch": 7
+  },
+  {
+    "cn": "平铺图案",
+    "en": "pattern",
+    "path": [
+      "矢量设计",
+      "SVG着色",
+      "渐变与图案"
+    ],
+    "alias": "重复纹样",
+    "label": "MDN · SVG pattern",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/pattern",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "画单元",
+      "设间距",
+      "平铺"
+    ],
+    "desc": "把一个小图块按指定的宽高重复铺到待填充区域。",
+    "why": "想让不同大小的图形共享同样点距，可用用户坐标规定图块尺寸。图块大小决定重复周期。",
+    "names": [
+      "点阵",
+      "竖条纹"
+    ],
+    "plain": [
+      "每隔十格画一个圆点。",
+      "每八格里有两格是黑的。"
+    ],
+    "p": "为点阵配置 SVG 的 pattern 元素。使用用户坐标，横纵周期均10，圆点在单元中心。",
+    "ex": "为竖条纹配置 SVG 的 pattern 元素。用户坐标，图块高8，黑条宽2并贯穿高度，横向周期8。",
+    "results": [
+      "patternUnits=\"userSpaceOnUse\" width=\"10\" height=\"10\"，圆心(5,5)。",
+      "patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"，黑条占四分之一。"
+    ],
+    "intent": "每隔十格画一个圆点",
+    "key": [
+      "pattern 元素",
+      "pattern 元素"
+    ],
+    "id": 100179,
+    "ch": 7
+  },
+  {
+    "cn": "矢量裁剪路径",
+    "en": "clipPath",
+    "path": [
+      "矢量设计",
+      "SVG着色",
+      "渐变与图案"
+    ],
+    "alias": "轮廓裁切",
+    "label": "MDN · SVG clipPath",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/clipPath",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "画轮廓",
+      "命名",
+      "引用裁切"
+    ],
+    "desc": "指定绘制内容能显示的几何范围，超出轮廓的部分被隐藏。",
+    "why": "先把裁剪轮廓和对象放在相同坐标下。需要清晰的圆形或多边形窗口时，直接定义边界最方便。",
+    "names": [
+      "头像框",
+      "半幅图"
+    ],
+    "plain": [
+      "把方形照片放进圆窗。",
+      "只露出插画左半边。"
+    ],
+    "p": "为头像框配置 SVG 的 clipPath 元素。原点起算的80方框，内切圆裁剪标识face，给出圆参数和引用。",
+    "ex": "为半幅图配置 SVG 的 clipPath 元素。从原点起宽120高60的图，左半矩形裁剪标识half。",
+    "results": [
+      "圆心(40,40)，半径40，照片设 clip-path=\"url(#face)\"。",
+      "矩形宽60高60，图设 clip-path=\"url(#half)\"。"
+    ],
+    "intent": "把方形照片放进圆窗",
+    "key": [
+      "clipPath 元素",
+      "clipPath 元素"
+    ],
+    "id": 100180,
+    "ch": 7
+  },
+  {
+    "cn": "矢量文字",
+    "en": "SVG text",
+    "path": [
+      "矢量设计",
+      "SVG绘图",
+      "图文标记"
+    ],
+    "alias": "图中文字",
+    "label": "MDN · SVG text",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/text",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "选基线",
+      "定起点",
+      "写文字"
+    ],
+    "desc": "在画布指定坐标上绘制字符，仍可像文字一样修改内容。",
+    "why": "默认横排文字的纵坐标通常指向基线。把它当成字的顶边会使文字比期望位置更高。",
+    "names": [
+      "图注",
+      "刻度"
+    ],
+    "plain": [
+      "在图下写春分。",
+      "把零写在坐标轴边。"
+    ],
+    "p": "为图注配置 SVG 的 text 元素。从左读，基线纵坐标为90，起点x为12，放置春分二字。",
+    "ex": "为刻度配置 SVG 的 text 元素。从左读，数字0从(4,24)开始，基线对准刻度。",
+    "results": [
+      "x=\"12\" y=\"90\"，字身大部分在基线上方。",
+      "x=\"4\" y=\"24\"，数字基线经过刻度高度24。"
+    ],
+    "intent": "在图下写春分",
+    "key": [
+      "text 元素",
+      "text 元素"
+    ],
+    "id": 100181,
+    "ch": 11
+  },
+  {
+    "cn": "局部文字片段",
+    "en": "tspan",
+    "path": [
+      "矢量设计",
+      "SVG绘图",
+      "图文标记"
+    ],
+    "alias": "分段文字",
+    "label": "MDN · SVG tspan",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/tspan",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "圈定片段",
+      "改局部",
+      "看衔接"
+    ],
+    "desc": "在同一个文字元素中单独调整某段字符的位置或样式。",
+    "why": "把需要改变的几个字包成一段。相对偏移接着当前排字位置计算，绝对坐标适合另起一行。",
+    "names": [
+      "公式",
+      "副标题"
+    ],
+    "plain": [
+      "把平方的2往上挪。",
+      "第二行回到原来的左边。"
+    ],
+    "p": "为公式配置 SVG 的 tspan 元素。横排面积单位中，数字2单独上移5个单位并用10px字。",
+    "ex": "为副标题配置 SVG 的 tspan 元素。首行从(8,20)起，第二行从x为8处另起，基线下移16。",
+    "results": [
+      "dy=\"-5\" font-size=\"10\"，2高于原基线。",
+      "x=\"8\" dy=\"16\"，新基线在36。"
+    ],
+    "intent": "把平方的2往上挪",
+    "key": [
+      "tspan 元素",
+      "tspan 元素"
+    ],
+    "id": 100182,
+    "ch": 11
+  },
+  {
+    "cn": "沿路径排字",
+    "en": "textPath",
+    "path": [
+      "矢量设计",
+      "SVG绘图",
+      "图文标记"
+    ],
+    "alias": "曲线文字",
+    "label": "MDN · SVG textPath",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/textPath",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "选择曲线",
+      "确定方向",
+      "对准位置"
+    ],
+    "desc": "将文字放到指定路径上，使字形朝向随路径走势变化。",
+    "why": "先看路径从哪端出发。沿线居中时，先把起始偏移放到半程，再用文字中点对准它。",
+    "names": [
+      "徽章",
+      "路线"
+    ],
+    "plain": [
+      "沿弧线居中写队名。",
+      "从路线四分之一处开始写名称。"
+    ],
+    "p": "为徽章配置 SVG 的 textPath 元素。弧线标识arc，队名中点对准弧线中点。",
+    "ex": "为路线配置 SVG 的 textPath 元素。路径标识road，文字按起点对齐，从全长25%开始。",
+    "results": [
+      "href=\"#arc\" startOffset=\"50%\" text-anchor=\"middle\"，两侧余弧等长。",
+      "href=\"#road\" startOffset=\"25%\"，前四分之一留空。"
+    ],
+    "intent": "沿弧线居中写队名",
+    "key": [
+      "textPath 元素",
+      "textPath 元素"
+    ],
+    "id": 100183,
+    "ch": 11
+  },
+  {
+    "cn": "路径标记",
+    "en": "marker",
+    "path": [
+      "矢量设计",
+      "SVG绘图",
+      "图文标记"
+    ],
+    "alias": "端点符号",
+    "label": "MDN · SVG marker",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/marker",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "画符号",
+      "定参考点",
+      "绑路径"
+    ],
+    "desc": "把预先定义的箭头或圆点放在路径起点、终点或中间顶点。",
+    "why": "箭头尖要对齐线尾，先把参考点放在尖端。再让方向自动跟随线段，转弯后箭头仍指向前方。",
+    "names": [
+      "流程图",
+      "站点图"
+    ],
+    "plain": [
+      "箭头跟着连线方向转。",
+      "拐弯处标圆点，两头不要。"
+    ],
+    "p": "为流程图配置 SVG 的 marker 元素。箭头标识tip，尖在(8,4)，绑定到线尾并自动定向。",
+    "ex": "为站点图配置 SVG 的 marker 元素。四个顶点的开放折线，仅在中间顶点引用dot标记。",
+    "results": [
+      "refX=\"8\" refY=\"4\" orient=\"auto\"，线设 marker-end=\"url(#tip)\"。",
+      "marker-mid=\"url(#dot)\"，两个中间顶点各出现一枚圆点。"
+    ],
+    "intent": "箭头跟着连线方向转",
+    "key": [
+      "marker 元素",
+      "marker 元素"
+    ],
+    "id": 100184,
+    "ch": 11
+  },
+  {
+    "cn": "图形定义区",
+    "en": "defs",
+    "path": [
+      "矢量设计",
+      "SVG绘图",
+      "图文标记"
+    ],
+    "alias": "定义容器",
+    "label": "MDN · SVG defs",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/defs",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "存资源",
+      "起标识",
+      "按需引用"
+    ],
+    "desc": "集中存放要被引用的图形资源，定义本身不直接绘出。",
+    "why": "重复图形可先放进定义区，避免原点多出一份样本。给每项独立标识，引用时才分得清。",
+    "names": [
+      "星空",
+      "图例"
+    ],
+    "plain": [
+      "存一颗星只画三份。",
+      "两个矩形共用一种渐变。"
+    ],
+    "p": "为星空配置 SVG 的 defs 元素。把star放入定义区，通过三次引用绘制，计算可见数量。",
+    "ex": "为图例配置 SVG 的 defs 元素。把渐变sea放入定义区，给出两处填充引用。",
+    "results": [
+      "定义区里的原星不显示，三次独立引用共画三颗。",
+      "只定义一次sea，两个矩形都设 fill=\"url(#sea)\"。"
+    ],
+    "intent": "存一颗星只画三份",
+    "key": [
+      "defs 元素",
+      "defs 元素"
+    ],
+    "id": 100185,
+    "ch": 11
+  },
+  {
+    "cn": "视盒",
+    "en": "viewBox",
+    "path": [
+      "矢量设计",
+      "SVG绘图",
+      "坐标与缩放"
+    ],
+    "alias": "内部坐标范围",
+    "label": "MDN · SVG viewBox",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/viewBox",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "定起点",
+      "给跨度",
+      "映入视口"
+    ],
+    "desc": "四个数规定内部坐标的起点和宽高，决定哪块坐标范围映入视口。",
+    "why": "后两个数表示跨度。起点不为零时，将它们分别加到起点上才得到右下角坐标。",
+    "names": [
+      "图标",
+      "局部图"
+    ],
+    "plain": [
+      "让24格图标放大一倍。",
+      "只展示图纸中间这一块。"
+    ],
+    "p": "为图标设置 SVG 的 viewBox 属性。内部从原点起24见方，映入48px方形视口，说明显示效果。",
+    "ex": "为局部图设置 SVG 的 viewBox 属性。从(20,10)起取宽60高40的区域，视口同宽高比，隐藏溢出，说明显示效果。",
+    "results": [
+      "viewBox=\"0 0 24 24\"，每个内部单位对应2px。",
+      "viewBox=\"20 10 60 40\"，右下角为(80,50)。"
+    ],
+    "intent": "让24格图标放大一倍",
+    "key": [
+      "viewBox",
+      "viewBox"
+    ],
+    "id": 100186,
+    "ch": 10
+  },
+  {
+    "cn": "视盒适配",
+    "en": "preserveAspectRatio",
+    "path": [
+      "矢量设计",
+      "SVG绘图",
+      "坐标与缩放"
+    ],
+    "alias": "视口对齐",
+    "label": "MDN · SVG preserveAspectRatio",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/preserveAspectRatio",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "比较比例",
+      "选择缩放",
+      "确定对齐"
+    ],
+    "desc": "内部坐标范围与外框比例不同时，指定对齐方向和缩放策略。",
+    "why": "先决定能不能裁边。完整放入按较小缩放倍数，铺满按较大倍数，再选余白或裁边出现在哪一侧。",
+    "names": [
+      "校徽",
+      "封面"
+    ],
+    "plain": [
+      "宽徽标在方框里完整居中。",
+      "宽图铺满方框，左边保留。"
+    ],
+    "p": "为校徽设置 SVG 的 preserveAspectRatio 属性。视盒宽200高100，在100方框内等比放全并居中，说明显示效果。",
+    "ex": "为封面设置 SVG 的 preserveAspectRatio 属性。视盒宽200高100，等比铺满100方框，靠左，隐藏溢出，说明显示效果。",
+    "results": [
+      "preserveAspectRatio=\"xMidYMid meet\"，上下各空25。",
+      "preserveAspectRatio=\"xMinYMid slice\"，右侧裁去100。"
+    ],
+    "intent": "宽徽标在方框里完整居中",
+    "key": [
+      "preserveAspectRatio",
+      "preserveAspectRatio"
+    ],
+    "id": 100187,
+    "ch": 10
+  },
+  {
+    "cn": "图形坐标变换",
+    "en": "transform",
+    "path": [
+      "矢量设计",
+      "SVG绘图",
+      "坐标与缩放"
+    ],
+    "alias": "局部坐标变换",
+    "label": "MDN · SVG transform",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/transform",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "挑样点",
+      "按序计算",
+      "验位置"
+    ],
+    "desc": "用平移、缩放或旋转改变一组矢量坐标映到画布上的位置。",
+    "why": "多次变换顺序会改变结果。测试时只追踪一个点，按变换列表从右向左对点做运算。",
+    "names": [
+      "标记",
+      "图纸"
+    ],
+    "plain": [
+      "把点放大后再移开。",
+      "先移开的点再放大。"
+    ],
+    "p": "为标记设置 SVG 的 transform 属性。点(3,2)相对原点放大两倍，再向右移10，说明显示效果。",
+    "ex": "为图纸设置 SVG 的 transform 属性。点(3,2)先向右移10，再相对原点放大两倍，说明显示效果。",
+    "results": [
+      "transform=\"translate(10 0) scale(2)\"，结果(16,4)。",
+      "transform=\"scale(2) translate(10 0)\"，结果(26,4)。"
+    ],
+    "intent": "把点放大后再移开",
+    "key": [
+      "transform",
+      "transform"
+    ],
+    "id": 100188,
+    "ch": 10
+  },
+  {
+    "cn": "路径长度标定",
+    "en": "pathLength",
+    "path": [
+      "矢量设计",
+      "SVG绘图",
+      "坐标与缩放"
+    ],
+    "alias": "路径归一化",
+    "label": "MDN · SVG pathLength",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/pathLength",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "量全长",
+      "设刻度",
+      "用数字"
+    ],
+    "desc": "给真实长度不同的路径指定统一计量尺度，方便按比例控制描边。",
+    "why": "将整条路径标为100后，以无单位数字表示比例。虚线中的百分号还涉及视口，容易得到不同结果。",
+    "names": [
+      "圆环",
+      "路线"
+    ],
+    "plain": [
+      "进度环走到四分之三。",
+      "路线按十份只亮前三份。"
+    ],
+    "p": "为圆环设置 SVG 的 pathLength 属性。圆周标为100，平头描边，只显前75份，给出虚线数值，说明显示效果。",
+    "ex": "为路线设置 SVG 的 pathLength 属性。将长度为200的直线标为10，平头描边，只显前三份，说明显示效果。",
+    "results": [
+      "pathLength=\"100\" stroke-dasharray=\"75 25\"，余四分之一空白。",
+      "pathLength=\"10\" stroke-dasharray=\"3 7\"，实际显示60。"
+    ],
+    "intent": "进度环走到四分之三",
+    "key": [
+      "pathLength",
+      "pathLength"
+    ],
+    "id": 100189,
+    "ch": 10
+  },
+  {
+    "cn": "非缩放描边",
+    "en": "vector-effect",
+    "path": [
+      "矢量设计",
+      "SVG绘图",
+      "坐标与缩放"
+    ],
+    "alias": "固定线宽",
+    "label": "MDN · SVG vector-effect",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/vector-effect",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "量线宽",
+      "放大图形",
+      "检查笔画"
+    ],
+    "desc": "让图形几何尺寸随坐标变换变化，同时保持屏幕上的描边宽度。",
+    "why": "地图放大后若路线压住地名，可让笔画保持原粗细。把属性加到实际绘制路径的元素上。",
+    "names": [
+      "地图",
+      "图例"
+    ],
+    "plain": [
+      "地图放大三倍，路别变粗。",
+      "比较普通描边放大后的粗细。"
+    ],
+    "p": "为地图设置 SVG 的 vector-effect 属性。路径原描边2px，内部坐标放大三倍，保持线宽，说明显示效果。",
+    "ex": "为图例设置 SVG 的 vector-effect 属性。关闭特殊效果，原线宽3，坐标等比放大两倍，说明显示效果。",
+    "results": [
+      "vector-effect=\"non-scaling-stroke\"，路线仍为2px粗。",
+      "vector-effect=\"none\"，线宽随图形变成6。"
+    ],
+    "intent": "地图放大三倍，路别变粗",
+    "key": [
+      "vector-effect",
+      "vector-effect"
+    ],
+    "id": 100190,
+    "ch": 10
+  },
+  {
+    "cn": "描边宽度",
+    "en": "stroke-width",
+    "path": [
+      "矢量设计",
+      "SVG着色",
+      "线条控制"
+    ],
+    "alias": "线条粗细",
+    "label": "MDN · SVG stroke-width",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/stroke-width",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "量路径",
+      "加笔画",
+      "算外缘"
+    ],
+    "desc": "决定沿路径中心线绘制的笔画有多宽，通常向两侧各伸一半。",
+    "why": "要把线放进指定范围，先从边缘退回半个线宽。圆的实际外径也要把两侧多出的部分算进去。",
+    "names": [
+      "圆章",
+      "分隔带"
+    ],
+    "plain": [
+      "半径十的圆描完外径要二十四。",
+      "水平线占满六格高。"
+    ],
+    "p": "为圆章设置 SVG 的 stroke-width 属性。半径10，已有描边颜色，反算所需线宽，说明显示效果。",
+    "ex": "为分隔带设置 SVG 的 stroke-width 属性。中心线在y为8处，描边覆盖y从5到11，说明显示效果。",
+    "results": [
+      "stroke-width=\"4\"，外半径12，内半径8。",
+      "stroke-width=\"6\"，上下各占3。"
+    ],
+    "intent": "半径十的圆描完外径要二十四",
+    "key": [
+      "stroke-width",
+      "stroke-width"
+    ],
+    "id": 100191,
+    "ch": 2
+  },
+  {
+    "cn": "描边端帽",
+    "en": "stroke-linecap",
+    "path": [
+      "矢量设计",
+      "SVG着色",
+      "线条控制"
+    ],
+    "alias": "线头形状",
+    "label": "MDN · SVG stroke-linecap",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/stroke-linecap",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "找端点",
+      "选收笔",
+      "算总长"
+    ],
+    "desc": "控制开放路径两端的收笔方式，可平切、圆收或方形延长。",
+    "why": "圆头和方头会向两端各多伸半个线宽。需要按坐标精确对齐进度起止点时，可选平切。",
+    "names": [
+      "短横线",
+      "进度线"
+    ],
+    "plain": [
+      "一根圆头线最后多长。",
+      "颜色必须刚好停在刻度。"
+    ],
+    "p": "为短横线设置 SVG 的 stroke-linecap 属性。水平路径长20，线宽4，两端圆收，说明显示效果。",
+    "ex": "为进度线设置 SVG 的 stroke-linecap 属性。水平路径长20，线宽4，两端平切，说明显示效果。",
+    "results": [
+      "stroke-linecap=\"round\"，总长24。",
+      "stroke-linecap=\"butt\"，总长20。"
+    ],
+    "intent": "一根圆头线最后多长",
+    "key": [
+      "stroke-linecap",
+      "stroke-linecap"
+    ],
+    "id": 100192,
+    "ch": 2
+  },
+  {
+    "cn": "描边连接",
+    "en": "stroke-linejoin",
+    "path": [
+      "矢量设计",
+      "SVG着色",
+      "线条控制"
+    ],
+    "alias": "折角样式",
+    "label": "MDN · SVG stroke-linejoin",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/stroke-linejoin",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "找到折点",
+      "选接法",
+      "看外角"
+    ],
+    "desc": "控制同一路径上相邻两段笔画在拐角处的连接轮廓。",
+    "why": "转角越尖，尖接可能伸得越远。小图标想控制尖角长度，可直接改为削平或圆角连接。",
+    "names": [
+      "路线",
+      "折纸"
+    ],
+    "plain": [
+      "转弯的地方柔和些。",
+      "把尖角削平。"
+    ],
+    "p": "为路线设置 SVG 的 stroke-linejoin 属性。连续折线的连接处做圆角，说明显示效果。",
+    "ex": "给折纸的 SVG 连续折线设置 stroke-linejoin，把外侧交角直接切成斜边。只给这个属性及一句效果说明。",
+    "results": [
+      "stroke-linejoin=\"round\"，外角由弧线连接。",
+      "stroke-linejoin=\"bevel\"，外侧出现一条短直边。"
+    ],
+    "intent": "转弯的地方柔和些",
+    "key": [
+      "stroke-linejoin",
+      "stroke-linejoin"
+    ],
+    "id": 100193,
+    "ch": 2
+  },
+  {
+    "cn": "虚线序列",
+    "en": "stroke-dasharray",
+    "path": [
+      "矢量设计",
+      "SVG着色",
+      "线条控制"
+    ],
+    "alias": "虚实节奏",
+    "label": "MDN · SVG stroke-dasharray",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/stroke-dasharray",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "定实段",
+      "定空段",
+      "重复"
+    ],
+    "desc": "用一列长度交替规定描边的实线段和空白段，循环绘制。",
+    "why": "先算一轮的总长度。想让路径正好走完整轮数，可以让全长是周期的整数倍，并用平头收笔。",
+    "names": [
+      "票根",
+      "地图"
+    ],
+    "plain": [
+      "每段四格空两格。",
+      "一长一短地重复。"
+    ],
+    "p": "为票根设置 SVG 的 stroke-dasharray 属性。长60直线，平头，实4空2，算周期数，说明显示效果。",
+    "ex": "为地图设置 SVG 的 stroke-dasharray 属性。平头描边，长线8、空3、短线2、空3，说明显示效果。",
+    "results": [
+      "stroke-dasharray=\"4 2\"，共十轮。",
+      "stroke-dasharray=\"8 3 2 3\"，每16个单位重复。"
+    ],
+    "intent": "每段四格空两格",
+    "key": [
+      "stroke-dasharray",
+      "stroke-dasharray"
+    ],
+    "id": 100194,
+    "ch": 2
+  },
+  {
+    "cn": "虚线偏移",
+    "en": "stroke-dashoffset",
+    "path": [
+      "矢量设计",
+      "SVG着色",
+      "线条控制"
+    ],
+    "alias": "虚线相位",
+    "label": "MDN · SVG stroke-dashoffset",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/stroke-dashoffset",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "求周期",
+      "取余数",
+      "看开头"
+    ],
+    "desc": "移动虚线序列的起算位置，让同一个周期从不同部分开始。",
+    "why": "正偏移会从序列中更靠后的位置起画。先用整周期取余，就能判断开头落在实段还是空段。",
+    "names": [
+      "路标",
+      "装饰线"
+    ],
+    "plain": [
+      "开头先留一段空白。",
+      "整体挪了一轮还会变吗。"
+    ],
+    "p": "为路标设置 SVG 的 stroke-dashoffset 属性。平头虚线为6实4空，正向跳过首段实线，说明显示效果。",
+    "ex": "为装饰线设置 SVG 的 stroke-dashoffset 属性。平头虚线为6实4空，正偏移一个完整周期，说明显示效果。",
+    "results": [
+      "stroke-dashoffset=\"6\"，开头空4再画6。",
+      "stroke-dashoffset=\"10\"，起点仍是完整6格实线。"
+    ],
+    "intent": "开头先留一段空白",
+    "key": [
+      "stroke-dashoffset",
+      "stroke-dashoffset"
+    ],
+    "id": 100195,
+    "ch": 2
+  },
+  {
+    "cn": "填充规则",
+    "en": "fill-rule",
+    "path": [
+      "矢量设计",
+      "SVG着色",
+      "填色与顺序"
+    ],
+    "alias": "内外判定",
+    "label": "MDN · SVG fill-rule",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/fill-rule",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "画双环",
+      "选算法",
+      "看中心"
+    ],
+    "desc": "判断复合路径里的局部区域应当涂色还是留空。",
+    "why": "两个同向嵌套的闭合轮廓，用奇偶规则会挖出孔。若按绕行方向累加，两圈同向时内部仍有颜色。",
+    "names": [
+      "圆环",
+      "圆牌"
+    ],
+    "plain": [
+      "两圈同向也要留洞。",
+      "保留双圈中心颜色。"
+    ],
+    "p": "为圆环设置 SVG 的 fill-rule 属性。一条复合路径含同向内外圆，按穿越次数奇偶填色，说明显示效果。",
+    "ex": "为圆牌设置 SVG 的 fill-rule 属性。同向嵌套两圈构成一条复合路径，按非零绕数填充，说明显示效果。",
+    "results": [
+      "fill-rule=\"evenodd\"，中心穿过两条边，留空。",
+      "fill-rule=\"nonzero\"，中心绕数绝对值为2，填实。"
+    ],
+    "intent": "两圈同向也要留洞",
+    "key": [
+      "fill-rule",
+      "fill-rule"
+    ],
+    "id": 100196,
+    "ch": 9
+  },
+  {
+    "cn": "填充不透明度",
+    "en": "fill-opacity",
+    "path": [
+      "矢量设计",
+      "SVG着色",
+      "填色与顺序"
+    ],
+    "alias": "填色透明度",
+    "label": "MDN · SVG fill-opacity",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/fill-opacity",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "选填色",
+      "降不透明度",
+      "保留边线"
+    ],
+    "desc": "单独改变图形内部颜色的不透明程度，保留描边原有强度。",
+    "why": "把区域填充和边界线分开控制，叠在底图上时既能看清下面的纹理，也能读出边界。",
+    "names": [
+      "区域图",
+      "空心章"
+    ],
+    "plain": [
+      "区域淡一点，边线要清楚。",
+      "暂时隐藏实心颜色。"
+    ],
+    "p": "为区域图设置 SVG 的 fill-opacity 属性。原色不透明，仅让填充保留三成不透明度，说明显示效果。",
+    "ex": "为空心章设置 SVG 的 fill-opacity 属性。仅把填充降到全透明，已设实线描边，说明显示效果。",
+    "results": [
+      "fill-opacity=\"0.3\"，底图透出，描边不变。",
+      "fill-opacity=\"0\"，只看到外轮廓。"
+    ],
+    "intent": "区域淡一点，边线要清楚",
+    "key": [
+      "fill-opacity",
+      "fill-opacity"
+    ],
+    "id": 100197,
+    "ch": 9
+  },
+  {
+    "cn": "绘制顺序",
+    "en": "paint-order",
+    "path": [
+      "矢量设计",
+      "SVG着色",
+      "填色与顺序"
+    ],
+    "alias": "填描次序",
+    "label": "MDN · SVG paint-order",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/paint-order",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "先描边",
+      "再填色",
+      "看重叠"
+    ],
+    "desc": "指定填色、描边和标记的先后顺序，后画的部分会覆盖前面。",
+    "why": "粗描边容易盖住字内细节。先描边再用实色填充，压住笔画向内延伸的那一半，文字轮廓会更清楚。",
+    "names": [
+      "地图字",
+      "圆章"
+    ],
+    "plain": [
+      "白色外圈别吃掉黑字。",
+      "让轮廓压在底色上。"
+    ],
+    "p": "为地图字设置 SVG 的 paint-order 属性。文字有白描边和不透明黑填充，先画描边，说明显示效果。",
+    "ex": "为圆章设置 SVG 的 paint-order 属性。按默认顺序先填色再描边，说明显示效果。",
+    "results": [
+      "paint-order=\"stroke fill\"，内侧白边被黑色盖住。",
+      "paint-order=\"normal\"，笔画内侧压住底色。"
+    ],
+    "intent": "白色外圈别吃掉黑字",
+    "key": [
+      "paint-order",
+      "paint-order"
+    ],
+    "id": 100198,
+    "ch": 9
+  },
+  {
+    "cn": "文字锚点",
+    "en": "text-anchor",
+    "path": [
+      "矢量设计",
+      "SVG绘图",
+      "文字定位"
+    ],
+    "alias": "文本对齐点",
+    "label": "MDN · SVG text-anchor",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/text-anchor",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "定坐标",
+      "选锚点",
+      "算起点"
+    ],
+    "desc": "指定一段文字的开头、中点或末端与给定坐标对齐。",
+    "why": "横排从左读时，数字末端对齐能使表格个位落在一条线上。标题居中则让文字中点对准画布中心。",
+    "names": [
+      "标题",
+      "数值"
+    ],
+    "plain": [
+      "在两百宽的图上居中。",
+      "列尾数字靠右。"
+    ],
+    "p": "为标题设置 SVG 的 text-anchor 属性。横排标题宽80，锚点x为100，按中点对齐，说明显示效果。",
+    "ex": "为数值设置 SVG 的 text-anchor 属性。从左读，文字宽30，末端对齐x为90，说明显示效果。",
+    "results": [
+      "text-anchor=\"middle\"，文字从60排到140。",
+      "text-anchor=\"end\"，文字从60排到90。"
+    ],
+    "intent": "在两百宽的图上居中",
+    "key": [
+      "text-anchor",
+      "text-anchor"
+    ],
+    "id": 100199,
+    "ch": 9
+  },
+  {
+    "cn": "指定文字长度",
+    "en": "textLength",
+    "path": [
+      "矢量设计",
+      "SVG绘图",
+      "文字定位"
+    ],
+    "alias": "文本目标宽度",
+    "label": "MDN · SVG textLength",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/textLength",
+    "reviewed": "2026-12-21",
+    "flow": [
+      "量原宽",
+      "设目标",
+      "选调整法"
+    ],
+    "desc": "规定一段矢量文字应当占据的长度，可调整间距或同时调整字形。",
+    "why": "若希望字形不变，优先只调间距。要缩短的幅度较大时，再考虑同时压缩字形并检查可读性。",
+    "names": [
+      "刻字",
+      "铭牌"
+    ],
+    "plain": [
+      "四字题名等距拉开一点。",
+      "英文商标连字形一起压窄。"
+    ],
+    "p": "为刻字设置 SVG 的 textLength 属性。原宽72，目标宽84，仅调间距，给出长度和调整方式，说明显示效果。",
+    "ex": "为铭牌设置 SVG 的 textLength 属性。原宽100，目标90，字形和间距同步缩放，说明显示效果。",
+    "results": [
+      "textLength=\"84\" lengthAdjust=\"spacing\"，总宽增加12。",
+      "textLength=\"90\" lengthAdjust=\"spacingAndGlyphs\"，横向缩到九成。"
+    ],
+    "intent": "四字题名等距拉开一点",
+    "key": [
+      "textLength",
+      "textLength"
+    ],
+    "id": 100200,
+    "ch": 9
+  }
+]

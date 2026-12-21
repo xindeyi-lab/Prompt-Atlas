@@ -11,10 +11,16 @@ down:'M6 9l6 6 6-6',close:'M5 5l14 14M19 5L5 19',check:'M4 13l5 5L20 6',
 }
 function icon(n){return `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${icons[n]}"/></svg>`}
 document.querySelectorAll('[data-i]').forEach(e=>e.innerHTML=icon(e.dataset.i))
-const all=chapters.rows,templates=chapters.templates,library=[]
-for(const d of all.concat(templates))library[d.id-1]=d
-const picks=[77,202,95,63,82,115,78,239,73,15,131,91,122,88,109,241,148,102]
+const all=chapters.rows,templates=chapters.templates,library=Object.create(null)
+const catalog=all.concat(templates)
+for(const d of catalog)library[d.id-1]=d
+const editionDate=all.findLast(d=>d.edition)?.edition
+const featured=all.filter(d=>editionDate&&d.edition===editionDate)
+$('edition').textContent='新增 '+featured.length
+$('edition').hidden=!featured.length
+const picks=[77,202,100482,63,100111,82,100462,100001,100201,95,100351,100486,78,100408,100331,100466,100178,100390]
 const order=[...picks.map(i=>library[i-1]).filter(Boolean),...all.filter(d=>!picks.includes(d.id))]
+const featuredOrder=order.filter(d=>editionDate&&d.edition===editionDate)
 let page='all',q='',list=false,limit=18,active=0,rows=[],marks=new Set,paused=true,saveOK=true
 const dlg=$('dialog'),key='prompt-atlas-favorites-v1',input=$('query')
 try{marks=new Set(JSON.parse(localStorage.getItem(key)||'[]').filter(i=>library[i-1]))}catch{saveOK=false}
@@ -119,14 +125,15 @@ function catalogTree(src,k=0,p=''){
 function render(){
  $('nSave').textContent=marks.size||''
  for(let b of document.querySelectorAll('nav button,.save'))b.classList.toggle('on',b.dataset.nav===page)
- let src=page==='all'?all:page==='daily'?all.filter(d=>d.date===day):page==='templates'?templates:library.filter(d=>marks.has(d.id))
+ let src=page==='all'?all:page==='edition'?featured:page==='daily'?all.filter(d=>d.date===day):page==='templates'?templates:catalog.filter(d=>marks.has(d.id))
  let full=q?search(src,q):src
  rows=full.filter(d=>(d.path.join('/')+'/').startsWith(branch))
  if(!q&&!branch&&page==='all')rows=order
+ if(!q&&!branch&&page==='edition')rows=featuredOrder
 
  let cats=`<button class="cat ${branch?'':'on'}" data-node="">${icon('grid')} 全部专业<small>${full.length}</small></button>`+catalogTree(full)
  $('cat').innerHTML=$('mcat').innerHTML=cats
- $('heading').textContent=branch?branch.split('/').at(-2):q?'搜索结果':({all:'全部词条',save:'我的收藏',templates:'组合示例',daily:'每日上新'})[page]
+ $('heading').textContent=branch?branch.split('/').at(-2):q?'搜索结果':({all:'全部词条',save:'我的收藏',templates:'组合示例',daily:'每日上新',edition:'本期新增'})[page]
  $('total').textContent=rows.length
  $('random').hidden=rows.length<2
  $('intro').innerHTML=page==='daily'?`<select id="day" aria-label="选择收录日期">${dates.map(t=>`<option ${t===day?'selected':''}>${t}</option>`).join('')}</select>`:''
@@ -182,7 +189,7 @@ document.addEventListener('keydown',e=>{
  if(document.querySelector('dialog[open]')||e.isComposing)return
  if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();input.focus();input.select()}
  if(e.key==='Escape'&&document.activeElement===input){input.value='';input.oninput();input.blur()}
- if(e.key==='Enter'&&document.activeElement===input&&q&&rows.length){input.blur();openCard(rows[0].id)}
+ if(e.key==='Enter'&&document.activeElement===input&&q&&rows.length){e.preventDefault();input.blur();openCard(rows[0].id)}
 })
 if(!/Mac/.test(navigator.platform))document.querySelector('kbd').textContent='Ctrl K'
 const aliases={95:'推镜头 拉镜头 dolly',96:'推镜头 光学变焦',63:'声画分离 J剪',64:'声画分离 L剪',121:'归因 UTM',51:'黄金三秒 hook',77:'背景虚化 模糊 光圈',7:'JSON',11:'RAG',135:'转化率 漏斗',115:'完播率',114:'完播率'}

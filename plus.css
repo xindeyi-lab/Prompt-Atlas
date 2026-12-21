@@ -12,6 +12,12 @@
 .summary button{font-size:13px;color:#35584c;padding:3px 8px;border-radius:6px;background:#e7ece3db}
 .summary button:hover{background:#d8e4d4}
 #intro:empty{display:none}
+#edition{color:#a54a2a;font-variant-numeric:tabular-nums}
+.introterm,.outcome,.navfoot a,.cardtext,.cat,.common,#variants button{min-width:0;overflow-wrap:anywhere}
+.outcome p{white-space:pre-wrap}
+.tit span,.introterm small{overflow-wrap:anywhere;max-width:100%}
+@media(max-width:1060px){.bar nav{gap:15px}.bar nav button{font-size:14px}.bar{column-gap:20px}}
+@media(max-width:720px){.bar nav{justify-content:space-between;gap:6px}}
 #day{padding:5px 12px;color:#365446;border:1px solid #d6dcd2;border-radius:7px;background:transparent;margin-bottom:14px}
 .cardbase .morelink{color:#4a695e;line-height:24px}
 .cardbase .morelink:before{display:none}

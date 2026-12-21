@@ -47,6 +47,32 @@ def validate(d):
     require(d.get("state", "") in ("", "待复测", "已失效"), name)
 
 
+def collection(folder):
+    """Large editions have permanent IDs, independent of the daily sequence."""
+    day = date.fromisoformat(folder.name).isoformat()
+    entries = []
+    for part in sorted(folder.glob("*.json")):
+        for d in json.loads(read(part)):
+            require(d["reviewed"] == day and d["id"] >= 100001, d["cn"])
+            require(0 <= d["ch"] < 15 and "date" not in d, d["cn"])
+            require(len(d["flow"]) == 3 and all(0 < len(t) <= 6 and not re.search(r'[<>"]', t)
+                    for t in d["flow"]), d["cn"])
+            d.update(edition=day, topic=part.stem)
+            entries.append(d)
+    require(len(entries) == 500, folder)
+    tests = json.loads(read(Path("reviews") / f"collection-{day}.json"))
+    by_name = {d["cn"]: d for d in entries}
+    require(len(tests) == len({t["cn"] for t in tests}) == 50, day)
+    for t in tests:
+        d = by_name[t["cn"]]
+        require(t["field"] in ("p", "ex") and t["input"] == d[t["field"]], d["cn"])
+        require(t["date"] == day and t["verdict"] in ("通过", "待复测", "已失效"), d["cn"])
+        require(all(t[k] for k in ("model", "result", "output", "issue", "previous")), d["cn"])
+        if t["verdict"] != "通过":
+            d["state"] = t["verdict"]
+    return sorted(entries, key=lambda d: d["id"])
+
+
 def load_atlas():
     rows, templates = json.loads(read("base.json"))
     rows.sort(key=lambda x: x["ch"] != 8)
@@ -75,6 +101,8 @@ def load_atlas():
                     for v in d["flow"]), d["cn"])
             d.update(id=201 + n * 50 + i, ch=[9, 2, 0, 6, 5][i // 10], date=day)
             rows.append(d)
+    for folder in sorted(Path("collections").glob("????-??-??")):
+        rows.extend(collection(folder))
     for d in rows:
         validate(d)
     for d in templates:
@@ -91,17 +119,26 @@ def load_atlas():
 def handbook(rows, templates, day):
     md = ["# 一词 · Prompt Atlas", "用自己的话，找到专业的说法。",
           f"新的一 出品 · {len(rows)} 个词条 · {len(templates)} 个组合示例 · {day}"]
+    def literal(s):
+        # Preserve regular expressions, SVG markup and punctuation in Markdown.
+        return re.sub(r'([\\`*_<>[\]])', r'\\\1', s)
+
     def lesson(d, heading):
-        md.extend([heading, d["desc"]])
+        fmt = literal if d.get("topic") in ("code", "design", "sheet") else str
+        md.extend([heading, fmt(d["desc"])])
         if d["why"] != d["desc"]:
-            md.append(d["why"])
+            md.append(fmt(d["why"]))
         for i, title in enumerate(d["names"]):
-            prompt = d[["p", "ex"][i]].replace("<", "&lt;").replace(">", "&gt;")
+            prompt = d[["p", "ex"][i]]
+            left, term, right = prompt.partition(d["key"][i])
             if not d.get("template"):
                 md.append(f"###### {title}")
-            md.extend(["**日常说法**　" + d["plain"][i],
-                       "**专业说法**　" + prompt.replace(d["key"][i], "**" + d["key"][i] + "**", 1),
-                       "**效果示例**　" + d["results"][i]])
+            result = d["results"][i]
+            if fmt is literal:
+                result = "`` " + result + " ``"
+            md.extend(["**日常说法**　" + fmt(d["plain"][i]),
+                       "**专业说法**　" + literal(left) + "**" + literal(term) + "**" + literal(right),
+                       "**效果示例**　" + result])
         if d.get("url"):
             md.append(f"[{d['label']}]({d['url']})")
     def section(group, depth):
@@ -128,7 +165,7 @@ def build():
                for d in rows if d.get("state")!="已失效"]
     data = json.dumps({"rows": visible, "templates": templates}, ensure_ascii=False, separators=(",", ":"))
     require(not re.search(r"房地产|地产|房号|户型|购房|公摊|套内|楼盘|房源|售楼|置业|开发商|房产|看房|建筑面积|量房|楼栋", data), "Out-of-scope entry")
-    scripts = "\n".join(read(f"{x}.js") for x in ("scene", "art", "draw", "more", "studio", "main"))
+    scripts = "\n".join(read(f"{x}.js") for x in ("scene", "art", "draw", "more", "design", "diagrams", "studio", "main"))
     html = (read("shell.html").replace("__STYLE__", read("style.css") + read("plus.css"))
             .replace("__SCRIPT__", scripts).replace("__DATA__", data.replace("<", r"\u003c")))
     Path("stage.html").write_text(html, encoding="utf-8")
