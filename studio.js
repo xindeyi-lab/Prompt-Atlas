@@ -1,47 +1,84 @@
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
-const levels=['全部状态','已实测','已核出处','待复测','已失效']
-let level=0,fields=[]
-function record(d){
- const r=d.test
- const practice=d.cases?'<details class="log"><summary>练习题 · 三种输入</summary>'+d.cases.map((v,i)=>'<p><b>'+['正常','缺材料','易混淆'][i]+'</b>　'+esc(v)+'</p>').join('')+'</details>':''
- return practice+`<details class="log"  ${r?'open':''}><summary>${d.status} · ${d.reviewed} ${r?' · '+(r.field==='p'?'基础版':'场景版'):''}</summary>${r?`<p>${esc(r.model)} · ${esc(r.verdict)}</p><p>${esc(r.result)}</p><details><summary>改写前后与实测输出</summary><b>初稿</b><p>${esc(r.previous)}</p><b>修改原因</b><p>${esc(r.issue)}</p><b>实际输入</b><p>${esc(r.input)}</p><b>模型输出</b><pre>${esc(r.output)}</pre></details>`:'<p>可回查原始资料。尚无此版本的模型实测记录。</p>'}</details>`
+const comparisons={
+ 73:['居中','右上交点'],78:['左侧光','右侧光'],
+ 82:['只改选区','整图染色'],95:['移动机位','改变焦距'],96:['移动机位','改变焦距'],
+ 215:['#777777','#767676'],241:['80 BPM','120 BPM']
 }
-function switchPrompt(d,v){
- if(!d.template)drafts[variant]=$('prompt').value
+function openCard(id,scene){
+ document.body.append($('status'))
+ active=id
+ const d=library[id-1],m=rows.findIndex(r=>r.id===id)
+ const pict=picture(d,true),moving=pict.includes('<animate')
+ const nav=rows.length>1
+ const views=comparisons[id]
+ dlg.innerHTML=`<div class="detailbar">
+    <div>${d.path.join('　/　')}</div>
+    ${pin(d.id)}<button class="small" data-close aria-label="关闭">${icon('close')}</button>
+  </div>
+  <div class="lesson" ${attr(d)}>
+   <div class="introterm">
+    <h2 id="detailTitle">${d.cn}<small>${esc(d.en)}</small></h2>
+    <p>${esc(d.desc)}</p>
+   </div>
+   <div class="lessonpic">
+    <div id="visual">${pict}</div>
+    ${views?`<div id="pair" hidden>${views.map((name,i)=>`<div>${sample(id,i)}<div>${name}</div></div>`).join('')}</div>`:''}
+    ${moving||views?`<div class="labtools">${moving?'<button id="motion"></button>':''}${views?'<button id="compare" aria-pressed="false">看对比 ⇄</button>':''}</div>`:''}
+   </div>
+   ${d.template?'':`<p class="why">${esc(d.why)}</p>`}
+   <div class="examples">
+    ${d.template?'':`<div id="variants" role="group" aria-label="使用场景">${d.names.map((n,i)=>`<button data-v="${i}">${esc(n)}</button>`).join('')}</div>`}
+    <section class="common"><h3>日常说法</h3><p id="plain"></p></section>
+    <section class="expert"><h3>专业说法</h3>
+      <p id="professional"></p>
+      <textarea id="prompt" aria-label="修改专业说法" spellcheck="false" hidden></textarea>
+      <div class="act"><button id="copyPrompt" class="btn primary">${icon('copy')}复制提示词</button>
+       <button id="edit">改写</button><button id="undo" hidden>还原</button></div></section>
+    <section class="outcome"><h3>效果示例</h3><p id="result"></p></section>
+   </div>
+  </div>
+  <div class="navfoot">${d.url?`<a target="_blank" rel="noopener noreferrer" href="${esc(d.url)}">${esc(d.label)} ↗</a>`:'<span>组合示例</span>'}
+   ${nav?`<div><button data-step="-1" aria-label="上一条">←</button><span>${m+1} / ${rows.length}</span><button data-step="1" aria-label="下一条">→</button></div>`:''}
+  </div>`
+ variant=0
+ drafts=[d.p,d.ex]
+ switchPrompt(scene??matchingScene(d),true)
+ if(!dlg.open)dlg.showModal()
+ dlg.scrollTop=0
+ if(moving){paused=matchMedia('(prefers-reduced-motion: reduce)').matches;updatePlay()}
+}
+function toggleComparison(){
+ const on=$('pair').hidden
+ $('pair').hidden=!on
+ $('visual').hidden=on
+ if($('motion'))$('motion').hidden=on
+ $('compare').setAttribute('aria-pressed',on)
+ $('compare').textContent=on?'返回图解 ↶':'看对比 ⇄'
+}
+function switchPrompt(v,initial=false){
+ if(!initial)drafts[variant]=$('prompt').value
+ const d=library[active-1]
  variant=v
+ $('plain').textContent=d.plain[v]
+ $('result').textContent=d.results[v]
  $('prompt').value=drafts[v]
- dlg.querySelectorAll('[data-v]').forEach(x=>{x.classList.toggle('chosen',+x.dataset.v===v);x.setAttribute('aria-pressed',+x.dataset.v===v)})
- $('params').hidden=v!==2
+ dlg.querySelectorAll('[data-v]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.v===v))
+ editMode(false)
 }
-function controls(d){
- if(d.template)return ''
- return `<div id="variants"><button data-v="0" class="chosen" aria-pressed="true">基础版</button><button data-v="1">场景版</button><button data-v="2">进阶填空</button></div>
- <div id="params" hidden>${['任务场景','面向读者','交付形式'].map((title,i)=>`<label>${title}<input data-field="${i}" value="${esc(fields[i])}" maxlength="300"></label>`).join('')}<button id="applyFields">生成并替换下方草稿 ↓</button></div>`
-}
-function buildCustom(d){
- let i=0
- const values=[...dlg.querySelectorAll('[data-field]')].map((e,j)=>e.value.trim()||fields[j])
- $('prompt').value=d.pro.replace(/【[^】]+】/g,()=>values[i++])
-}
-function lab(d){
- if(![73,77,78,82,95,96,215,241].includes(d.id))return ''
- const [a,b,note]=({
- 73:['居中','右上交点','固定山景，只移动日轮，观察左侧留白。'],
- 77:['浅景深','深景深','椅子始终清晰，比较远处山脊。'],
- 78:['左侧光','右侧光','只改变光源方向，影子向背光处延伸。'],
- 82:['局部换色','整图染色','对比背景，选区外的像素应保持不变。'],
- 95:['推镜头','变焦','对比相机是否移动，以及视角是否变化。'],
- 96:['推镜头','变焦','机位固定时，改变焦距就能改变取景范围。'],
- 215:['#777777','#767676','白底普通正文，AA 对比度门槛为 4.5∶1。'],
- 241:['80 BPM','120 BPM','四个拍点从零开始，听觉间隔用横向距离表示。']
- })[d.id]
- return `<div class="lab"><strong>单变量对照 · 示意图</strong><div class="pair">${[a,b].map((name,j)=>`<div>${sample(d.id,j)}<small>${name}</small></div>`).join('')}</div>${note}</div>`
+function editMode(on){
+ const d=library[active-1],txt=$('prompt').value,key=d.key[variant]
+ $('professional').hidden=on
+ $('prompt').hidden=!on
+ $('edit').textContent=on?'完成':'改写'
+ $('undo').hidden=!on&&txt===d[variant?'ex':'p']
+ if(on){$('prompt').focus();return}
+ const index=txt.indexOf(key)
+ $('professional').innerHTML=index<0?esc(txt):esc(txt.slice(0,index))+'<mark>'+esc(key)+'</mark>'+esc(txt.slice(index+key.length))
 }
 function sample(id,j){
  if(id===95||id===96)return picture(library[94+j])
  let v=''
  if(id===73)v=rect(0,0,360,194,D)+circ(j?240:180,j?65:97,28,R)+path('M0 111L100 147L260 126L360 99V194H0Z',G)+[120,240].map(x=>line(x,0,x,194,W,2)).join('')+[65,129].map(y=>line(0,y,360,y,W,2)).join('')
- if(id===77){let b=landscape(0,0,360,194);v=(j?b:group(b,'style="filter:blur(5px)"'))+chair(180,124,O,1.5)}
  if(id===78)v=circ(j?295:65,35,22,O)+path(j?'M190 125L58 155H145L207 132Z':'M170 125L302 155H215L153 132Z',M)+rect(148,70,64,65,G,9)+rect(j?190:151,76,18,52,W,7)
  if(id===82)v=rect(0,0,360,194,j?'#a4c4c0':'#f6ebd7')+chair(180,95,G,1.65)
  if(id===215)v=rect(0,0,360,194,'white')+tx(180,88,'阅读样本',32,j?'#767676':'#777777')+tx(180,147,j?'4.54  ✓':'4.48  ×',28,K)
