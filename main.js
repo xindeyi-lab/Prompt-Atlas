@@ -11,16 +11,10 @@ down:'M6 9l6 6 6-6',close:'M5 5l14 14M19 5L5 19',check:'M4 13l5 5L20 6',
 }
 function icon(n){return `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${icons[n]}"/></svg>`}
 document.querySelectorAll('[data-i]').forEach(e=>e.innerHTML=icon(e.dataset.i))
-const all=chapters.rows,templates=chapters.templates,library=Object.create(null)
-const catalog=all.concat(templates)
-for(const d of catalog)library[d.id-1]=d
-const editionDate=all.findLast(d=>d.edition)?.edition
-const featured=all.filter(d=>editionDate&&d.edition===editionDate)
-$('edition').textContent='新增 '+featured.length
-$('edition').hidden=!featured.length
+const all=chapters.rows,library=Object.create(null)
+for(const d of all)library[d.id-1]=d
 const picks=[77,281,132,63,278,82,100462,100001,100222,95,100314,137,78,100408,100331,100466,253,100390]
 const order=[...picks.map(i=>library[i-1]).filter(Boolean),...all.filter(d=>!picks.includes(d.id))]
-const featuredOrder=order.filter(d=>editionDate&&d.edition===editionDate)
 let page='all',q='',list=false,limit=18,active=0,rows=[],marks=new Set,paused=true,saveOK=true
 const dlg=$('dialog'),key='prompt-atlas-favorites-v1',input=$('query')
 try{marks=new Set(JSON.parse(localStorage.getItem(key)||'[]').filter(i=>library[i-1]))}catch{saveOK=false}
@@ -76,7 +70,7 @@ function compact(s){
    .replaceAll('模糊','虚化').replaceAll('拍虚','虚化')
 }
 function matchingScene(d){
- if(!q||d.template)return 0
+ if(!q)return 0
  const key=compact(norm(q))
  if(d.id===82&&/衣服|衣裳|衣物|衬衫|恤/.test(key))return 1
  if(!key)return 0
@@ -125,15 +119,14 @@ function catalogTree(src,k=0,p=''){
 function render(){
  $('nSave').textContent=marks.size||''
  for(let b of document.querySelectorAll('nav button,.save'))b.classList.toggle('on',b.dataset.nav===page)
- let src=page==='all'?all:page==='edition'?featured:page==='daily'?all.filter(d=>d.date===day):page==='templates'?templates:catalog.filter(d=>marks.has(d.id))
+ let src=page==='daily'?all.filter(d=>d.date===day):page==='save'?all.filter(d=>marks.has(d.id)):all
  let full=q?search(src,q):src
  rows=full.filter(d=>(d.path.join('/')+'/').startsWith(branch))
  if(!q&&!branch&&page==='all')rows=order
- if(!q&&!branch&&page==='edition')rows=featuredOrder
 
  let cats=`<button class="cat ${branch?'':'on'}" data-node="">${icon('grid')} 全部专业<small>${full.length}</small></button>`+catalogTree(full)
  $('cat').innerHTML=$('mcat').innerHTML=cats
- $('heading').textContent=branch?branch.split('/').at(-2):q?'搜索结果':({all:'全部词条',save:'我的收藏',templates:'组合示例',daily:'每日上新',edition:'本期新增'})[page]
+ $('heading').textContent=branch?branch.split('/').at(-2):q?'搜索结果':({all:'全部词条',save:'我的收藏',daily:'每日上新'})[page]
  $('total').textContent=rows.length
  $('random').hidden=rows.length<2
  $('intro').innerHTML=page==='daily'?`<select id="day" aria-label="选择收录日期">${dates.map(t=>`<option ${t===day?'selected':''}>${t}</option>`).join('')}</select>`:''

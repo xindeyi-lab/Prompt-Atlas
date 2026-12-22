@@ -2,7 +2,7 @@ function picture(d,large=false){
  ref='x'+(++uid)+'z'
  const i=d.id
  const defs=`<defs><filter id="${ref}blur1" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2"/></filter><filter id="${ref}blur2"><feGaussianBlur stdDeviation="4"/></filter><pattern id="${ref}hatch" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5L5 0" stroke="#304c42" opacity=".35" stroke-width=".8"/></pattern></defs>`
- const inner=d.visual || (d.writing ? writingExample(d) : d.template ? comboVisual(d) : i>=201 ? extraFig(d) : figure(i,large))
+ const inner=d.visual || (d.writing ? writingExample(d) : i>=201 ? extraFig(d) : figure(i,large))
  if(!inner)throw Error('缺少图解 '+i+' '+d.cn)
  const shared = inner.includes(ref+'pine') ? defs.replace('</defs>',pineDefinition()+'</defs>') : defs
  return `<div class="figure"><svg viewBox="0 0 360 194" role="img" aria-label="${d.cn}图解" stroke-linejoin="round" stroke-linecap="round"><title>${d.cn}示意图</title>${shared}${inner}</svg></div>`

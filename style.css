@@ -85,8 +85,7 @@ h2{font-weight:650;font-size:22px;letter-spacing:.015em}
 .list .figure{height:100%;display:flex;align-items:center}
 .list .pin{border:1px solid var(--line)}
 .list .tit{padding-right:32px}
-.list .cardtext p,.template .cardtext p{min-height:0}
-.template .cardtext p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.list .cardtext p{min-height:0}
 #more{text-align:center;margin-top:29px}
 .btn{border:1px solid #dcded6;border-radius:8px;padding:9px 17px;font-size:14px;background:#fffefa}
 .primary{background:#263b34;color:white;border-color:#263b34}

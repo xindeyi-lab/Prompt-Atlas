@@ -24,9 +24,9 @@ function openCard(id,scene){
     ${views?`<div id="pair" hidden>${views.map((name,i)=>`<div>${sample(id,i)}<div>${name}</div></div>`).join('')}</div>`:''}
     ${moving||views?`<div class="labtools">${moving?'<button id="motion"></button>':''}${views?'<button id="compare" aria-pressed="false">看对比 ⇄</button>':''}</div>`:''}
    </div>
-   ${d.template?'':`<p class="why">${esc(d.why)}</p>`}
+   <p class="why">${esc(d.why)}</p>
    <div class="examples">
-    ${d.template?'':`<div id="variants" role="group" aria-label="使用场景">${d.names.map((n,i)=>`<button data-v="${i}">${esc(n)}</button>`).join('')}</div>`}
+    <div id="variants" role="group" aria-label="使用场景">${d.names.map((n,i)=>`<button data-v="${i}">${esc(n)}</button>`).join('')}</div>
     <section class="common"><h3>日常说法</h3><p id="plain"></p></section>
     <section class="expert"><h3>专业说法</h3>
       <p id="professional"></p>
@@ -36,7 +36,7 @@ function openCard(id,scene){
     <section class="outcome"><h3>效果示例</h3><p id="result"></p></section>
    </div>
   </div>
-  <div class="navfoot">${d.url?`<a target="_blank" rel="noopener noreferrer" href="${esc(d.url)}">${esc(d.label)} ↗</a>`:'<span>组合示例</span>'}
+  <div class="navfoot"><a target="_blank" rel="noopener noreferrer" href="${esc(d.url)}">${esc(d.label)} ↗</a>
    ${nav?`<div><button data-step="-1" aria-label="上一条">←</button><span>${m+1} / ${rows.length}</span><button data-step="1" aria-label="下一条">→</button></div>`:''}
   </div>`
  variant=0

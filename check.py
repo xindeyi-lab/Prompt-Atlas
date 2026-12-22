@@ -20,7 +20,7 @@ with sync_playwright() as pw:
     # Decode exactly what a Markdown reader loads. Re-render without text so a
     # title, captions and a background alone cannot pass the illustration test.
     figures = json.load(sys.stdin)
-    expected = p.evaluate("catalog.filter(d=>!d.writing).map(d=>String(d.id))")
+    expected = p.evaluate("all.filter(d=>!d.writing).map(d=>String(d.id))")
     embedded = re.findall(r"!\[.*?\]\(figures/(\d+)\.svg\)", Path("stage.md").read_text())
     assert sorted(figures) == sorted(embedded) == sorted(expected)
     print(p.evaluate("""async drawings=>{
@@ -53,7 +53,17 @@ with sync_playwright() as pw:
       return Object.keys(drawings).length
     }""", figures), "standalone illustrations")
 
+    assert p.locator("nav button").all_text_contents() == ["词条图鉴", "每日上新"]
+    assert p.evaluate("!('templates' in chapters) && all.some(d=>d.edition)")
+    assert "组合示例" not in Path("stage.md").read_text(encoding="utf-8")
     p.screenshot(path="page.png")
+    # An old bookmark to a retired card must not hide a valid professional term.
+    p.evaluate("localStorage.setItem(key,JSON.stringify([151,100257]))")
+    p.reload()
+    p.click('[data-nav="save"]')
+    assert p.inner_text("#nSave") == p.inner_text("#total") == "1"
+    p.locator('[data-open="100257"] .pin').click()
+    p.click(".brand")
     assert p.inner_text("#total") == str(p.evaluate("all.length"))
     for width in (360, 390, 720, 768, 875, 990, 1180, 1360):
         p.set_viewport_size({"width": width, "height": 860})
@@ -107,8 +117,8 @@ with sync_playwright() as pw:
         p.click("#copyPrompt")
         p.wait_for_function("document.getElementById('status').textContent.includes('已复制')")
         p.click("#dialog [data-close]")
-        p.click('[data-nav="edition"]')
-        assert p.inner_text("#total") == "500"
+        p.click(".brand")
+        assert p.inner_text("#total") == str(p.evaluate("all.length"))
         p.click("#next")
         assert p.locator("#items .card").count() == 36
         for phrase in ("饼图", "反向引用", "圆周长", "按颜色选择", "第一人称叙事", "交叉轴对齐", "数值格式化"):
@@ -135,15 +145,11 @@ with sync_playwright() as pw:
         p.keyboard.press("Escape")
         p.click('[data-nav="save"]')
         assert p.inner_text("#total") == ("0" if mobile else "1")
-        p.click('[data-nav="templates"]')
-        p.locator("#items .tit button").first.click()
-        assert p.locator("#professional mark").count() == 1
-        p.keyboard.press("Escape")
         p.click(".brand")
         # Visit every card and each paired example, including independent collections.
         print(w, p.evaluate("""()=>{
           let count=0
-          for(const d of catalog){
+          for(const d of all){
             openCard(d.id)
             if(!dlg.querySelector('svg title')||dlg.scrollWidth>dlg.clientWidth+1) throw Error(d.cn)
             const svg=dlg.querySelector('#visual svg')

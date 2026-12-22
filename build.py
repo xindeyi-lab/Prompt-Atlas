@@ -187,9 +187,9 @@ def load_atlas():
     return rows, templates, dates[-1].stem
 
 
-def handbook(rows, templates, day):
+def handbook(rows, day):
     md = ["# 一词 · Prompt Atlas", "用自己的话，找到专业的说法。",
-          f"新的一 出品 · {len(rows)} 个词条 · {len(templates)} 个组合示例 · {day}"]
+          f"新的一 出品 · {len(rows)} 个词条 · {day}"]
     def literal(s):
         # Preserve regular expressions, SVG markup and punctuation in Markdown.
         return re.sub(r'([\\`*_<>[\]])', r'\\\1', s)
@@ -205,8 +205,7 @@ def handbook(rows, templates, day):
         for i, title in enumerate(d["names"]):
             prompt = d[["p", "ex"][i]]
             left, term, right = prompt.partition(d["key"][i])
-            if not d.get("template"):
-                md.append(f"###### {title}")
+            md.append(f"###### {title}")
             result = d["results"][i]
             if fmt is literal:
                 result = "`` " + result + " ``"
@@ -227,25 +226,22 @@ def handbook(rows, templates, day):
                 for j, d in enumerate(members, 1):
                     lesson(d, f"##### {j:02} {d['cn']} · {d['en']}")
     section(rows, 0)
-    md.append("## 组合示例")
-    for d in templates:
-        lesson(d, "### " + d["cn"])
     return "\n\n".join(md) + "\n"
 
 
 def build():
-    rows, templates, day = load_atlas()
+    rows, _, day = load_atlas()
     visible = [{k:v for k,v in d.items() if k not in ("cases","reviewed","state")}
                for d in rows if d.get("state")!="已失效"]
-    data = json.dumps({"rows": visible, "templates": templates}, ensure_ascii=False, separators=(",", ":"))
+    data = json.dumps({"rows": visible}, ensure_ascii=False, separators=(",", ":"))
     require(not re.search(r"房地产|地产|房号|户型|购房|公摊|套内|楼盘|房源|售楼|置业|开发商|房产|看房|建筑面积|量房|楼栋", data), "Out-of-scope entry")
     graphics = "\n".join(read(f"{x}.js") for x in GRAPHICS)
-    diagrams = render_figures(visible + templates, graphics)
+    diagrams = render_figures(visible, graphics)
     scripts = "\n".join((read("scene.js"), graphics, read("studio.js"), read("main.js")))
     html = (read("shell.html").replace("__STYLE__", read("style.css") + read("plus.css"))
             .replace("__SCRIPT__", scripts).replace("__DATA__", data.replace("<", r"\u003c")))
     Path("stage.html").write_text(html, encoding="utf-8")
-    Path("stage.md").write_text(handbook(visible, templates, day), encoding="utf-8")
+    Path("stage.md").write_text(handbook(visible, day), encoding="utf-8")
     if "--check" in sys.argv:
         subprocess.run([sys.executable, "check.py"], input=json.dumps(diagrams), text=True, check=True)
     Path("figures").mkdir(exist_ok=True)
@@ -255,7 +251,7 @@ def build():
             target.write_text(svg, encoding="utf-8")
     for src, dst in [("stage.html", "index.html"), ("stage.md", "HANDBOOK.md")]:
         Path(src).replace(dst)
-    print(day, len(rows), "terms", len(templates), "combinations")
+    print(day, len(visible), "terms", len(diagrams), "illustrations")
 
 
 if __name__ == "__main__":
