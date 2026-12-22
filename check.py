@@ -1,5 +1,8 @@
 """Exercise the real offline file on desktop and mobile before publishing."""
 from pathlib import Path
+import json
+import re
+import sys
 from playwright.sync_api import sync_playwright
 
 with sync_playwright() as pw:
@@ -14,6 +17,42 @@ with sync_playwright() as pw:
     assert p.inner_text("h1") == p.title()
     assert p.inner_text(".tagline") == "用自己的话，找到专业的说法。"
     assert Path("stage.md").read_text(encoding="utf-8").startswith("# " + p.title() + "\n")
+    # Decode exactly what a Markdown reader loads. Re-render without text so a
+    # title, captions and a background alone cannot pass the illustration test.
+    figures = json.load(sys.stdin)
+    expected = p.evaluate("catalog.filter(d=>!d.writing).map(d=>String(d.id))")
+    embedded = re.findall(r"!\[.*?\]\(figures/(\d+)\.svg\)", Path("stage.md").read_text())
+    assert sorted(figures) == sorted(embedded) == sorted(expected)
+    print(p.evaluate("""async drawings=>{
+      const canvas = document.createElement('canvas')
+      canvas.width=180
+      canvas.height=97
+      const ctx=canvas.getContext('2d',{willReadFrequently:true})
+      const parser=new DOMParser(), encode=new XMLSerializer()
+      for(const [id, svg] of Object.entries(drawings)){
+        const img=new Image()
+        const decode=async s=>{
+          img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(s)
+          try{await img.decode()}catch{throw Error('Unreadable illustration '+id)}
+        }
+        await decode(svg)
+        if(img.naturalWidth!==360||img.naturalHeight!==194)throw Error('Wrong dimensions '+id)
+        const doc=parser.parseFromString(svg,'image/svg+xml')
+        doc.querySelectorAll('text,title,desc').forEach(e=>e.remove())
+        await decode(encode.serializeToString(doc))
+        ctx.clearRect(0,0,180,97)
+        ctx.drawImage(img,0,0,180,97)
+        const pixels=ctx.getImageData(0,0,180,97).data
+        let visible=0
+        for(let k=0;k<pixels.length;k+=4){
+          const delta=Math.abs(pixels[k]-pixels[0])+Math.abs(pixels[k+1]-pixels[1])+Math.abs(pixels[k+2]-pixels[2])
+          if(delta>55)visible++
+        }
+        if(visible<40)throw Error('No visible shapes after removing text '+id)
+      }
+      return Object.keys(drawings).length
+    }""", figures), "standalone illustrations")
+
     p.screenshot(path="page.png")
     assert p.inner_text("#total") == str(p.evaluate("all.length"))
     for width in (360, 390, 720, 768, 875, 990, 1180, 1360):
@@ -41,6 +80,16 @@ with sync_playwright() as pw:
             p.locator(prefix + ".cat").filter(has_text=term).first.click()
         assert p.inner_text("#detailTitle").startswith("蒙版")
         p.screenshot(path=f"detail{w}.png")
+        p.click("#zoom")
+        assert p.locator("#viewer").is_visible()
+        assert p.locator("#enlarged svg").bounding_box()["width"] > p.locator("#visual svg").bounding_box()["width"]
+        if mobile:
+            p.click("#fitDiagram")
+            assert p.evaluate("$('enlarged').scrollWidth===$('enlarged').clientWidth")
+            p.click("#fitDiagram")
+            assert p.evaluate("$('enlarged').scrollWidth>$('enlarged').clientWidth")
+        p.keyboard.press("Escape")
+        assert p.locator("#dialog").is_visible() and not p.locator("#viewer").is_visible()
         p.click("#compare")
         assert p.locator("#pair").is_visible()
         p.click("#compare")
@@ -97,8 +146,9 @@ with sync_playwright() as pw:
           for(const d of catalog){
             openCard(d.id)
             if(!dlg.querySelector('svg title')||dlg.scrollWidth>dlg.clientWidth+1) throw Error(d.cn)
-            if(d.edition && (!dlg.querySelector('.figure svg > :not(defs,title)') ||
-               (d.topic==='design' && !designDiagram(d))))throw Error('Missing diagram: '+d.cn)
+            const svg=dlg.querySelector('#visual svg')
+            if(!d.writing && (!dlg.querySelector('#zoom') || ![...svg.querySelectorAll('path,circle,rect,ellipse,polygon,line,polyline')].some(el=>!el.closest('defs'))))
+              throw Error('Missing diagram: '+d.cn)
             for(let n=0;n<d.names.length;n++){
               switchPrompt(n)
               if(dlg.scrollWidth>dlg.clientWidth+1)throw Error('Overflow: '+d.cn)

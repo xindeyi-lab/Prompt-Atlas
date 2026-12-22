@@ -8,13 +8,15 @@
 
 [在线使用](https://xindeyi-lab.github.io/Prompt-Atlas/)　·　[下载离线图鉴](https://github.com/xindeyi-lab/Prompt-Atlas/releases/latest/download/index.html)　·　[阅读手册](HANDBOOK.md)　·　[参与维护](CONTRIBUTING.md)
 
-**v1.2 新增 500 条**　点「新增 500」浏览 16 个专业中的 1,000 组用词对照。试试搜「按颜色选择」「自动闪避」或「删减诗」。这一版共收录 673 个词条和 13 个组合示例。
+**v1.3 图解版**　收录 723 个词条和 13 个组合示例。623 个非写作词条和全部组合示例都有图解。点开卡片后，点图可放大。100 个小说、修辞和诗歌词条保留文字示范。
 
 ![一词 · Prompt Atlas 首页，展示日常用语搜索、专业目录和图解卡片](preview.png)
 
 ## 一张卡片学什么
 
-以视频剪辑里的「声音先入」为例。
+以视频剪辑里的「声音先入」为例。橙色音轨在画面切换前就开始了。
+
+![声音先入的声画时间轴](figures/63.svg)
 
 **日常说法**　还在隧道里时，就想先听到海浪声。
 
@@ -33,11 +35,11 @@
 
 在线图鉴随 main 分支更新。日更每批 50 条，跨五个专业各抽测一条。这次另收录的 [500 条专题词卡](collections/2026-12-21/) 独立于日更，抽测了 [50 条文字指令](reviews/collection-2026-12-21.json)。创作软件类抽测的是操作方案。图解用于说明概念，实际输出会随素材和工具而变。
 
-要离线查看最新内容，打开 [index.html](index.html) 并点击「Download raw file」。各版离线文件见 [Releases](https://github.com/xindeyi-lab/Prompt-Atlas/releases)。
+要离线查看最新内容，打开 [index.html](index.html) 并点击「Download raw file」。单个 HTML 已内嵌全部图形。离线阅读 Markdown 可下载[带图手册压缩包](https://github.com/xindeyi-lab/Prompt-Atlas/releases/latest/download/Prompt-Atlas-handbook.zip)，解压后让手册和 `figures` 目录放在一起。各版离线文件见 [Releases](https://github.com/xindeyi-lab/Prompt-Atlas/releases)。
 
 ## 构建
 
-使用 Python 3.10 或更高版本运行 `python3 build.py`。运行含桌面与移动端的检查需要安装 Google Chrome 和 Playwright。
+使用 Python 3.10+ 和 Node.js 18+ 运行 `python3 build.py`。运行含桌面与移动端的检查需要安装 Google Chrome 和 Playwright。
 
 ```sh
 python3 -m pip install playwright

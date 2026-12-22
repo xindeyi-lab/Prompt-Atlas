@@ -1,24 +1,18 @@
 // Offline illustrations. Text from the collection is escaped before going into SVG.
 function editionDiagram(d) {
+ const n=d.id-100301
+ switch(d.topic){
+ case 'geometry':return geometryDiagram(d)
+ case 'charts':return chartDiagram(d)
+ case 'creative':return n>=75?processVisual(n):creativeDiagram(n)||meshVisual(n)
+ case 'design':return designDiagram(d)
+ case 'sheet':return sheetVisual(d)
+ case 'code':return codeVisual(d)
+ }
+}
+
+function writingExample(d){
  const labels=d.flow.map(esc)
- if(d.topic==='geometry')return geometryDiagram(d)
- if(d.topic==='charts')return chartDiagram(d)
- if(d.topic==='creative'){
-   const figure=creativeDiagram(d.id-100301)
-   if(figure)return figure
- }
- if(d.topic==='design')return designDiagram(d)||trip(d.cn,labels)
- if(d.topic==='sheet'){
-  const columns=['A','B','C']
-  return rect(32,30,296,135,W,7)+rect(32,30,296,36,K,7)+rect(32,54,296,12,K)
-    +tx(54,53,'ƒx',15,O,600)+tx(178,54,esc(d.en),16,W,600)
-    +many(3,i=>tx(82+98*i,86,columns[i],11,G)+
-       rect(34+i*98,95,96,52,i===2?'#d7e6dc':'none',3,i===2?G:'none',1.6)+
-       tx(82+i*98,126,labels[i],13,i===2?K:G,600))
-    +line(32,94,328,94,M)+line(32,148,328,148,M)
-    +many(2,i=>line(131+98*i,67,131+98*i,164,M))
- }
- if(d.topic==='arts'){
   const phrase=d.results[0].split('／').join('　')
   const lines=Array.from(phrase).reduce((a,c)=>{
    if(a.at(-1).length>=16&&!/[。，！？、“”」]/.test(c))a.push('')
@@ -28,13 +22,7 @@ function editionDiagram(d) {
   if(lines.length<=4)return rect(36,28,284,105,W,4)+rect(36,28,4,105,R,2)
     +lines.map((s,i)=>tx(180,86+21*(i-(lines.length-1)/2),esc(s),14,K,500)).join('')
     +tx(180,163,labels.join('　→　'),13,G,600)
- }
- if(d.topic==='code'){
-  return rect(32,34,296,126,K,9)+many(3,i=>circ(52+i*13,50,3.7,[R,O,M][i]))
-    +tx(180,80,esc(d.en),15,W,600)+line(50,94,310,94,G,1)
-    +many(3,i=>tx(84+96*i,131,labels[i],13,i===2?O:W,550)+(i<2?tx(132+96*i,131,'›',18,M):''))
- }
- return trip(d.cn,labels)
+  return tx(180,99,esc(d.results[0].slice(0,17))+'…',15)
 }
 
 function geometryDiagram(d){
@@ -175,7 +163,7 @@ function creativeDiagram(index){
  case 30:return duo('持续底噪','减弱底噪',j=>wave(t=>.7*Math.sin(t*Math.PI)**2)+alpha(wave(flat(j?.04:.19),R,33),.8))
  case 31:return duo('局部尖脉冲','抹平毛刺',j=>wave(t=>.35+(j?0:Math.max(0,.7-44*Math.abs(t-.47)))))
  case 32:return duo('峰顶被截平','估算峰顶',j=>curve(t=>50-40*Math.min(j?1:.64,Math.sin(6*Math.PI*t)),G))
- case 33:return duo('短缺口','两端插补',j=>wave(flat(.83),G,2)+(j?'':rect(42,0,15,98,'var(--bg)')+line(42,50,57,50,R,2)))
+ case 33:return duo('短缺口','两端插补',j=>wave(flat(.83),G,2)+(j?'':rect(42,0,15,98,W)+line(42,50,57,50,R,2)))
  case 34:return duo('句间噪声','门限以下衰减',j=>wave(t=>t>.32&&t<.65?(j?.03:.17):.78,G,15))
  case 35:case 36:case 37:{
   const hp=index===35,lp=index===36

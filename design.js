@@ -69,27 +69,38 @@ function designDiagram(d){
  }
 
  const word=(v='Atlas',x=63,y=54,s=32,opt='')=>'<text text-anchor="middle" x="'+x+'" y="'+y+'" font-size="'+s+'" fill="'+K+'" '+opt+'>'+v+'</text>'
- const typo=(a,b,t,f)=>duo(a,b,i=>word(t,63,54,28,f(i)))
+ // Show the measured feature on a drawn glyph, including when fonts vary offline.
+ const glyph=(x,y,w,h,weight=5,lean=0,c=K)=>at(x,y,group(
+  path('M0 0L'+w/2+' '+(-h)+'L'+w+' 0M'+w*.23+' '+(-h*.45)+'H'+w*.77,'none',c,weight),
+  'transform="skewX('+lean+')"'))
+ const guides=(top=16)=>line(8,top,118,top,M,1,'3 3')+line(8,70,118,70,M,1.6)
+ const spacing=(a,b,words=false)=>duo(a,b,i=>{
+  const gap=i?25:6
+  return word(words?'In':'春',63-gap/2,48,23).replace('middle','end')+
+   word(words?'May':'风',63+gap/2,48,23).replace('middle','start')+
+   rect(63-gap/2,20,gap,34,'#edb07166')+measure(63-gap/2,63+gap/2,63,'')+
+   rect(words?36-gap/2:40-gap/2,75,words?27:23,6,G,1)+rect(63+gap/2,75,words?45:23,6,G,1)
+ })
  switch(e){
- case 'font-weight':return typo('常规','粗体','Atlas',i=>'font-weight="'+(i?800:400)+'"')
- case 'font-style':return typo('正体','斜体','Atlas',i=>i?'font-style="italic"':'')
- case 'font-stretch':return typo('紧缩体示意','扩展体示意','Atlas',i=>'textLength="'+(i?112:66)+'" lengthAdjust="spacingAndGlyphs"')
- case 'font-variant-numeric':return duo('宽度随字形','数字等宽',i=>many(2,j=>word(j?'8888':'1111',63,36+36*j,28,'font-family="'+(i?'monospace':'Georgia')+'" textLength="'+(i||j?72:55)+'" lengthAdjust="spacingAndGlyphs"')))
- case 'font-variant-caps':return typo('普通字母','小型大写','Atlas',i=>i?'style="font-variant:small-caps"':'')
- case 'line-height':return panes('行距紧','行距松',i=>many(3,j=>word(['春风过江','夜雨敲窗','灯火可亲'][j],63,22+j*(i?27:19),15)))
- case 'letter-spacing':return typo('自然字距','拉开字距','春风',i=>'letter-spacing="'+(i?12:0)+'"')
- case 'word-spacing':return typo('自然词距','只加词距','In May',i=>'word-spacing="'+(i?16:0)+'"')
+ case 'font-weight':return duo('常规','粗体',i=>guides()+glyph(40,70,46,54,i?12:4)+line(109,26,109,60,R,i?12:4))
+ case 'font-style':return duo('正体','斜体',i=>guides()+glyph(36,70,46,54,6,i?-16:0)+line(96,70,96,16,M,2,'3 4')+line(96,70,i?111:96,16,R,2))
+ case 'font-stretch':return duo('紧缩体示意','扩展体示意',i=>{const w=i?85:35;return guides()+glyph(63-w/2,70,w,54)+measure(63-w/2,63+w/2,82,'')})
+ case 'font-variant-numeric':return duo('宽度随字形','数字等宽',i=>many(2,j=>{const w=i||j?24:16;return many(4,k=>rect(15+k*w,8+39*j,w-1,35,W,1,G)+word(j?'8':'1',15+(k+.5)*w,34+j*39,23))})+line(111,3,111,86,R,1.5,'3 3'))
+ case 'font-variant-caps':return duo('普通大小写','小型大写',i=>guides()+glyph(19,70,46,54)+(i?glyph(79,70,31,35,4):path('M105 68V45Q105 29 83 39M105 46Q76 45 82 61Q86 72 105 63','none',K,5))+line(70,35,118,35,R,1.6,'3 2'))
+ case 'line-height':return panes('行距紧','行距松',i=>many(3,j=>{const y=22+j*(i?27:19);return word(['春风过江','夜雨敲窗','灯火可亲'][j],60,y,15)+line(20,y+3,105,y+3,M,1.2)+(j?line(111,y+3,111,y+3-(i?27:19),R,1.5)+circ(111,y+3,2,R):circ(111,y+3,2,R))}))
+ case 'letter-spacing':return spacing('自然字距','拉开字距')
+ case 'word-spacing':return spacing('自然词距','只加词距',true)
  case 'text-indent':case 'text-align':return panes('靠左排',e==='text-indent'?'首行缩进':'逐行居中',i=>many(4,j=>{const h=e==='text-indent',x=h?i&&!j?25:0:0,w=100-x-(j%2?30:0);return box(h?13+x:i?63-w/2:13,18+j*16,w,7,j?G:R)}))
  case 'text-decoration-style':case 'text-underline-offset':case 'text-decoration-thickness':{
  const type=e==='text-decoration-style',off=e==='text-underline-offset'
- return duo(type?'实线':off?'靠近文字':'细线',type?'点线':off?'下移':'粗线',i=>word('春日')+line(28,62+i*off*12,98,62+i*off*12,R,i&&!type&&!off?6:2,i&&type?'1 6':''))
+ return duo(type?'实线':off?'靠近文字':'细线',type?'点线':off?'下移':'粗线',i=>line(20,54,106,54,M,1,'2 3')+word('春日')+line(28,62+i*off*12,98,62+i*off*12,R,i&&!type&&!off?6:2,i&&type?'1 6':''))
  }
- case 'text-shadow':return duo('硬边阴影','柔和阴影',i=>(i?focusBlur(alpha(word('Atlas',66,58),.5),2):word('Atlas',66,58).replace(K,O))+word())
- case 'text-transform':return duo('首字母大写','全部大写',i=>word(i?'ATLAS':'Atlas'))
- case 'white-space':return panes('合并空格','保留空格',i=>word(i?'A　　 B':'A B',63,53,24))
- case 'overflow-wrap':case 'text-overflow':return duo('宽栏',e==='text-overflow'?'窄栏 · 省略':'窄栏 · 断行',i=>rect(i?25:0,0,i?76:126,88,W,6,M)+(!i?word('ABCD123456',63,49,15):e==='text-overflow'?word('ABCD…',63,49,15):word('ABCD12',63,37,15)+word('3456',63,62,15)))
+ case 'text-shadow':return duo('硬边阴影','柔和阴影',i=>(i?focusBlur(glyph(48,76,46,54,9,0,G),2):glyph(48,76,46,54,9,0,O))+glyph(37,65,46,54,9))
+ case 'text-transform':return duo('首字母大写','全部大写',i=>guides()+word(i?'ATLAS':'Atlas',63,38,28)+many(5,k=>{const h=i||!k?20:k<3?17:12;return rect(15+k*20,70-h,16,h,i||!k?G:R,2)}))
+ case 'white-space':return panes('合并空格','保留空格',i=>word(i?'A　　 B':'A B',63,53,24)+many(i?3:1,k=>rect((i?39:56)+k*17,60,14,8,'none',1,R,1.5,'stroke-dasharray="2 2"')))
+ case 'overflow-wrap':case 'text-overflow':return duo('宽栏',e==='text-overflow'?'窄栏 · 省略':'窄栏 · 断行',i=>rect(i?25:0,0,i?76:126,88,W,6,M)+(!i?word('ABCD123456',63,49,15)+line(16,59,110,59,G,3):e==='text-overflow'?word('ABCD…',63,49,15)+many(3,k=>circ(76+k*5,59,2,R)):word('ABCD12',63,37,15)+word('3456',63,62,15)+path('M94 41H99V48H34L39 44M34 48L39 52','none',R,1.5)))
  case 'writing-mode':return panes('向左换列','向右换列',i=>many(2,j=>many(3,k=>word(['春风起','细雨来'][j][k],42+42*(i?j:1-j),28+22*k,18)))+arr(i?30:95,7,i?95:30,7))
- case 'text-orientation':return panes('字母直立','整体侧转',i=>i?group(word('AI'),'transform="rotate(90 63 44)"'):word('A',63,37)+word('I',63,72))
+ case 'text-orientation':return panes('字母直立','整体侧转',i=>arr(18,16,18,72,G,2)+(i?group(glyph(35,59,27,31,4)+line(79,28,79,59,K,5),'transform="rotate(90 63 44)"'):glyph(49,39,27,31,4)+line(63,50,63,78,K,5)))
  }
  const neutral='none'
  const shape=(s,t)=>all(at(180,89,s),t)
@@ -119,9 +130,9 @@ function designDiagram(d){
  case 'stop':return shape(paint('linearGradient','',[[0,R],[.3,R],[.3,B],[1,B]])+box(-110,-25,220,50,hue)+node(-44,-25)+tx(-44,-40,'30%',15,R,600),'两个色标重合形成硬边')
  case 'pattern':return shape('<defs><pattern id="'+ref+'design" x="-100" y="-50" width="25" height="25" patternUnits="userSpaceOnUse">'+circ(12.5,12.5,5,G)+'</pattern></defs>'+rect(-100,-50,200,100,hue)+rect(-100,-50,25,25,neutral,0,R,2),'重复铺满一个小单元')
  case 'clipPath':return duo('原图','裁剪后',i=>i?'<defs><clipPath id="'+ref+'design">'+circ(63,44,42,K)+'</clipPath></defs>'+group(landscape(0,0,176,88),'clip-path="'+hue+'"'):'<svg width="126" height="88" overflow="hidden">'+landscape(0,0,176,88)+'</svg>')
- case 'SVG text':return shape(line(-115,16,115,16,R,1.5,'4 3')+word('Atlas',0,16,56)+tx(100,4,'基线',13,R),'纵坐标定位文字基线')
- case 'tspan':return duo('同一基线','局部上移',i=>word('m',51,60,44)+word('2',83,i?37:60,i?23:34).replace(K,R))
- case 'textPath':return shape('<path id="'+ref+'design" d="M-110 37Q0 -101 110 37" fill="none" stroke="'+M+'" stroke-width="2"/><text font-size="22" fill="'+K+'" text-anchor="middle"><textPath href="#'+ref+'design" startOffset="50%">春 风 过 江</textPath></text>','文字中点对齐弧线半程')
+ case 'SVG text':return shape(line(-115,16,115,16,R,1.5,'4 3')+glyph(-72,16,38,43,5)+word('tlas',14,16,56)+circ(-72,16,3,R)+tx(100,4,'基线',13,R),'纵坐标定位文字基线')
+ case 'tspan':return duo('同一基线','局部上移',i=>line(16,62,114,62,G,1.2,'3 3')+(i?arr(105,60,105,30,R,1.7):'')+word('m',51,60,44)+word('2',83,i?37:60,i?23:34).replace(K,R))
+ case 'textPath':return shape(node(-110,37)+node(110,37)+node(0,-32)+'<path id="'+ref+'design" d="M-110 37Q0 -101 110 37" fill="none" stroke="'+M+'" stroke-width="2"/><text font-size="22" fill="'+K+'" text-anchor="middle"><textPath href="#'+ref+'design" startOffset="50%">春 风 过 江</textPath></text>','文字中点对齐弧线半程')
  case 'marker':return duo('中间顶点标记','终点箭头',i=>chain+(i?arr(93,50,111,66,R,4):circ(57,17,7,R)))
  case 'viewBox':return duo('内部坐标范围','映入更大视口',i=>at(i?18:41,i?0:22,box(0,0,44,44,W)+circ(22,22,15,G)+node(0,0),i?2:1))
  case 'pathLength':return duo('完整路径','显示四分之三',i=>ring(M,8)+path('M63 11A33 33 0 1 1 30 44',neutral,i?R:M,8,'stroke-linecap="butt"')+tx(63,49,i?'75':'100',17,K))
@@ -133,9 +144,9 @@ function designDiagram(d){
  case 'stroke-dashoffset':return duo('实线起笔','空白起笔',i=>stripe('18 12',i?18:0)+line(9,18,9,70,R,1.5,'3 3'))
  case 'fill-rule':return duo('同向 · 非零','同向 · 奇偶',i=>path('M63 4a40 40 0 1 1 0 80a40 40 0 1 1 0 -80ZM63 25a19 19 0 1 1 0 38a19 19 0 1 1 0 -38Z',G,neutral,1,'fill-rule="'+(i?'evenodd':'nonzero')+'"'))
  case 'fill-opacity':return duo('填充不透明','填充三成',i=>many(4,j=>line(8,19+j*16,118,19+j*16,O,6))+alpha(circ(63,44,40,G),i?.3:1)+ring(K,3,63,44,40))
- case 'paint-order':return duo('先填后描','先描后填',i=>word('A',63,71,78,'style="font-weight:800;stroke:'+W+';stroke-width:7;paint-order:'+(i?'stroke fill':'normal')+'"'))
- case 'text-anchor':return duo('起点对齐','中点对齐',i=>line(57,6,57,82,R,1.5,'3 3')+word('Atlas',57,53,24).replace('middle',i?'middle':'start'))
- case 'textLength':return duo('自然宽度','指定宽度',i=>word('Atlas',63,53,24,i?'textLength="116"':'')+(i?measure(5,121,72,''):''))
+ case 'paint-order':return duo('先填后描','先描后填',i=>rect(12,1,102,85,G,7)+word('A',63,71,78,'style="font-weight:800;stroke:'+W+';stroke-width:7;paint-order:'+(i?'stroke fill':'normal')+'"'))
+ case 'text-anchor':return duo('起点对齐','中点对齐',i=>rect(i?29:57,62,56,5,G,2)+circ(57,66,4,R)+line(57,6,57,82,R,1.5,'3 3')+word('Atlas',57,53,24).replace('middle',i?'middle':'start'))
+ case 'textLength':return duo('自然宽度','指定宽度',i=>line(4,54,122,54,M,1.4)+word('Atlas',63,53,24,i?'textLength="116"':'')+(i?measure(5,121,72,''):''))
  }
  return ''
 }

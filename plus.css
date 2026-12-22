@@ -68,3 +68,22 @@
 #gallery{padding-top:16px}.lessonpic{width:min(100%,315px)}.introterm small{font-size:14px}
 }
 @media(max-width:420px){.summary span{display:none}.lesson{gap:12px;padding:15px 17px}.detailbar{font-size:11px}.navfoot button{width:25px}#variants{gap:14px}#variants button{font-size:14px}.introterm p{margin-top:4px}.lessonpic{width:100%}.expert h3,.examples h3{font-size:12px}.cardbase{font-size:12px}}
+
+/* Preserve the full drawing surface, even when a label is near a corner. */
+#visual{position:relative}
+#zoom{position:absolute;inset:0;z-index:2;width:100%;cursor:zoom-in}
+#zoom:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+#viewer{width:min(970px,96vw,145vh)}
+#viewer .detailbar{gap:10px}
+#viewName{margin-right:auto}
+#fitDiagram{display:none;color:#42675b;font-size:13px;flex-shrink:0}
+#viewer.overflowing #fitDiagram{display:inline-flex}
+#viewer.fit #enlarged .figure{min-width:0}
+#enlarged{overflow:auto;overscroll-behavior:contain}
+#enlarged .figure{min-width:550px}
+#enlarged svg{max-height:none}
+#items:not(.list) .card>.pin{top:auto;bottom:12px;right:12px}
+#items:not(.list) .cardbase{padding-right:35px}
+@media(max-width:600px){
+ #enlarged .figure{min-width:155vw}
+}

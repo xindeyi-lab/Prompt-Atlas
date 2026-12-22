@@ -2,8 +2,10 @@ function picture(d,large=false){
  ref='x'+(++uid)+'z'
  const i=d.id
  const defs=`<defs><filter id="${ref}blur1" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2"/></filter><filter id="${ref}blur2"><feGaussianBlur stdDeviation="4"/></filter><pattern id="${ref}hatch" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5L5 0" stroke="#304c42" opacity=".35" stroke-width=".8"/></pattern></defs>`
- const inner=d.template?trip('从输入到交付',d.flow):d.id>=201?extraFig(d):figure(i,large)
- return `<div class="figure"><svg viewBox="0 0 360 194" role="img" aria-label="${d.cn}图解" stroke-linejoin="round" stroke-linecap="round"><title>${d.cn}示意图</title>${defs}${inner}</svg></div>`
+ const inner=d.visual || (d.writing ? writingExample(d) : d.template ? comboVisual(d) : i>=201 ? extraFig(d) : figure(i,large))
+ if(!inner)throw Error('缺少图解 '+i+' '+d.cn)
+ const shared = inner.includes(ref+'pine') ? defs.replace('</defs>',pineDefinition()+'</defs>') : defs
+ return `<div class="figure"><svg viewBox="0 0 360 194" role="img" aria-label="${d.cn}图解" stroke-linejoin="round" stroke-linecap="round"><title>${d.cn}示意图</title>${shared}${inner}</svg></div>`
 }
 function figure(i,move){
  const j=(i-1)%10+1,hat='url(#'+ref+'hatch)'
@@ -44,44 +46,28 @@ function figure(i,move){
  return focusBlur(bg,1)+(move?pulse(bg,'0;1;1;0',4):'')+rect(41,146,278,6,K)+focusBlur(fg,1)+pulse(fg,'1;0;0;1',4)+arr(171,100,226,64,R,2)+label('近处杯子 → 远处山景')
  }
  }
- if(i<=20)return aiFig(i,hat)
+ if(i<=20)return aiFig(i)
  if(i<=50)return realFig(i,hat)
  if(i<=70)return filmFig(i,move)
  if(i<=90)return imageFig(i,hat)
  if(i<=110)return videoFig(i,move)
  if(i<=120)return metrics(i)
  if(i<=140)return dataFig(i)
- return seoFig(i)
+ return searchVisual(i)
 }
 
 function aiFig(i){
- if(i===1)return doc(61,91,1.2,W,'原始资料')+arr(112,91,145,91)+many(3,k=>rect(159,34+k*44,145,36,W,4,K,.8)+circ(178,52+k*44,10,K)+tx(178,56+k*44,k+1,12,W)+tx(215,57+k*44,'结论',14)+tx(269,57+k*44,['p. 05','p. 12','p. 19'][k],13,R,600))
- const fork=(q,a,b,c)=>chip(83,96,117,q,K,W)+[a,b,c].map((t,k)=>arr(142,96,206,47+k*49,G)+chip(262,47+k*49,105,t)).join('')
  switch(i){
  case 2:return rect(34,25,190,126,'none',8,G,1.5,'stroke-dasharray="4 4"')+doc(87,84,1,W,'展览手册')+doc(170,84,1,W,'更新公告')+doc(280,84,1,'#dfdbd0','旧宣传图',gray)+check(128,150)+cross(280,150)+tx(128,180,'可用范围')+tx(280,180,'排除')
- case 3:return fork('亲子看展','推车通行','休息位置','亲子设施')
- case 4:return paperList('先示范，再判断',['拟加字幕　　　　→　计划','实机操作演示　　→　已实现','拟加配音　　　　→　计划'],2)
- case 5:return rect(43,27,273,136,W,7)+tx(60,54,'任务　提取下面资料中的日期',14,K,600,'start')+rect(57,67,244,78,'#dfebe1',3)+tx(72,88,'〈资料〉',13,G,600,'start')+tx(180,111,'12 月 8 日开始展览',15,K,650)+tx(72,136,'〈/资料〉',13,G,600,'start')
- case 6:return path('M68 52V93H103M103 106V147H138','none',G,1.8)+chip(118,40,142,'#    项目',K,W)+chip(179,93,154,'##    争议点',G,W)+chip(221,147,163,'###    证据与反例',W,K)
- case 7:return rect(38,35,280,124,W,6)+rect(38,35,280,36,K,5)+['主张','来源','状态'].map((t,k)=>tx(84+93*k,58,t,14,W)).join('')+line(47,116,308,116,M)+['重量','参数表','已核验','价格','空值','待核验'].map((t,k)=>tx(84+93*(k%3),99+43*Math.floor(k/3),t,14,k===5?R:K)).join('')
- case 8:return paperList('商品字段规则',['重量　　数值　　　89.0','单位　　字符串　　g','状态　　枚举　　　已核验'],2)
- case 9:return rect(35,26,286,138,W,8)+tx(177,53,'可替换的三个输入',14,K,650)+['项目','日期','竞品'].map((t,k)=>chip(92+86*k,85,75,t,'#f7d9bf')).join('')+arr(178,103,178,122)+chip(178,140,232,'固定核查步骤',K,W)
- case 10:return tx(178,43,'同一批样本 · 两版指令',15,K,650)+['缺页','旧价','重量','冲突','正常'].map((s,k)=>tx(91+51*k,76,s,13)+(k===2||k===3?cross:check)(91+51*k,104)+check(91+51*k,142)).join('')+tx(43,109,'V1')+tx(43,147,'V2')
- case 11:return fork('推车方便吗','无障碍通道','入口高差','坡道设计')
- case 12:return paperList('条件　A 系  +  现行',['A 系　　2026 版　　保留','B 系　　2026 版　　排除','A 系　　旧版　　　  排除'])
- case 13:return chip(92,57,131,'精确词 · A3',W)+chip(92,135,131,'语义 · 续航时间',W)+arr(159,57,223,92)+arr(159,135,223,99)+doc(269,95,1.1,W,'说明书')
- case 14:return fork('能拍多久','电池续航','单段上限','卡容量')
- case 15:case 16:return doc(69,94,1.34,W,'合同')+arr(123,93,157,93)+rect(171,29,122,60,W,5,K)+rect(191,i===15?103:75,122,60,W,5,K)+tx(233,59,'第 1 条',14)+tx(252,i===15?138:108,'第 2 条',14)+(i===16?rect(191,75,102,14,O)+tx(245,159,'重叠 14 个词元',13,R):'')
  case 17:return many(3,j=>doc(63,45+j*49,.56,W,'V'+(j+1))+arr(94,48+j*47,180,96,G,1.2))+many(3,j=>path(`M191 ${55+j*33}v29a58 15 0 0 0 116 0v-29Z`,j===1?G:M,K)+`<ellipse cx="249" cy="${55+j*33}" rx="58" ry="15" fill="${W}" stroke="${K}"/>`)+tx(248,184,'向量索引')
  case 18:return bars('门槛设为 0.70',['结果 A','结果 B','结果 C'],[.92,.74,.43],[G,G,'#bac3bb'])+line(219,47,219,158,R,1.8,'4 3')
- case 19:return chip(91,88,135,'续航时间 89分钟',W)+arr(162,88,219,68)+doc(261,83,1.25,W,'测试表 p.3')+tx(180,164,'从主张回到证据',14)
- case 20:return trip('只读查询流程',['传入编号','查询工具','返回记录'])
+ default:return conceptVisual(i)
  }
 }
 function realFig(i){
  if(i===48)return landscape(46,25,264,139)+rect(55,129,116,25,K,4)+tx(113,146,'AI 生成示意',13,W,650)
  if(i===49)return landscape(23,52,126,84)+arr(150,95,184,95)+rect(189,34,126,125,K,6)+tx(252,63,'文件元数据',14,W,650)+tx(252,97,'生成属性',14,O)+tx(252,122,'内容编号',14,M)
- if(i===50)return paperList('发布设置',['素材声明　　　　已确认','AI 内容标识　　　已开启','发布前预览　　　待复核'],1)+check(287,113)
+ if(i===50)return rect(42,20,276,155,W,8)+landscape(51,29,258,95)+rect(62,91,87,24,K,4)+tx(106,108,'AI 生成',13,W)+tx(120,152,'发布时显示标识')+rect(233,133,58,31,G,16)+circ(274,148,12,W)+pointerIcon(283,151)
 }
 
 function filmFig(i,m){
@@ -90,7 +76,7 @@ function filmFig(i,m){
  if(i===52)return bars('同条件 · 耳机续航示例',['甲款','乙款'],[78,69],[R,G],' h',85)+sub('甲款多出 9 h')
  if(i===53)return tx(180,41,'30 秒脚本',15,K,600)+[0,27,216].map((x,j)=>rect(45+x,61,[27,189,54][j],53,[R,K,G][j])+tx([58,165,288][j],93,['问','现场演示','收尾'][j],14,W,550)).join('')+['0','3','24','30s'].map((s,k)=>tx([45,72,261,315][k],136,s,13)).join('')+sub('开头 3 秒 · 主体 21 秒 · 收尾 6 秒')
  if(i===54)return tx(180,32,'这张纸能托住几枚硬币？',16,K,600)+rect(44,119,26,34,G,2)+rect(290,119,26,34,G,2)+many(11,j=>path('M'+(48+24*j)+' 119l12 -12 12 12','none',K,2))+many(7,j=>rect(142,99-7*j,76,7,O,3,K,1))+tx(245,83,'+ 1 ?',17,R,650)+sub('先让观众猜，再揭晓结果')
- if(i===55)return tx(180,52,'结尾只引导一个动作',15)+rect(67,77,226,53,K,8)+tx(180,109,'保存装包清单',18,W,600)+path('M238 111l7 28 6 -9 14 -3Z',W,R,1.6)
+ if(i===55)return tx(180,52,'结尾只引导一个动作',15)+rect(67,77,226,53,K,8)+path('M88 89H106V117L97 110L88 117Z',O)+tx(184,109,'保存装包清单',18,W,600)+path('M238 111l7 28 6 -9 14 -3Z',W,R,1.6)
  if(i===56)return desk(38,21,1)+rect(50,112,260,38,K,4)+many(13,k=>{let h=3+7*Math.abs(Math.sin(k));return line(63+k*3.6,131-h,63+k*3.6,131+h,O,1.6)})+tx(201,136,'侧光凸显纸面纹理。',14,W)
  if(i===57)return landscape(42,25,275,141)+rect(88,111,188,46,'#1d3632e8',4)+tx(182,130,'沿着湖岸出发',14,W)+tx(182,149,'前方还有 78 米',14,W)
  if(i===58)return chair(89,96,O,1.28)+rect(273,34,13,120,K)+line(130,117,272,117,R,1.4)+circ(130,117,4,R)+circ(272,117,4,R)+chip(201,85,93,'78 cm',K,W)+arr(201,100,201,114)+sub('叠字指向实际测量位置')
@@ -135,7 +121,7 @@ function imageFig(i,hat){
  case 85:return many(3,k=>desk(17+110*k,52,.375,k===0?0:1,k===2?2:1)+tx(69+110*k,132,['原图','改光线','改软装'][k],13))+label('每一轮回看原图')
  case 86:return many(3,k=>{let w=[81,76,65][k],h=[81,95,115.55][k],x=75+104*k;return rect(x-w/2,88-h/2,w,h,W,2,K)+chair(x,91,O,.76)+tx(x,169,['1 : 1','4 : 5','9 : 16'][k])})
  case 87:return rect(58,32,123,127,'#173B36',6)+rect(181,32,123,127,'#EBCB88',6)+tx(120,103,'#173B36',16,W,600)+tx(243,103,'#EBCB88',16,K,600)
- case 88:return rect(47,28,261,132,W,6)+tx(177,78,'山海来信',30,K,300)+line(79,92,277,92,M)+tx(177,133,'山海来信',30,K,850)+label('同样的字 · 不同字重')
+ case 88:return pair('封面粗字','扉页细字',j=>rect(-63,-64,126,128,W,4)+line(-54,-56,-54,56,M,1.5)+path('M-29 -34V-6H29V-34M0 -51V-6','none',K,j?3:9)+tx(4,37,'山海来信',23,K,j?300:850)+line(-40,-57,40,-57,R,1,'3 3'))
  case 89:return many(15,k=>many(8,j=>rect(73+k*14,34+j*14,14,14,(j+k)%2?W:'#bec7c3')))+chair(179,89,R,1.2)+label('棋盘格代表透明区域')
  case 90:return many(3,k=>at(175,70+k*43,path('M-94 -19L-41 -45 94 -7 41 19Z',k===2?G:k===1?'#fdf7e4':W,K,1.2)+(k===0?tx(0,-8,'标题',20,K,700):k===1?chair(2,-13,R,.45):'')))+tx(68,42,'文字',13)+tx(65,98,'产品',13)+tx(65,149,'背景',13)
  }
@@ -160,7 +146,7 @@ function metrics(i){
  if(i===111)return bars('开头留看比例',['先看成品','先看失败'],[50,60],[G,R],'%',100)+tx(180,160,'每 100 次展示，多留住 10 次',14)
  if(i===112)return bars('有效观看次数',['手工课','美食课'],[1100,1300],[G,R],'次',1500)+tx(180,160,'总播放更多的手工课排在后面',14)
  if(i===113)return bars('有效观看时长示例',['第一次','第二次','第三次'],[8,12,16],[M,G,R],'s',18)+tx(180,173,'平均时长   36 ÷ 3 = 12 秒',14)
- if(i===114)return h('片长 20 秒 · 平均看 12 秒')+rect(44,77,272,28,W,6)+rect(44,77,163,28,G,6)+tx(127,96,'60%',16,W,600)+tx(180,143,'平均进度 ≠ 完播人数占比',14)
+ if(i===114)return h('平均都看了 12 秒')+many(2,k=>{const y=65+k*61;return tx(53,y+6,k?'40 秒':'20 秒')+rect(89,y-12,210,26,W,4)+rect(89,y-12,k?63:126,26,k?G:R,4)+tx(k?120:151,y+6,k?'30%':'60%',16,W,600)})
  if(i>=115&&i<=117){
  const [times,values,focus]=i===115?[[5,15,25,35],[86,80,58,55],2]:i===116?[[8,10,12],[78,49,74],1]:[[11,12,13],[61,86,60],1]
  const pts=values.map((v,k)=>[56+246*k/(values.length-1),149-v*1.10])
@@ -172,34 +158,10 @@ function metrics(i){
  return bars('本周新增播放',['搜索','推荐','外部'],[250,50,0],[R,G,K],'次',250)
 }
 function dataFig(i){
- const title=t=>tx(178,31,t,15,K,650)
- if(i<=124){
-  const k=i-121
-  return title(['从哪来','通过什么方式','属于哪次活动','看到哪个版本'][k])+['utm_source','utm_medium','utm_campaign','utm_content'].map((s,j)=>rect(54,42+j*32,250,29,j===k?K:W,5)+tx(66,61+j*32,s,13,j===k?W:K,550,'start')+tx(288,61+j*32,['video_app','paid','open_day','hook_b'][j],13,j===k?O:G,600,'end')).join('')
- }
- if(i===125)return paperList('只统计成功提交',['填写表单　　　　开始','点击按钮　　　　尝试','提交成功　　　　+1 条'],2)
- if(i===126||i===127)return paperList(i===126?'符合预设条件':'记录无效原因',i===126?['需求明确　　　　是','选好场次　　　　是','判定　　　　　　有效']:['内部测试　　　　排除','需求不符　　　　排除','未联系上　　　　待核实'],i===126?2:0)
- if(i===128)return trip('分开记录时间',['发起联系','接通','预约'])
- if(i===129||i===130)return trip(i===129?'示例合同口径':'结果按证据标记',i===129?['试用','正式签约','成交结案']:['跟进中','明确放弃','未成交'],2)
- if(i===131)return rect(85,48,181,104,M,4)+rect(102,35,181,104,B,4)+rect(120,22,181,104,W,4,K)+many(3,j=>tx(139,50+j*29,['项目','渠道','自然周'][j],13,K,600,'start')+tx(270,50+j*29,['甲课程','搜索','第 12 周'][j],13,G,600,'end'))+tx(182,178,'三个维度定位一行',14)
- if(i===132)return title('试听率')+tx(132,79,'试听人数  9',18)+line(54,96,212,96,K,1.7)+tx(133,126,'有效线索  30',18)+tx(265,104,'= 30%',23,R,700)
- if(i===133)return trip('排除内部测试',['120 行','剔除 8','112 行'])
  if(i===134)return bars('按参与情况分组',['仅买绘本','仅听讲座','两者都有'],[38,18,12],[G,R,K],'人',40)
  if(i===135)return ['报名 100','开课 60','提交作业 24'].map((s,j)=>{let w=[144,86.4,34.56][j];return rect(180-w,25+50*j,w*2,41,[G,K,R][j],4)+tx(180,51+50*j,j===2?'24':s,15,W,600)+(j===2?tx(265,151,'提交作业',14,K):'')}).join('')
  if(i===136)return bars('第 7 天回访率',['甲组','乙组'],[30,25],[G,R],'%',40)+tx(180,160,'丙组只有 3 天记录，暂不比较',14)
- if(i===137)return paperList('预约成功前的路径',['首页 → 介绍 → 预约  40 人','搜索 → 预约　　　  25 人','首页 → 预约　　　  15 人'],0)
  if(i===138)return alpha(circ(136,90,67,G),.72)+alpha(circ(224,90,67,O),.73)+tx(110,95,'仅 A  65',14)+tx(250,95,'仅 B  35',14)+tx(180,95,'15',13,K,700)+tx(180,179,'总人数 = A + B − 交集',14)
- if(i===139)return title('试听人数 / 报名人数')+['','搜索','推荐','摄影课','8 / 20','7 / 10','音乐课','3 / 10','9 / 20'].map((t,k)=>{let x=k%3*82+58,y=Math.floor(k/3)*39+46;return rect(x,y,79,36,k<3||k%3===0?K:k===7?O:W,2)+tx(x+39,y+23,t,13,k<3||k%3===0?W:K)}).join('')
- return line(56,26,56,144,K)+line(56,144,321,144,K)+tx(94,23,'留看比例',13,K,550)+line(124,47,124,128,G,1,'4 4')+tx(124,166,'15 秒')+tx(272,166,'30 秒')+[[124,47,'甲 65%'],[124,122,'乙 40%'],[272,86,'丙 52%']].map(([x,y,t],k)=>circ(x,y,6,k===2?G:R)+tx(x,y-13,t,13)).join('')
+ if(i===140)return line(56,26,56,144,K)+line(56,144,321,144,K)+tx(46,16,'留看比例',12,K,550)+line(124,47,124,128,G,1,'4 4')+tx(124,166,'15 秒')+tx(272,166,'30 秒')+[[124,47,'甲 65%'],[124,122,'乙 40%'],[272,86,'丙 52%']].map(([x,y,t],k)=>circ(x,y,6,k===2?G:R)+tx(x+(k===1?35:0),y-13,t,13)).join('')
+ return trafficVisual(i)
 }
-function seoFig(i){
- if(i===141)return paperList('同一主题的不同问法',['新手　　粉要多细？','手冲　　手冲磨几格？','专业　　如何比较粒径？'],0)
- if(i>=142&&i<=144)return rect(37,29,282,136,W,8)+tx(57,57,'咖啡实验   /   手冲',12,G,500,'start')+rect(50,i===142?69:103,255,i===142?29:47,'#f5dac1',4)+tx(57,89,'手冲咖啡，粉要多细？',17,'#245674',650,'start')+tx(57,121,i===144?'页面描述提供候选文案':'固定水温，只改变研磨粗细。',13,K,500,'start')+tx(57,140,i===144?'搜索系统也可能选用正文。':'附研磨对照表与冲煮记录。',13,K,500,'start')
- if(i===145)return rect(34,57,167,72,W,5)+tx(117,87,'查看研磨对照表',16,'#2e6887',600)+line(56,94,179,94,B)+path('M139 90L145 116 151 106 164 104Z',K)+arr(210,92,247,92)+doc(285,90,.88,W,'研磨对照表')
- if(i===146)return desk(68,21,.78)+chip(178,156,256,'图中书桌右后方是一扇窗。',W)
- if(i===147)return titleSeo('读得懂的网址')+chip(177,76,246,'/article?id=736',W,gray)+arr(178,97,178,117)+chip(177,140,246,'/coffee/grind',K,W)
- if(i===148)return many(3,k=>doc(79+k*100,81,1,W,'相同正文')+tx(79+k*100,150,['/coffee','/coffee?a','/coffee?b'][k],13))
- if(i===149)return chip(78,57,111,'/coffee?a')+chip(78,139,111,'/coffee?b')+arr(139,56,215,93,G)+arr(139,138,215,104,G)+chip(271,98,101,'/coffee',K,W)
- return chip(180,41,104,'首页',K,W)+path('M180 56V87M70 87H290M70 87V116M180 87V116M290 87V116','none',G,1.9)+['研磨','注水','测量'].map((s,k)=>chip(70+k*110,131,82,s)).join('')+tx(180,173,'重要页面清单',13)
-}
-function titleSeo(s){return tx(180,38,s,15,K,650)}

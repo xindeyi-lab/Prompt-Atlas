@@ -26,9 +26,38 @@ function extraFig(d){
  ][j]
  return sky+cloud+path('M0 151L62 124L150 150L262 130L360 150V194H0Z',G)+path('M0 145L140 161L300 140L360 156V194H0Z',K)+tx(180,180,labels.join('    ·    '),13,W)
  }
- if(n>=40&&n<50){
- let seq=[[0,0,0,0],[0,1,0,1],[1,0,0,0,1,0,0,0],[0,2,4],[0,1,2,4],[0,2,4],[0,1.5,4],[0,-1,0,-1,3,-1,3,-1],[0,1,2,4,4,2,1,0],[2,4,7]][n-40],w=266/seq.length
- return many(8,k=>line(34,132-k*14,323,132-k*14,M,1))+seq.map((v,i)=>v<0?'':rect(46+i*w,126-14*v,w-7,12,v>0?R:K,4)+tx(43+(i+.5)*w,151,i+1,11,G)).join('')+tx(180,179,['等间隔四拍','二、四拍加强','两组四拍','C4   E4   G4','C   D   E   G','C   E   G  ·  分解','C   E♭   G  ·  分解','空格为休止','上行与回落','E   G   C  ·  第一转位'][n-40],14)
+ if(n>=40&&n<50)return musicDiagram(d.id)
+ if(n>=10&&n<30)return teamVisual(d.id)
+ if(n>=50&&n<100)return dayVisual(d)
+}
+
+
+function musicDiagram(i){
+ if(i===241)return many(2,j=>{
+  const y=59+72*j,w=j?37:55.5
+  return tx(51,y+4,j?'120 BPM':'80 BPM',13)+line(96,y,96+w*4,y,G,2)+
+   many(4,k=>circ(96+k*w,y,8,k?G:R)+tx(96+k*w,y-16,k+1,12))+
+   line(96+w*4,y-9,96+w*4,y+9,K,2)+tx(96+w*4,y+26,j?'2 秒':'3 秒',13)
+ })
+ if(i===242)return many(4,j=>{const x=73+71*j,h=j%2?86:46;return rect(x-23,138-h,46,h,j%2?R:G,4)+tx(x,138-h-12,j%2?'军鼓':'底鼓')+tx(x,161,j+1)})
+ if(i===243)return many(2,j=>{
+  const m=j?4:3,y=60+72*j
+  return tx(42,y+5,j?'4/4':'3/4',16)+many(12,k=>{const x=75+22*k
+   return circ(x,y,7,k%m?G:R)+(k%m?'':line(x-11,y-14,x-11,y+14,K,1.6)+tx(x,y-21,k+1,12))})+line(328,y-14,328,y+14,K,1.6)
+ })
+ const dy=i===250?5.9:i===246?7.1:9
+ const grid=many(8,k=>line(30,144-k*dy*2,330,144-k*dy*2,M,1))
+ const names=['C','D♭','D','E♭','E','F','F♯','G','A♭','A','B♭','B']
+ const note=(x,n,c,w=52)=>rect(x-w/2,134-n*dy,w,19,c,4)+tx(x,148-n*dy,names[n%12]+((i===248?2:4)+Math.floor(n/12)),12,W,650)
+ const chord=(x,a)=>a.map((n,k)=>note(x,n,k===1?R:K,66)).join('')
+ if(i===246||i===250){
+  const groups=i===246?[[0,4,7],[5,9,12],[7,11,14]]:[[0,4,7],[4,7,12],[7,12,16]]
+  return grid+many(3,j=>chord(77+j*103,groups[j])+tx(77+j*103,178,(i===246?['C 大三和弦','F 大三和弦','G 大三和弦']:['原位','第一转位','第二转位'])[j],13))
  }
- return trip(d.cn,labels)
+ if(i===247)return chord(87,[0,4,7])+chord(273,[0,3,7])+arr(130,108,230,117,R,2)+tx(180,86,'降半音',13)+tx(87,176,'大三和弦')+tx(273,176,'小三和弦')
+ const seq={244:[7,0,4],245:[0,2,4,0],248:[0,-1,7,-1,5,-1,12,-1],249:[0,2,4,7,7,4,2,0]}[i],w=308/seq.length
+ return grid+seq.map((n,k)=>{const x=26+w*(k+.5)
+  return n<0?circleRest(x):note(x,n,k===0||k===4?R:G,w-5)
+ }).join('')+(seq.length>4?line(180,22,180,155,K,1.6,'4 4'):'')+foot({244:'先高，再低，最后居中',245:'1   ·   2   ·   3   ·   1',248:'虚线框为休止',249:'上行提问，下行回答'}[i])
+ function circleRest(x){return rect(x-14,135,28,18,'none',3,G,1.6,'stroke-dasharray="4 3"')}
 }

@@ -24,6 +24,10 @@
 <footer class="wrap"><span>一词 · Prompt Atlas <span class="credit">新的一 出品</span></span><button id="up">回到顶部 ↑</button></footer>
 <dialog id="dialog" aria-labelledby="detailTitle"></dialog>
 
+<dialog id="viewer" aria-labelledby="viewName">
+ <div class="detailbar"><strong id="viewName"></strong><button id="fitDiagram">查看全图</button><button class="small" data-close aria-label="关闭大图"><i data-i="close"></i></button></div>
+ <div id="enlarged" tabindex="0"></div>
+</dialog>
 <dialog id="filter" aria-label="选择主题"><button class="close small" aria-label="关闭" data-close><i data-i="close"></i></button><h2>专业目录</h2><div id="mcat"></div><button class="btn primary done" data-close>查看所选分类</button></dialog>
 <div id="status" role="status"></div>
 <script>

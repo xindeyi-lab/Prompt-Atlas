@@ -1,4 +1,3 @@
-const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const comparisons={
  73:['居中','右上交点'],78:['左侧光','右侧光'],
  82:['只改选区','整图染色'],95:['移动机位','改变焦距'],96:['移动机位','改变焦距'],
@@ -21,7 +20,7 @@ function openCard(id,scene){
     <p>${esc(d.desc)}</p>
    </div>
    <div class="lessonpic">
-    <div id="visual">${pict}</div>
+    <div id="visual">${pict}${d.writing?'':`<button id="zoom" aria-label="放大${d.cn}图解" title="放大图解"></button>`}</div>
     ${views?`<div id="pair" hidden>${views.map((name,i)=>`<div>${sample(id,i)}<div>${name}</div></div>`).join('')}</div>`:''}
     ${moving||views?`<div class="labtools">${moving?'<button id="motion"></button>':''}${views?'<button id="compare" aria-pressed="false">看对比 ⇄</button>':''}</div>`:''}
    </div>
@@ -81,7 +80,20 @@ function sample(id,j){
  if(id===73)v=rect(0,0,360,194,D)+circ(j?240:180,j?65:97,28,R)+path('M0 111L100 147L260 126L360 99V194H0Z',G)+[120,240].map(x=>line(x,0,x,194,W,2)).join('')+[65,129].map(y=>line(0,y,360,y,W,2)).join('')
  if(id===78)v=circ(j?295:65,35,22,O)+path(j?'M190 125L58 155H145L207 132Z':'M170 125L302 155H215L153 132Z',M)+rect(148,70,64,65,G,9)+rect(j?190:151,76,18,52,W,7)
  if(id===82)v=rect(0,0,360,194,j?'#a4c4c0':'#f6ebd7')+chair(180,95,G,1.65)
- if(id===215)v=rect(0,0,360,194,'white')+tx(180,88,'阅读样本',32,j?'#767676':'#777777')+tx(180,147,j?'4.54  ✓':'4.48  ×',28,K)
+ if(id===215)v=rect(0,0,360,194,'white')+tx(180,88,'阅读样本',32,j?'#767676':'#777777')+line(91,144,269,144,G,2)+line(180,134,180,154,K,2)+(j?check(250,144):cross(143,144))+tx(180,128,j?'4.542':'4.478',18,K)
  if(id===241)v=line(34,98,320,98,G,3)+many(4,i=>circ(38+i*(j?60:90),98,13,i?G:R))+tx(180,158,j?'0.50 s':'0.75 s',28)
  return `<svg viewBox="0 0 360 194" aria-hidden="true">${v}</svg>`
+}
+
+function enlargeDiagram(){
+ const d=library[active-1],area=$('enlarged')
+ $('viewName').textContent=d.cn
+ area.style.setProperty('--bg',backgrounds[d.ch])
+ area.innerHTML=picture(d,true)
+ $('viewer').classList.remove('fit')
+ $('fitDiagram').textContent='查看全图'
+ $('viewer').showModal()
+ $('viewer').classList.toggle('overflowing',area.scrollWidth>area.clientWidth)
+ area.scrollLeft=0
+ if(paused)area.querySelector('svg').pauseAnimations()
 }

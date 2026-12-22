@@ -8,6 +8,7 @@ import os
 import re
 import subprocess
 import sys
+import xml.etree.ElementTree as ET
 
 os.chdir(Path(__file__).resolve().parent)
 
@@ -29,8 +30,75 @@ def unique(items, key):
         seen.add(value)
 
 
+WRITING = {"小说写作", "诗歌写作", "文学修辞"}
+GRAPHICS = ("art", "ai", "concepts", "traffic", "draw", "more", "design", "diagrams",
+            "sheetVisual", "codeVisual", "dayVisual", "teamVisual", "meshVisual", "processVisual")
+SHAPES = set("line polyline rect circle ellipse path polygon".split())
+
+
+def visual_fragment(fragment, name):
+    """Only accept static local geometry and short labels in new data."""
+    require(isinstance(fragment, str) and '<!' not in fragment and '<?' not in fragment, name)
+    root = ET.fromstring("<g>" + fragment + "</g>")
+    attrs = set(("x y x1 y1 x2 y2 width height rx ry r cx cy points d fill stroke stroke-width "
+                 "stroke-linecap stroke-linejoin stroke-dasharray stroke-opacity opacity fill-opacity "
+                 "fill-rule transform text-anchor font-size font-weight").split())
+    marks = [el for el in root.iter() if el.tag in SHAPES]
+    require(marks, (name, "missing diagram"))
+    if {el.tag for el in marks} == {"rect"}:
+        require(len({(el.get("width"), el.get("height"), el.get("fill")) for el in marks}) >= 2,
+                (name, "plain text panels"))
+    for el in root.iter():
+        require(el.tag in SHAPES | {"text", "g"} and el.attrib.keys() <= attrs, (name, el.tag))
+        for key, value in el.attrib.items():
+            if key in {"fill", "stroke"}:
+                require(re.fullmatch(r"none|#[0-9A-Fa-f]{3,8}|[A-Za-z]+", value), name)
+        require(not (el.tail or "").strip(), (name, "unexpected text"))
+        if el.tag == "text":
+            require(not len(el) and len(el.text or "") <= 24, (name, "short labels only"))
+        else:
+            require(not (el.text or "").strip(), name)
+    return "".join(ET.tostring(el, encoding="unicode") for el in root)
+
+
+def render_figures(cards, scripts):
+    source = scripts + "\nconst cards=" + json.dumps(cards) + "\n" + read("export.cjs")
+    result = subprocess.run(["node", "-"], input=source, text=True, capture_output=True)
+    require(result.returncode == 0, result.stderr[:1500])
+    drawings = json.loads(result.stdout)
+    seen = {}
+    for d in cards:
+        if d.get("writing"):
+            continue
+        svg = drawings[str(d["id"])]
+        require(not re.search(r"\b(?:undefined|NaN|Infinity)\b", svg), d["cn"])
+        try:
+            doc = ET.fromstring(svg)
+        except ET.ParseError as error:
+            raise ValueError((d["cn"], error, svg[max(0,error.position[1]-70):error.position[1]+70])) from error
+        ns = "{http://www.w3.org/2000/svg}"
+        for el in list(doc):
+            if el.tag == ns+"defs":
+                doc.remove(el)
+        # Ignore the exported background and the definitions shared by every image.
+        marks = [el for el in doc.iter() if el.tag.removeprefix(ns) in SHAPES][1:]
+        require(marks, ("Missing geometry", d["cn"]))
+        # Ignore labels, titles, per-instance reference IDs and the background.
+        core = re.sub(r"<text\b.*?</text>", "", svg.split("</defs>", 1)[1], flags=re.S)
+        core = re.sub(r"x\d+z", "ref", core[core.index("/>")+2:])
+        if d.get("visual"):
+            require(core not in seen, ("Reused diagram", d["cn"], seen.get(core)))
+        seen[core] = d["cn"]
+    return drawings
+
+
 def validate(d):
     name = d["cn"]
+    d.pop("writing", None)
+    if d["path"][0] in WRITING:
+        d["writing"] = True
+    if "visual" in d:
+        d["visual"] = visual_fragment(d["visual"], name)
     for field in "cn en desc why alias intent p ex label url".split():
         require(isinstance(d[field], str) and d[field].strip(), (name, field))
     for field, length in (("names", 2), ("plain", 2), ("results", 2), ("path", 3)):
@@ -106,6 +174,9 @@ def load_atlas():
     for d in rows:
         validate(d)
     for d in templates:
+        require(not d.get("writing"), d["cn"])
+        if "visual" in d:
+            d["visual"] = visual_fragment(d["visual"], d["cn"])
         require(len(d["plain"]) == len(d["results"]) == 1 and len(d["flow"]) == 3, d["cn"])
         require(all(not re.search(r'[<>"]', v) for v in d["path"] + d["flow"] + [d["cn"]]), d["cn"])
         require(d["key"][0] in d["p"], d["cn"])
@@ -125,7 +196,10 @@ def handbook(rows, templates, day):
 
     def lesson(d, heading):
         fmt = literal if d.get("topic") in ("code", "design", "sheet") else str
-        md.extend([heading, fmt(d["desc"])])
+        md.append(heading)
+        if not d.get("writing"):
+            md.append(f"![{literal(d['cn'])}图解](figures/{d['id']}.svg)")
+        md.append(fmt(d["desc"]))
         if d["why"] != d["desc"]:
             md.append(fmt(d["why"]))
         for i, title in enumerate(d["names"]):
@@ -165,13 +239,20 @@ def build():
                for d in rows if d.get("state")!="已失效"]
     data = json.dumps({"rows": visible, "templates": templates}, ensure_ascii=False, separators=(",", ":"))
     require(not re.search(r"房地产|地产|房号|户型|购房|公摊|套内|楼盘|房源|售楼|置业|开发商|房产|看房|建筑面积|量房|楼栋", data), "Out-of-scope entry")
-    scripts = "\n".join(read(f"{x}.js") for x in ("scene", "art", "draw", "more", "design", "diagrams", "studio", "main"))
+    graphics = "\n".join(read(f"{x}.js") for x in GRAPHICS)
+    diagrams = render_figures(visible + templates, graphics)
+    scripts = "\n".join((read("scene.js"), graphics, read("studio.js"), read("main.js")))
     html = (read("shell.html").replace("__STYLE__", read("style.css") + read("plus.css"))
             .replace("__SCRIPT__", scripts).replace("__DATA__", data.replace("<", r"\u003c")))
     Path("stage.html").write_text(html, encoding="utf-8")
     Path("stage.md").write_text(handbook(visible, templates, day), encoding="utf-8")
     if "--check" in sys.argv:
-        subprocess.run([sys.executable, "check.py"], check=True)
+        subprocess.run([sys.executable, "check.py"], input=json.dumps(diagrams), text=True, check=True)
+    Path("figures").mkdir(exist_ok=True)
+    for key, svg in diagrams.items():
+        target = Path("figures") / f"{key}.svg"
+        if not target.exists() or read(target) != svg:
+            target.write_text(svg, encoding="utf-8")
     for src, dst in [("stage.html", "index.html"), ("stage.md", "HANDBOOK.md")]:
         Path(src).replace(dst)
     print(day, len(rows), "terms", len(templates), "combinations")
