@@ -1,0 +1,2202 @@
+[
+  {
+    "cn": "副虹",
+    "en": "Secondary Rainbow",
+    "path": [
+      "大气光象"
+    ],
+    "alias": "霓 二次虹 双虹外弧",
+    "label": "Met Office · Rainbows",
+    "url": "https://weather.metoffice.gov.uk/learn-about/weather/optical-effects/rainbows",
+    "reviewed": "2026-12-28",
+    "flow": [
+      "认共同圆心",
+      "比较两条红边",
+      "定位外侧彩弧"
+    ],
+    "desc": "双虹中位于主虹外侧的较淡彩弧，色序与主虹相反，由雨滴内两次反射的光形成。",
+    "why": "先沿着同一个圆心向外数弧，再对照两道红色边缘。主虹的红色靠外，副虹的红色靠内，两条红边隔着较暗的区域相向。即使照片调高了亮度，也能用这个关系识别。",
+    "names": [
+      "给双虹照片配注",
+      "校对双虹插画"
+    ],
+    "plain": [
+      "两条同心彩虹，里面那条亮、红边朝外，外面那条淡、红边朝内。哪条是副虹，它的光在雨滴里反射了几次？",
+      "画面上两条彩虹都是最外面红、最里面紫。主虹画对了，外面那一条怎么改？"
+    ],
+    "p": "雨后照片里有两条同心彩弧。甲在内侧，较亮，红色位于弧的外缘。乙在外侧，较淡，红色位于弧的内缘。只写一个短句，指出哪条是副虹、它相对主虹的位置、红色在哪一缘，以及对应的雨滴内部反射次数。",
+    "ex": "插画中的两条同心彩弧都画成外红内紫。请按副虹的色序与相对亮度，给出外弧的修改方法，并说明改完后哪两条色带彼此靠近。",
+    "results": [
+      "乙是副虹，位于主虹外侧，红色在内缘，光在雨滴内部反射两次。",
+      "将外弧色序翻转为内红外紫，亮度调得比主虹低。两条红边会相向，分别位于主虹的外缘和副虹的内缘。"
+    ],
+    "intent": "雨后出现两条彩虹哪一条是霓",
+    "key": [
+      "副虹",
+      "副虹"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">双虹有两道红边，彼此相向</text><rect x=\"15\" y=\"31\" width=\"330\" height=\"126\" rx=\"8\" stroke=\"none\" stroke-width=\"1\" fill=\"#517f93\"/><path d=\"M89 144A91 91 0 0 1 271 144\" fill=\"none\" stroke=\"#e89187\" stroke-width=\"3.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M86 144A94 94 0 0 1 274 144\" fill=\"none\" stroke=\"#efad80\" stroke-width=\"3.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M83 144A97 97 0 0 1 277 144\" fill=\"none\" stroke=\"#efe1a1\" stroke-width=\"3.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M80 144A100 100 0 0 1 280 144\" fill=\"none\" stroke=\"#a6d2af\" stroke-width=\"3.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M77 144A103 103 0 0 1 283 144\" fill=\"none\" stroke=\"#a1d2e2\" stroke-width=\"3.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M74 144A106 106 0 0 1 286 144\" fill=\"none\" stroke=\"#9994ba\" stroke-width=\"3.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M104 144A76 76 0 0 1 256 144\" fill=\"none\" stroke=\"#cb4540\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M107 144A73 73 0 0 1 253 144\" fill=\"none\" stroke=\"#f17c38\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M110 144A70 70 0 0 1 250 144\" fill=\"none\" stroke=\"#ffdc68\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M113 144A67 67 0 0 1 247 144\" fill=\"none\" stroke=\"#75cd85\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M116 144A64 64 0 0 1 244 144\" fill=\"none\" stroke=\"#6bbadc\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M119 144A61 61 0 0 1 241 144\" fill=\"none\" stroke=\"#6252a0\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(45 112) rotate(0) scale(0.57)\"><path d=\"M-48 0Q-53 -17 -33 -17C-34 -36 -9 -42 5 -26C22 -44 33 -24 32 -19Q50 -21 50 -4Z\" fill=\"#bdd8df\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(308 93) rotate(0) scale(0.65)\"><path d=\"M-48 0Q-53 -17 -33 -17C-34 -36 -9 -42 5 -26C22 -44 33 -24 32 -19Q50 -21 50 -4Z\" fill=\"#bdd8df\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M15 137l28 -8 30 5 38 -9 19 6 35 1 33 -7 19 5 34 1 18 -6 40 12 36 -7V149q0 8 -8 8H23q-8 0 -8 -8Z\" fill=\"#34776e\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"180\" y=\"113\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"600\" fill=\"#fffdf8\">甲</text><path d=\"M188 101L201 84\" fill=\"none\" stroke=\"#fffdf8\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"299\" y=\"57\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"600\" fill=\"#fffdf8\">乙</text><path d=\"M286 53L247 73\" fill=\"none\" stroke=\"#fffdf8\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"180\" y=\"181\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">甲 · 主虹红在外    乙 · 副虹红在内</text>",
+    "id": 101401,
+    "ch": 9,
+    "topics": [
+      "水滴光象",
+      "虹弧"
+    ]
+  },
+  {
+    "cn": "雾虹",
+    "en": "Fogbow",
+    "path": [
+      "大气光象"
+    ],
+    "alias": "白虹 雾弓",
+    "label": "Met Office · Rainbows",
+    "url": "https://weather.metoffice.gov.uk/learn-about/weather/optical-effects/rainbows",
+    "reviewed": "2026-12-28",
+    "flow": [
+      "查看雾背景",
+      "比较虹弧宽度",
+      "辨认淡色边缘"
+    ],
+    "desc": "雾或云中的细小水滴形成的宽淡虹弧，衍射使颜色彼此重叠，常呈近白色。",
+    "why": "先看背景里有没有雾，再看弧的宽度与色彩。细小云雾滴使不同颜色展宽、混合，肉眼较难分出清晰色带。即使弧缘残留淡红或淡蓝，整体仍可能属于雾虹。",
+    "names": [
+      "辨认雾中白弧",
+      "比较两张天气照"
+    ],
+    "plain": [
+      "太阳在摄影师身后，眼前是雾，照片里有一条很宽、快要全白的弧。能叫什么？",
+      "一张是雨后的窄彩弧，另一张是晨雾里的宽白弧。相册里该给哪张加上雾虹标签？"
+    ],
+    "p": "某张白天照片中，太阳位于观察者背后，前方是浓雾，雾幕上出现宽阔的近白色弧。请判断是否符合雾虹特征，并用雾滴尺寸解释颜色很淡的原因。",
+    "ex": "甲图是雨后色带分明的窄彩弧，乙图是雾幕上颜色混合的宽白弧。请用水滴环境和色带形态两个条件挑出雾虹照片，再为它写一条简短图注。",
+    "results": [
+      "符合雾虹的典型外观。雾滴比普通雨滴小得多，衍射让不同颜色的弧带展宽重叠，整体接近白色。",
+      "乙图更符合。图注可写成“细小的雾滴让各色光带重叠，雾幕上留下了一道宽而淡的白色雾虹”。"
+    ],
+    "intent": "雾里那道宽而发白的弧为什么没有鲜艳的彩虹色",
+    "key": [
+      "雾虹",
+      "雾虹"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">雾中的小水滴形成宽而近白的虹弧</text><rect x=\"15\" y=\"31\" width=\"330\" height=\"126\" rx=\"8\" stroke=\"none\" stroke-width=\"1\" fill=\"#8ba7ad\"/><path d=\"M81 146A99 99 0 0 1 279 146\" fill=\"none\" stroke=\"#ecddd1\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M86 146A94 94 0 0 1 274 146\" fill=\"none\" stroke=\"#f0eadd\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M91 146A89 89 0 0 1 269 146\" fill=\"none\" stroke=\"#fffdf8\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M96 146A84 84 0 0 1 264 146\" fill=\"none\" stroke=\"#e9f1f8\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M101 146A79 79 0 0 1 259 146\" fill=\"none\" stroke=\"#c6dce1\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(60 121) rotate(0) scale(0.88)\"><path d=\"M-48 0Q-53 -17 -33 -17C-34 -36 -9 -42 5 -26C22 -44 33 -24 32 -19Q50 -21 50 -4Z\" fill=\"#b8ced0\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(267 138) rotate(0) scale(1)\"><path d=\"M-48 0Q-53 -17 -33 -17C-34 -36 -9 -42 5 -26C22 -44 33 -24 32 -19Q50 -21 50 -4Z\" fill=\"#b8ced0\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(176 143) rotate(0) scale(1.4)\"><path d=\"M-48 0Q-53 -17 -33 -17C-34 -36 -9 -42 5 -26C22 -44 33 -24 32 -19Q50 -21 50 -4Z\" fill=\"#b8ced0\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(285 114) rotate(0) scale(1.2)\"><path d=\"M-48 0Q-53 -17 -33 -17C-34 -36 -9 -42 5 -26C22 -44 33 -24 32 -19Q50 -21 50 -4Z\" fill=\"#b8ced0\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(96 149) rotate(0) scale(1.4)\"><path d=\"M-48 0Q-53 -17 -33 -17C-34 -36 -9 -42 5 -26C22 -44 33 -24 32 -19Q50 -21 50 -4Z\" fill=\"#b8ced0\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M15 136Q38 109 66 124Q101 107 139 113H260Q315 97 345 132V147H15Z\" fill=\"#b8ced0\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M15 150l28 -8 30 5 38 -9 19 6 35 1 33 -7 19 5 34 1 18 -6 40 12 36 -7V149q0 8 -8 8H23q-8 0 -8 -8Z\" fill=\"#6a8c89\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"180\" y=\"97\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#213e3b\">色带彼此重叠</text><text x=\"180\" y=\"180\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">雾虹通常比雨后的彩虹更宽、更淡</text>",
+    "id": 101402,
+    "ch": 9,
+    "topics": [
+      "水滴光象",
+      "虹弧"
+    ]
+  },
+  {
+    "cn": "月虹",
+    "en": "Moonbow",
+    "path": [
+      "大气光象"
+    ],
+    "alias": "月光虹 夜虹",
+    "label": "Met Office · Rainbows",
+    "url": "https://weather.metoffice.gov.uk/learn-about/weather/optical-effects/rainbows",
+    "reviewed": "2026-12-28",
+    "flow": [
+      "找月光方向",
+      "找对面水滴",
+      "看虹弧位置"
+    ],
+    "desc": "月光照到观察者前方的水滴后产生的虹，肉眼常见淡白色，长曝光照片可能记录颜色。",
+    "why": "先用场景位置核对光源。若明亮且较低的月亮在观察者背后，水滴在前方，夜空足够暗，才具备常见的月虹观测条件。围着月亮本身的环应另作判断。",
+    "names": [
+      "核对瀑布夜景",
+      "分辨夜空中的环"
+    ],
+    "plain": [
+      "夜里低低的满月在身后，前面瀑布的水雾里有一道淡白弧。肉眼没看到颜色，也可能是月虹吗？",
+      "甲图的光环围着月亮，乙图的彩弧出现在与月亮相反方向的水雾中。哪张适合标月虹？"
+    ],
+    "p": "拍摄时近满月位置较低，位于观察者背后，前方瀑布水滴中出现淡白色弧。请依据光源方向和水滴位置判断是否符合月虹，并说明肉眼看不出鲜艳色彩的原因。",
+    "ex": "两张夜景图中，甲的环以月盘为中心，乙的淡彩弧出现在月亮对面的水雾上。按月虹的空间关系选择较合适的一张，并说明另一张缺少什么线索。",
+    "results": [
+      "符合月虹的典型几何条件。月光较弱，虹弧亮度可能不足以让人眼清楚分辨颜色，所以常呈淡白色。",
+      "优先选乙，水滴位于月光来向的对面。甲的光环与月盘同心，缺少背对月亮看向水滴的空间关系。"
+    ],
+    "intent": "明月下瀑布水雾里出现了淡淡的白弧是什么",
+    "key": [
+      "月虹",
+      "月虹"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">月光从背后照来，虹弧显在前方水滴中</text><rect x=\"15\" y=\"31\" width=\"330\" height=\"126\" rx=\"8\" stroke=\"none\" stroke-width=\"1\" fill=\"#244256\"/><circle cx=\"47\" cy=\"56\" r=\"13\" fill=\"#fffdf8\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"49.6\" cy=\"52.88\" r=\"4.29\" fill=\"#e9eee9\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"43.49\" cy=\"59.12\" r=\"3.12\" fill=\"#e9eee9\" stroke=\"none\" stroke-width=\"1.5\"/><g transform=\"translate(69 55) rotate(15) scale(1)\"><path d=\"M0 0H33m-7 -5l7 5l-7 5\" fill=\"none\" stroke=\"#eedba4\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(108 66) rotate(15) scale(1)\"><path d=\"M0 0H33m-7 -5l7 5l-7 5\" fill=\"none\" stroke=\"#eedba4\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(147 77) rotate(15) scale(1)\"><path d=\"M0 0H33m-7 -5l7 5l-7 5\" fill=\"none\" stroke=\"#eedba4\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"152\" cy=\"97\" r=\"7\" fill=\"#fffdf8\" stroke=\"none\" stroke-width=\"1.5\"/><path d=\"M152 106V129M140 114L152 108L165 114M152 129L142 143M152 129L163 143\" fill=\"none\" stroke=\"#fffdf8\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M170 99H204m-7 -5l7 5l-7 5\" fill=\"none\" stroke=\"#fffdf8\" stroke-width=\"1.7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M210 134A56 56 0 0 1 322 134\" fill=\"none\" stroke=\"#bbb2bb\" stroke-width=\"3.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M213 134A53 53 0 0 1 319 134\" fill=\"none\" stroke=\"#dedad2\" stroke-width=\"3.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M216 134A50 50 0 0 1 316 134\" fill=\"none\" stroke=\"#d5ddd0\" stroke-width=\"3.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M219 134A47 47 0 0 1 313 134\" fill=\"none\" stroke=\"#ccd9e6\" stroke-width=\"3.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M240 99l-5 12m2 5l-4 11\" fill=\"none\" stroke=\"#bdd8df\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M253 99l-5 12m2 5l-4 11\" fill=\"none\" stroke=\"#bdd8df\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M266 99l-5 12m2 5l-4 11\" fill=\"none\" stroke=\"#bdd8df\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M279 99l-5 12m2 5l-4 11\" fill=\"none\" stroke=\"#bdd8df\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M292 99l-5 12m2 5l-4 11\" fill=\"none\" stroke=\"#bdd8df\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M15 153l28 -8 30 5 38 -9 19 6 35 1 33 -7 19 5 34 1 18 -6 40 12 36 -7V149q0 8 -8 8H23q-8 0 -8 -8Z\" fill=\"#5493ae\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"87\" y=\"138\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#bdd8df\">低处的月亮</text><text x=\"266\" y=\"57\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#fffdf8\">月虹</text><text x=\"180\" y=\"180\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">夜间肉眼多见淡白色，长曝光可能显色</text>",
+    "id": 101403,
+    "ch": 9,
+    "topics": [
+      "水滴光象",
+      "虹弧"
+    ]
+  },
+  {
+    "cn": "宝光",
+    "en": "Glory",
+    "path": [
+      "大气光象"
+    ],
+    "alias": "佛光 云雾宝光",
+    "label": "Met Office · Rainbows",
+    "url": "https://weather.metoffice.gov.uk/learn-about/weather/optical-effects/rainbows",
+    "reviewed": "2026-12-28",
+    "flow": [
+      "找云雾幕",
+      "定位投影",
+      "看影旁彩环"
+    ],
+    "desc": "云雾中的小水滴会让观察者在背向太阳的方向看到小彩环，常围绕自己的影子出现。",
+    "why": "读图时先找到投在云雾上的影子，再检查彩环是否围着影子中心附近。相邻的几道彩环可能很紧凑。与大范围的白色雾虹同框时，可以用形状和尺寸把它们分开。",
+    "names": [
+      "标识舷窗照片",
+      "给两种光象分层"
+    ],
+    "plain": [
+      "从舷窗看云海，飞机影子旁有好几圈彩色圆环。照片里应该标注什么？",
+      "同一张雾景图里，外面是一道很宽的白弧，自己影子周围还有几道小彩环。哪些部分要圈出来标宝光？"
+    ],
+    "p": "一张俯拍云层的航拍照片中，机影落在几道小型同心彩环的中心附近。请据此判断是否符合宝光形态，指出图注要交代的投影和环心位置。",
+    "ex": "画面同时出现大范围近白色雾虹和紧贴观察者影子的几圈彩环。请为宝光单独选取标注区域，解释它与雾虹在画面中的尺度和位置差别。",
+    "results": [
+      "符合宝光的典型形态。可写“飞机影子落在云层上，几道细小的同心彩环围绕机影附近出现”。",
+      "圈出以观察者影子附近为中心的紧凑彩环。大范围白弧另标雾虹，保留两者的相对尺度关系。"
+    ],
+    "intent": "飞机影子周围一圈一圈的彩环叫什么",
+    "key": [
+      "宝光",
+      "宝光"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">云雾上的小彩环围绕观察者的影子</text><rect x=\"15\" y=\"31\" width=\"330\" height=\"126\" rx=\"8\" stroke=\"none\" stroke-width=\"1\" fill=\"#9eb9c0\"/><g transform=\"translate(67 86) rotate(0) scale(0.9)\"><path d=\"M-48 0Q-53 -17 -33 -17C-34 -36 -9 -42 5 -26C22 -44 33 -24 32 -19Q50 -21 50 -4Z\" fill=\"#c1d6d6\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(241 96) rotate(0) scale(1.5)\"><path d=\"M-48 0Q-53 -17 -33 -17C-34 -36 -9 -42 5 -26C22 -44 33 -24 32 -19Q50 -21 50 -4Z\" fill=\"#c1d6d6\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(67 126) rotate(0) scale(1)\"><path d=\"M-48 0Q-53 -17 -33 -17C-34 -36 -9 -42 5 -26C22 -44 33 -24 32 -19Q50 -21 50 -4Z\" fill=\"#c1d6d6\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(153 130) rotate(0) scale(1.6)\"><path d=\"M-48 0Q-53 -17 -33 -17C-34 -36 -9 -42 5 -26C22 -44 33 -24 32 -19Q50 -21 50 -4Z\" fill=\"#c1d6d6\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(286 145) rotate(0) scale(1.1)\"><path d=\"M-48 0Q-53 -17 -33 -17C-34 -36 -9 -42 5 -26C22 -44 33 -24 32 -19Q50 -21 50 -4Z\" fill=\"#c1d6d6\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"180\" cy=\"95\" r=\"31\" fill=\"none\" stroke=\"#cb4540\" stroke-width=\"3\"/><circle cx=\"180\" cy=\"95\" r=\"28\" fill=\"none\" stroke=\"#ffdc68\" stroke-width=\"3\"/><circle cx=\"180\" cy=\"95\" r=\"25\" fill=\"none\" stroke=\"#6bbadc\" stroke-width=\"3\"/><circle cx=\"180\" cy=\"95\" r=\"50\" fill=\"none\" stroke=\"#cb4540\" stroke-width=\"3\"/><circle cx=\"180\" cy=\"95\" r=\"47\" fill=\"none\" stroke=\"#ffdc68\" stroke-width=\"3\"/><circle cx=\"180\" cy=\"95\" r=\"44\" fill=\"none\" stroke=\"#6bbadc\" stroke-width=\"3\"/><path d=\"M177 78L183 78L185 90L199 96L199 100L184 98L184 109L190 113L183 113L180 117L177 113L170 113L176 109L176 98L161 100L161 96L175 90Z\" fill=\"#213e3b\" stroke=\"#213e3b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"72\" y=\"68\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">云层</text><path d=\"M192 94L239 83H257\" fill=\"none\" stroke=\"#213e3b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"294\" y=\"87\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">机影</text><text x=\"180\" y=\"180\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">宝光随观察方向定位，影子落在环心附近</text>",
+    "id": 101404,
+    "ch": 9,
+    "topics": [
+      "水滴光象",
+      "彩色光环"
+    ]
+  },
+  {
+    "cn": "22度晕",
+    "en": "22-Degree Halo",
+    "path": [
+      "大气光象"
+    ],
+    "alias": "小晕 22°晕 二十二度晕",
+    "label": "Met Office · Optical Effects",
+    "url": "https://weather.metoffice.gov.uk/learn-about/weather/optical-effects",
+    "reviewed": "2026-12-28",
+    "flow": [
+      "找日月中心",
+      "量到环内缘",
+      "核对角半径"
+    ],
+    "desc": "日光或月光经过高空冰晶折射，可在日月周围形成角半径约二十二度的环状光晕。",
+    "why": "先在带角度标尺的照片上找到光源中心，再量到环的内缘。名称中的角度表示半径，若量的是穿过中心的整圈直径，需先减半。薄纱状冰云是辅助线索。",
+    "names": [
+      "核对月晕照片",
+      "筛选图集候选"
+    ],
+    "plain": [
+      "一张带角度标尺的夜景图里，大光环从左到右约 44 度，月亮在正中间。为什么有人把它叫 22 度晕？",
+      "两张图里都能看到薄冰云，甲光环的半径 22 度，乙的直径 22 度。哪张更符合名称？"
+    ],
+    "p": "一张已校准角尺度的照片上，月亮位于近圆形光环的中心，穿过中心的两侧内缘相距约 44°，高空有薄冰云。请判断是否符合22度晕，并说明名称中的角度对应哪一段。",
+    "ex": "两张照片都显示以月亮为中心的光环。甲的角半径约 22°，乙的角直径约 22°。请为22度晕图集选一张，统一换成角半径后说明理由。",
+    "results": [
+      "符合。直径约 44°，从月盘中心量到环内缘的角半径约为 44° ÷ 2 = 22°，这正是名称所用的尺度。",
+      "应选甲。甲的半径就是 22°，乙的半径只有 11°。使用直径来比较会把乙的实际尺度放大一倍。"
+    ],
+    "intent": "月亮周围有很大一圈白光该量哪一段来判断",
+    "key": [
+      "22度晕",
+      "22度晕"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">薄冰云里的大光环，角半径约 22°</text><rect x=\"15\" y=\"31\" width=\"330\" height=\"126\" rx=\"8\" stroke=\"none\" stroke-width=\"1\" fill=\"#244256\"/><circle cx=\"133\" cy=\"94\" r=\"58\" fill=\"none\" stroke=\"#618198\" stroke-width=\"4\"/><circle cx=\"133\" cy=\"94\" r=\"54\" fill=\"none\" stroke=\"#bdd8df\" stroke-width=\"3\"/><circle cx=\"133\" cy=\"94\" r=\"52\" fill=\"none\" stroke=\"#fffdf8\" stroke-width=\"2\"/><circle cx=\"133\" cy=\"94\" r=\"50\" fill=\"none\" stroke=\"#efb397\" stroke-width=\"1.3\"/><circle cx=\"133\" cy=\"94\" r=\"7\" fill=\"#fffdf8\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"134.4\" cy=\"92.32\" r=\"2.31\" fill=\"#e9eee9\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"131.11\" cy=\"95.68\" r=\"1.68\" fill=\"#e9eee9\" stroke=\"none\" stroke-width=\"1.5\"/><path d=\"M133 94H183M183 89V99\" fill=\"none\" stroke=\"#fffdf8\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"161\" y=\"82\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#fffdf8\">22°</text><path d=\"M183 94L218 71H270\" fill=\"none\" stroke=\"#bdd8df\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"275\" y=\"58\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#fffdf8\">环的内缘</text><text x=\"271\" y=\"123\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#fffdf8\">整圈直径约 44°</text><text x=\"180\" y=\"181\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">从月盘中心量到光环内缘</text>",
+    "id": 101405,
+    "ch": 9,
+    "topics": [
+      "冰晶光象",
+      "环与弧"
+    ]
+  },
+  {
+    "cn": "月华",
+    "en": "Lunar Corona",
+    "path": [
+      "大气光象"
+    ],
+    "alias": "月亮华环 月光华",
+    "label": "Met Office · Optical Effects",
+    "url": "https://weather.metoffice.gov.uk/learn-about/weather/optical-effects",
+    "reviewed": "2026-12-28",
+    "flow": [
+      "对齐月盘尺寸",
+      "找同一级彩环",
+      "比较云滴大小"
+    ],
+    "desc": "月光经过薄云中的细小水滴时发生衍射，月盘周围可出现紧凑的彩色光环。",
+    "why": "比较两张同尺度照片中的同一级彩环。云滴较均匀时，较小的云滴常形成较大的华环。若云滴大小差异明显，彩环容易变得模糊或不规则。",
+    "names": [
+      "反推云滴变化",
+      "解释彩环变模糊"
+    ],
+    "plain": [
+      "甲乙两张照片里的月亮一样大，乙的第一圈彩环却大很多。哪张的云滴更小？",
+      "月亮旁边起初是一圈清晰的彩带，后来云层里的水滴大小变得很杂，彩带为什么散了？"
+    ],
+    "p": "两张月华照片采用相同角尺度，月盘大小相同，薄云由较均匀的水滴组成。乙的第一道彩环角半径大于甲。根据衍射形成的华环与水滴大小的关系，比较两组云滴。",
+    "ex": "一段延时影像显示薄云中的水滴从大小相近变为尺寸差异较大，月华逐渐模糊。请按不同水滴对应不同华环尺度的关系解释这个变化。",
+    "results": [
+      "乙的云滴通常更小。其他条件近似时，细小水滴形成的衍射华环更大。比较时要确认两图用的是同一级彩环。",
+      "不同尺寸的云滴形成的彩环半径不完全相同。尺寸差异增大后，多组光环相互叠加，原本清晰的彩带边缘就会变得模糊。"
+    ],
+    "intent": "薄云飘过月亮时贴着月亮的彩圈为什么会变大",
+    "key": [
+      "月华",
+      "月华"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">同样的月盘尺度，云滴越小，月华越大</text><rect x=\"15\" y=\"32\" width=\"154\" height=\"122\" rx=\"8\" stroke=\"none\" stroke-width=\"1\" fill=\"#244256\"/><circle cx=\"92\" cy=\"93\" r=\"26\" fill=\"none\" stroke=\"#d68b76\" stroke-width=\"4.1\"/><circle cx=\"92\" cy=\"93\" r=\"22\" fill=\"none\" stroke=\"#ecce88\" stroke-width=\"4.1\"/><circle cx=\"92\" cy=\"93\" r=\"18\" fill=\"none\" stroke=\"#aae2ce\" stroke-width=\"4.1\"/><circle cx=\"92\" cy=\"93\" r=\"14\" fill=\"none\" stroke=\"#a0bddd\" stroke-width=\"4.1\"/><circle cx=\"92\" cy=\"93\" r=\"7\" fill=\"#fffdf8\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"93.4\" cy=\"91.32\" r=\"2.31\" fill=\"#e9eee9\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"90.11\" cy=\"94.68\" r=\"1.68\" fill=\"#e9eee9\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"92\" y=\"178\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">甲 · 较大云滴</text><rect x=\"190\" y=\"32\" width=\"154\" height=\"122\" rx=\"8\" stroke=\"none\" stroke-width=\"1\" fill=\"#244256\"/><circle cx=\"267\" cy=\"93\" r=\"49\" fill=\"none\" stroke=\"#d68b76\" stroke-width=\"4.1\"/><circle cx=\"267\" cy=\"93\" r=\"45\" fill=\"none\" stroke=\"#ecce88\" stroke-width=\"4.1\"/><circle cx=\"267\" cy=\"93\" r=\"41\" fill=\"none\" stroke=\"#aae2ce\" stroke-width=\"4.1\"/><circle cx=\"267\" cy=\"93\" r=\"37\" fill=\"none\" stroke=\"#a0bddd\" stroke-width=\"4.1\"/><circle cx=\"267\" cy=\"93\" r=\"7\" fill=\"#fffdf8\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"268.4\" cy=\"91.32\" r=\"2.31\" fill=\"#e9eee9\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"265.11\" cy=\"94.68\" r=\"1.68\" fill=\"#e9eee9\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"267\" y=\"178\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">乙 · 较小云滴</text>",
+    "id": 101406,
+    "ch": 9,
+    "topics": [
+      "水滴光象",
+      "彩色光环"
+    ]
+  },
+  {
+    "cn": "幻日",
+    "en": "Parhelion",
+    "path": [
+      "大气光象"
+    ],
+    "alias": "假太阳 天空幻日",
+    "label": "NOAA National Weather Service · Halos, Sundogs and Sun Pillars",
+    "url": "https://www.weather.gov/arx/why_halos_sundogs_pillars",
+    "reviewed": "2026-12-28",
+    "flow": [
+      "认主光源",
+      "看左右亮斑",
+      "找内侧红边"
+    ],
+    "desc": "阳光通过空气中的冰晶折射，可能在太阳左右一侧或两侧形成明亮的彩色斑点。",
+    "why": "先在照片里辨认中央太阳，再看邻近亮斑与太阳是否处于近似相同高度。常见幻日离太阳约二十二度，红色一边朝向太阳，蓝色偏外。只有单侧亮斑时也可核对这些特征。",
+    "names": [
+      "检查三日同框照",
+      "判读单侧亮斑"
+    ],
+    "plain": [
+      "中间是真太阳，左右各有一块亮斑，朝向太阳那边都偏红。这是怎么出现的？",
+      "照片上只有太阳右侧一小块彩光，左边没有。少了一块还能叫幻日吗？"
+    ],
+    "p": "照片显示低空太阳左右各有一块近乎同高的彩色亮斑，距离太阳约 22°，靠近太阳的一侧均偏红，背景有薄冰云。请判断是否符合幻日特征，并说明光经过什么介质产生偏折。",
+    "ex": "低空太阳的右侧有一块与太阳近乎同高的亮斑，角距离约 22°，左边缘偏红、右边缘偏蓝。请判断只有一侧是否仍可能是幻日，并核对红边方位。",
+    "results": [
+      "符合幻日的典型位置与色序。阳光经过空气中的冰晶发生折射，形成太阳两侧的亮斑，红边朝向中央太阳。",
+      "仍有可能。幻日可只出现一侧。亮斑在太阳右边，它的左边缘正朝向太阳，符合红色靠近日面的色序。"
+    ],
+    "intent": "天空像有三个太阳两边的亮斑是什么",
+    "key": [
+      "幻日",
+      "幻日"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">太阳两侧的亮斑，靠近日面的边缘偏红</text><rect x=\"15\" y=\"31\" width=\"330\" height=\"126\" rx=\"8\" stroke=\"none\" stroke-width=\"1\" fill=\"#5493ae\"/><circle cx=\"180\" cy=\"98\" r=\"15\" fill=\"#fff4c4\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"180\" cy=\"98\" r=\"11\" fill=\"#fffdf8\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"76\" cy=\"98\" r=\"14\" fill=\"#fdf0bb\" stroke=\"none\" stroke-width=\"1.5\"/><path d=\"M86 89V107\" fill=\"none\" stroke=\"#cb4540\" stroke-width=\"5.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M81 86V110\" fill=\"none\" stroke=\"#f17c38\" stroke-width=\"5.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M76 83V113\" fill=\"none\" stroke=\"#ffdc68\" stroke-width=\"5.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M71 86V110\" fill=\"none\" stroke=\"#75cd85\" stroke-width=\"5.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M66 89V107\" fill=\"none\" stroke=\"#6bbadc\" stroke-width=\"5.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M76 77V65\" fill=\"none\" stroke=\"#fffdf8\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"76\" y=\"57\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#fffdf8\">幻日</text><circle cx=\"284\" cy=\"98\" r=\"14\" fill=\"#fdf0bb\" stroke=\"none\" stroke-width=\"1.5\"/><path d=\"M274 89V107\" fill=\"none\" stroke=\"#cb4540\" stroke-width=\"5.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M279 86V110\" fill=\"none\" stroke=\"#f17c38\" stroke-width=\"5.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M284 83V113\" fill=\"none\" stroke=\"#ffdc68\" stroke-width=\"5.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M289 86V110\" fill=\"none\" stroke=\"#75cd85\" stroke-width=\"5.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M294 89V107\" fill=\"none\" stroke=\"#6bbadc\" stroke-width=\"5.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M284 77V65\" fill=\"none\" stroke=\"#fffdf8\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"284\" y=\"57\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#fffdf8\">幻日</text><path d=\"M15 148l28 -8 30 5 38 -9 19 6 35 1 33 -7 19 5 34 1 18 -6 40 12 36 -7V149q0 8 -8 8H23q-8 0 -8 -8Z\" fill=\"#3a6d76\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"180\" y=\"129\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#fffdf8\">太阳</text><text x=\"180\" y=\"180\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">左右亮斑也可能只出现一侧</text>",
+    "id": 101407,
+    "ch": 9,
+    "topics": [
+      "冰晶光象",
+      "亮斑与光柱"
+    ]
+  },
+  {
+    "cn": "日柱",
+    "en": "Sun Pillar",
+    "path": [
+      "大气光象"
+    ],
+    "alias": "太阳光柱 日光柱",
+    "label": "NOAA National Weather Service · Halos, Sundogs and Sun Pillars",
+    "url": "https://www.weather.gov/arx/why_halos_sundogs_pillars",
+    "reviewed": "2026-12-28",
+    "flow": [
+      "对齐地平线",
+      "找竖直亮带",
+      "核对冰晶反射"
+    ],
+    "desc": "低空阳光被空气中缓慢飘落的冰晶反射，可在太阳附近形成竖直延伸的亮柱。",
+    "why": "先以地平线为参照，检查亮带是否沿竖直方向延伸、与日面位置对齐。日出或日落前后、空气中有冰晶都是支持线索。若光束呈扇形且穿过云隙，应另外检查曙暮光条。",
+    "names": [
+      "识别落日光柱",
+      "区分光柱与亮斑"
+    ],
+    "plain": [
+      "落日上方只有一根笔直的亮带，和地面几乎垂直，空气里有冰晶。它叫什么？",
+      "甲图是落日正上方的一条竖光，乙图是日面左右两块彩光。哪张更像日柱？"
+    ],
+    "p": "日落照片中，太阳紧贴地平线，一条细长亮柱从日面沿竖直方向向上延伸，现场有冰晶记录。请判断是否符合日柱，并说明是冰晶反射还是水滴折射提供了主要解释。",
+    "ex": "天气图集中有两张冰晶光象照片。甲为日面上方的连续竖直亮带，乙为太阳两侧接近同高的孤立彩色亮斑。请区分日柱与幻日，分别注明主要光学过程。",
+    "results": [
+      "符合日柱。低空阳光被空气中飘落的冰晶反射，在太阳上方形成与地平线近乎垂直的亮带。",
+      "甲是日柱的典型形态，主要过程为冰晶反射。乙符合幻日特征，主要过程为阳光经过冰晶折射。"
+    ],
+    "intent": "落日正上方一根发亮的竖线是什么",
+    "key": [
+      "日柱",
+      "日柱"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">太阳贴近地平线，亮柱从日面向上延伸</text><rect x=\"15\" y=\"31\" width=\"330\" height=\"126\" rx=\"8\" stroke=\"none\" stroke-width=\"1\" fill=\"#d69168\"/><path d=\"M180 48V133\" fill=\"none\" stroke=\"#dda677\" stroke-width=\"20.0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M180 58V133\" fill=\"none\" stroke=\"#edb879\" stroke-width=\"16.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M180 68V133\" fill=\"none\" stroke=\"#ffce84\" stroke-width=\"12.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M180 78V133\" fill=\"none\" stroke=\"#ffdf97\" stroke-width=\"8.899999999999999\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M180 88V133\" fill=\"none\" stroke=\"#fff4b5\" stroke-width=\"5.199999999999999\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"138\" r=\"16\" fill=\"#f9d786\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"180\" cy=\"138\" r=\"12\" fill=\"#fffdf8\" stroke=\"none\" stroke-width=\"1.5\"/><path d=\"M15 146l28 -8 30 5 38 -9 19 6 35 1 33 -7 19 5 34 1 18 -6 40 12 36 -7V149q0 8 -8 8H23q-8 0 -8 -8Z\" fill=\"#504c52\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M186 71H234\" fill=\"none\" stroke=\"#fffdf8\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"272\" y=\"75\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#fffdf8\">日柱</text><path d=\"M37 134H151\" fill=\"none\" stroke=\"#bdd8df\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"92\" y=\"122\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#fffdf8\">地平线</text><text x=\"180\" y=\"181\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">冰晶把阳光反射到观察者方向</text>",
+    "id": 101408,
+    "ch": 9,
+    "topics": [
+      "冰晶光象",
+      "亮斑与光柱"
+    ]
+  },
+  {
+    "cn": "环天顶弧",
+    "en": "Circumzenithal Arc",
+    "path": [
+      "大气光象"
+    ],
+    "alias": "上环天顶弧 倒彩虹",
+    "label": "WMO · International Cloud Atlas · Circumzenithal Arc",
+    "url": "https://cloudatlas.wmo.int/en/circumzenithal-arc.html",
+    "reviewed": "2026-12-28",
+    "flow": [
+      "定位天顶",
+      "核对下红上紫",
+      "检查太阳高度"
+    ],
+    "desc": "太阳较低时，天顶附近可能出现开口朝上的鲜艳彩弧，下侧外缘偏红，上侧内缘偏紫。",
+    "why": "先认天顶和太阳所在方向。环天顶弧在太阳上方较高处，像一条向上弯起的彩带，最低处与太阳的角距离约四十八度。太阳高度须低于约三十二度。",
+    "names": [
+      "识别倒彩虹",
+      "检查拍摄时段"
+    ],
+    "plain": [
+      "太阳高度是 20 度，头顶附近有一道像笑脸的彩带，下边红上边紫。它符合哪一种天空光象？",
+      "图注说正午太阳达到 52 度时拍到了环天顶弧。这个说法有哪些地方要复查？"
+    ],
+    "p": "照片记录太阳高度约 20°，其上方近天顶处出现向上开口的彩弧，外侧下缘红、内侧上缘紫。请按位置、色序和太阳高度判断是否符合环天顶弧。",
+    "ex": "观测记录写着太阳高度 52°，照片中的彩弧被标为环天顶弧。请拿常见太阳高度条件与这条记录比较，说明应先核对哪些元数据。",
+    "results": [
+      "符合典型特征。太阳高度低于约 32°，彩弧靠近天顶并朝上开口，红色位于下方外缘、紫色位于上方内缘。",
+      "环天顶弧要求光源高度低于约 32°，52° 明显超出这一条件。可先核对拍摄日期、当地时间、地点和太阳高度的计算结果。"
+    ],
+    "intent": "高空有一道像笑脸的倒彩虹怎么辨认",
+    "key": [
+      "环天顶弧",
+      "环天顶弧"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">天顶附近的倒彩虹，下缘红、上缘紫</text><rect x=\"15\" y=\"31\" width=\"330\" height=\"126\" rx=\"8\" stroke=\"none\" stroke-width=\"1\" fill=\"#5687a7\"/><path d=\"M71 72.0Q180 167.0 289 72.0\" fill=\"none\" stroke=\"#cb4540\" stroke-width=\"4.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M71 68.2Q180 163.2 289 68.2\" fill=\"none\" stroke=\"#f17c38\" stroke-width=\"4.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M71 64.4Q180 159.4 289 64.4\" fill=\"none\" stroke=\"#ffdc68\" stroke-width=\"4.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M71 60.6Q180 155.6 289 60.6\" fill=\"none\" stroke=\"#75cd85\" stroke-width=\"4.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M71 56.8Q180 151.8 289 56.8\" fill=\"none\" stroke=\"#6bbadc\" stroke-width=\"4.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M71 53.0Q180 148.0 289 53.0\" fill=\"none\" stroke=\"#6252a0\" stroke-width=\"4.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"50\" r=\"3\" fill=\"#fffdf8\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"180\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#fffdf8\">天顶</text><path d=\"M203 120L226 133H255\" fill=\"none\" stroke=\"#fffdf8\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"286\" y=\"137\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#fffdf8\">红边</text><g transform=\"translate(62 151) rotate(0) scale(0.87)\"><path d=\"M-48 0Q-53 -17 -33 -17C-34 -36 -9 -42 5 -26C22 -44 33 -24 32 -19Q50 -21 50 -4Z\" fill=\"#bdd8df\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"180\" y=\"180\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">环天顶弧的开口朝向天顶</text>",
+    "id": 101409,
+    "ch": 9,
+    "topics": [
+      "冰晶光象",
+      "环与弧"
+    ]
+  },
+  {
+    "cn": "曙暮光条",
+    "en": "Crepuscular Rays",
+    "path": [
+      "大气光象"
+    ],
+    "alias": "云隙光 耶稣光 曙暮光束",
+    "label": "Met Office · Optical Effects",
+    "url": "https://weather.metoffice.gov.uk/learn-about/weather/optical-effects",
+    "reviewed": "2026-12-28",
+    "flow": [
+      "沿亮束回看",
+      "寻找云隙",
+      "解释透视汇聚"
+    ],
+    "desc": "阳光穿过云隙，被空气中的微粒散射，形成明暗相间、看似向外展开的光束。",
+    "why": "先沿亮束反向追踪，看看能否对应云层的间隙。微粒把部分光散射到观察者眼中，让光束的路径变得可见。近乎平行的太阳光束在透视下可以显得像从同一点散开。",
+    "names": [
+      "解释黄昏照片",
+      "给插画分配明暗"
+    ],
+    "plain": [
+      "傍晚云缝下面有几束光，像扇子一样散开。阳光真的到了云缝才转向吗？",
+      "我要画云下的光，云缝和厚云正下方哪边更亮？怎样让光束看起来有纵深？"
+    ],
+    "p": "黄昏照片上有多道从云隙穿出的明暗光带，画面里呈扇形。请用曙暮光条说明为什么能看见光束，以及太阳光线在空间中是否像照片里那样明显发散。",
+    "ex": "为傍晚曙暮光条绘制风景插画。画面上方云层有三处间隙，下方空气中有悬浮微粒。请分别说明三处亮束、云影和远处透视方向怎样安排。",
+    "results": [
+      "微粒把部分阳光散射到视线中，云层遮挡又造成明暗变化。远处的太阳光线实际近乎平行，扇形外观主要来自透视。",
+      "让三束较亮的光分别对应三处云隙，厚云遮挡处留出较暗的带状云影。把近乎平行的光束按同一透视方向处理，向远处延伸时逐渐靠拢。"
+    ],
+    "intent": "云缝里一束束散开的光真的呈扇形吗",
+    "key": [
+      "曙暮光条",
+      "曙暮光条"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">明暗相间的光束从云隙中穿过</text><rect x=\"15\" y=\"31\" width=\"330\" height=\"126\" rx=\"8\" stroke=\"none\" stroke-width=\"1\" fill=\"#a77463\"/><path d=\"M170 41L24 145H68Z\" fill=\"#efc283\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M170 41L100 145H151Z\" fill=\"#efc283\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M170 41L188 145H249Z\" fill=\"#efc283\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M170 41L285 145H336Z\" fill=\"#efc283\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(73 77) rotate(0) scale(1.15)\"><path d=\"M-48 0Q-53 -17 -33 -17C-34 -36 -9 -42 5 -26C22 -44 33 -24 32 -19Q50 -21 50 -4Z\" fill=\"#5c6971\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(256 70) rotate(0) scale(1.05)\"><path d=\"M-48 0Q-53 -17 -33 -17C-34 -36 -9 -42 5 -26C22 -44 33 -24 32 -19Q50 -21 50 -4Z\" fill=\"#536273\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(303 82) rotate(0) scale(0.7)\"><path d=\"M-48 0Q-53 -17 -33 -17C-34 -36 -9 -42 5 -26C22 -44 33 -24 32 -19Q50 -21 50 -4Z\" fill=\"#5c6971\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M15 145l28 -8 30 5 38 -9 19 6 35 1 33 -7 19 5 34 1 18 -6 40 12 36 -7V149q0 8 -8 8H23q-8 0 -8 -8Z\" fill=\"#455b60\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M129 70L164 53M195 62L174 53\" fill=\"none\" stroke=\"#fffdf8\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"98\" y=\"55\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#fffdf8\">云隙</text><text x=\"180\" y=\"179\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">远看像扇形，实际太阳光线近乎平行</text>",
+    "id": 101410,
+    "ch": 9,
+    "topics": [
+      "云隙光象",
+      "光束与阴影"
+    ]
+  },
+  {
+    "cn": "字幕框定位",
+    "en": "WebVTT Cue Position Alignment",
+    "path": [
+      "网页字幕"
+    ],
+    "alias": "水平锚点 line-left line-right",
+    "intent": "让一条字幕只占画面右侧，不挡住左边的人",
+    "desc": "横排字幕用画面宽度的百分比指定位置，再选字幕框的左边、中心或右边去对齐。",
+    "why": "先画一条竖向参考线。左边缘对齐时框向右展开，右边缘对齐时框向左展开，中心对齐则各占一半。用 position 指定位置和对齐边，再配合 size 核对两端是否落在目标区域。",
+    "flow": [
+      "定参考线",
+      "选对齐边",
+      "核对左右端"
+    ],
+    "names": [
+      "避开左侧主体",
+      "字幕居中偏左"
+    ],
+    "plain": [
+      "宽度都一样，为什么一条在参考线左边、一条在右边？",
+      "我想把字幕中心放在左边三分之一附近，框两端会在哪儿？"
+    ],
+    "p": "WebVTT 横排字幕中，line-left 用字幕框左边缘定位，line-right 用右边缘定位。字幕框定位目标为横向 60% 至 90% 的区间，固定宽度 30%。甲为 position:60%,line-left，乙为 position:60%,line-right。分别列出甲乙两项的左右边缘百分比，并据此选出满足目标的方案。",
+    "ex": "WebVTT 横排字幕框定位设为 position:35%,center，size:40%。无其他重排时，求框的左、右边缘占画面宽度的百分比。",
+    "results": [
+      "甲为 60% 至 90%，乙为 30% 至 60%，选甲。",
+      "从中心 35% 向两边各延伸 20 个百分点，左边缘在 15%，右边缘在 55%。"
+    ],
+    "key": [
+      "字幕框定位",
+      "字幕框定位"
+    ],
+    "label": "W3C WebVTT · Cue Position Alignment",
+    "url": "https://www.w3.org/TR/webvtt/#webvtt-cue-position-alignment",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">同一条 60% 参考线 · 框宽均为 30%</text><rect x=\"40\" y=\"38\" width=\"290\" height=\"49\" rx=\"1\" fill=\"#d2e5d6\"/><path d=\"M40 38h290v49h-290Z\" stroke=\"#213e3b\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"214\" y=\"49\" width=\"87\" height=\"27\" rx=\"2\" fill=\"#307667\"/><rect x=\"223.57\" y=\"59.26\" width=\"67.86\" height=\"6.4799999999999995\" rx=\"2\" fill=\"#fffef6\"/><text x=\"22\" y=\"68\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">甲</text><rect x=\"40\" y=\"104\" width=\"290\" height=\"49\" rx=\"1\" fill=\"#d2e5d6\"/><path d=\"M40 104h290v49h-290Z\" stroke=\"#213e3b\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"127\" y=\"115\" width=\"87\" height=\"27\" rx=\"2\" fill=\"#c24c26\"/><rect x=\"136.57\" y=\"125.26\" width=\"67.86\" height=\"6.4799999999999995\" rx=\"2\" fill=\"#fffef6\"/><text x=\"22\" y=\"134\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">乙</text><path d=\"M40.0 30L40.0 159\" stroke=\"#307667\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"40.0\" y=\"179\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">0%</text><path d=\"M127.0 30L127.0 159\" stroke=\"#307667\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"127.0\" y=\"179\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">30%</text><path d=\"M214.0 30L214.0 159\" stroke=\"#c24c26\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"214.0\" y=\"179\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">60%</text><path d=\"M301.0 30L301.0 159\" stroke=\"#307667\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"301.0\" y=\"179\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">90%</text>",
+    "id": 101411,
+    "ch": 2,
+    "topics": [
+      "字幕排版",
+      "位置与尺寸"
+    ]
+  },
+  {
+    "cn": "字幕框尺寸",
+    "en": "WebVTT Cue Size",
+    "path": [
+      "网页字幕"
+    ],
+    "alias": "字幕宽度 竖排高度 字幕占比",
+    "intent": "同一个百分比，横排和竖排实际占多长",
+    "desc": "size 沿文字书写方向限制字幕框尺寸，横排按画面宽度，竖排按画面高度。",
+    "why": "先查书写方向，再拿对应的画面尺寸乘以比例。这个数是字幕框沿书写方向占用的范围，字号和字数还会影响换行。以下按居中且不受边界限制的布局估算。",
+    "flow": [
+      "辨横排竖排",
+      "选对应边长",
+      "乘尺寸占比"
+    ],
+    "names": [
+      "横竖排对照",
+      "为演示留空"
+    ],
+    "plain": [
+      "同一视频一条横排一条竖排，都设五成，分别有多长？",
+      "画面宽一千像素，字幕横向最多留四百像素，填多少？"
+    ],
+    "p": "WebVTT 视频显示区域 1280 × 720 像素，字幕框尺寸均设为 size:50%，位置居中。分别求横排的框宽与竖排的框高。",
+    "ex": "WebVTT 横排字幕在 1000 像素宽的显示区居中，目标字幕框尺寸为 400 像素宽。换算 size，说明它控制的对象。",
+    "results": [
+      "横排宽 1280 × 50% = 640 像素。竖排高 720 × 50% = 360 像素。",
+      "400 ÷ 1000 = 40%，填写 size:40%。它设置字幕框宽度，字号另行决定。"
+    ],
+    "key": [
+      "字幕框尺寸",
+      "字幕框尺寸"
+    ],
+    "label": "W3C WebVTT · Cue Size",
+    "url": "https://www.w3.org/TR/webvtt/#webvtt-cue-size",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">同样的 size:50% · 看书写方向</text><rect x=\"13\" y=\"46\" width=\"160\" height=\"90\" rx=\"2\" fill=\"#a6ccde\"/><circle cx=\"133.0\" cy=\"73.0\" r=\"12.600000000000001\" fill=\"#f6f3ec\" stroke=\"none\" stroke-width=\"1\"/><path d=\"M13 136V101.8L43.4 77.5L85.0 107.2L112.2 93.7L173 109.0V136Z\" stroke=\"#a8c5ba\" stroke-width=\"1\" fill=\"#a8c5ba\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M13 46h160v90h-160Z\" stroke=\"#213e3b\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"53\" y=\"110\" width=\"80\" height=\"20\" rx=\"2\" fill=\"#307667\"/><rect x=\"61.8\" y=\"117.6\" width=\"62.400000000000006\" height=\"4.8\" rx=\"2\" fill=\"#fffef6\"/><path d=\"M53 93v10M53 98H133M133 93v10\" stroke=\"#307667\" stroke-width=\"1.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"90\" y=\"175\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">半幅宽度</text><rect x=\"190\" y=\"46\" width=\"160\" height=\"90\" rx=\"2\" fill=\"#a6ccde\"/><circle cx=\"310.0\" cy=\"73.0\" r=\"12.600000000000001\" fill=\"#f6f3ec\" stroke=\"none\" stroke-width=\"1\"/><path d=\"M190 136V101.8L220.4 77.5L262.0 107.2L289.2 93.7L350 109.0V136Z\" stroke=\"#a8c5ba\" stroke-width=\"1\" fill=\"#a8c5ba\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M190 46h160v90h-160Z\" stroke=\"#213e3b\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"296\" y=\"68.5\" width=\"21\" height=\"45\" rx=\"4\" fill=\"#307667\"/><rect x=\"304\" y=\"76\" width=\"5\" height=\"30\" rx=\"4\" fill=\"#fffef6\"/><path d=\"M286 68.5v45M281 68.5h10M281 113.5h10\" stroke=\"#307667\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"267\" y=\"175\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">半幅高度</text>",
+    "id": 101412,
+    "ch": 2,
+    "topics": [
+      "字幕排版",
+      "位置与尺寸"
+    ]
+  },
+  {
+    "cn": "字幕行定位",
+    "en": "WebVTT Line Alignment",
+    "path": [
+      "网页字幕"
+    ],
+    "alias": "字幕行锚点 line位置 行对齐",
+    "intent": "同在画面七成高的位置，字幕要贴着线往上还是往下放",
+    "desc": "横排字幕以 line 指定竖向位置，锚定框的上沿、中间或下沿。",
+    "why": "横排时百分比从视频顶部向下计算。在百分比后附上 start、center 或 end，指定字幕框哪一部分落在这条线上。要给下方信息留出空间，可把字幕下沿贴到预留区的上界。",
+    "flow": [
+      "找横向参考线",
+      "指定对齐边",
+      "复核高度范围"
+    ],
+    "names": [
+      "让开底部条幅",
+      "居中放在横线处"
+    ],
+    "plain": [
+      "画面最下面三成有信息条，怎样让字幕完全在它上方？",
+      "横线在画面正中，想让字幕框上下跨过一样的距离。"
+    ],
+    "p": "WebVTT 横排字幕框高占画面 10%，无其他重排。比较字幕行定位 line:70%,start 与 line:70%,end，哪项可让框留在底部 30% 区域上方？",
+    "ex": "WebVTT 横排字幕行定位为 line:50%,center，框高占画面 12%，布局不受干扰。上沿和下沿各在哪个高度？",
+    "results": [
+      "start 把上边缘放在 70%，框占 70% 至 80%。end 让下边缘位于 70%，框占 60% 至 70%，选 end。",
+      "参考线在 50%，上下各分 6 个百分点，上沿 44%，下沿 56%。"
+    ],
+    "key": [
+      "字幕行定位",
+      "字幕行定位"
+    ],
+    "label": "W3C WebVTT · Cue Line Alignment",
+    "url": "https://www.w3.org/TR/webvtt/#webvtt-cue-line-alignment",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"21\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">横排字幕框 · 画面高度的 70% 处</text><rect x=\"15\" y=\"36\" width=\"148\" height=\"110\" rx=\"2\" fill=\"#a6ccde\"/><circle cx=\"126.0\" cy=\"69.0\" r=\"15.400000000000002\" fill=\"#f6f3ec\" stroke=\"none\" stroke-width=\"1\"/><path d=\"M15 146V104.2L43.120000000000005 74.5L81.60000000000001 110.80000000000001L106.76 94.30000000000001L163 113.0V146Z\" stroke=\"#a8c5ba\" stroke-width=\"1\" fill=\"#a8c5ba\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M15 36h148v110h-148Z\" stroke=\"#213e3b\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"37\" y=\"113\" width=\"104\" height=\"11\" rx=\"2\" fill=\"#307667\"/><rect x=\"48.44\" y=\"117.18\" width=\"81.12\" height=\"2.6399999999999997\" rx=\"2\" fill=\"#fffef6\"/><text x=\"89\" y=\"175\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">上边缘贴线</text><rect x=\"193\" y=\"36\" width=\"148\" height=\"110\" rx=\"2\" fill=\"#a6ccde\"/><circle cx=\"304.0\" cy=\"69.0\" r=\"15.400000000000002\" fill=\"#f6f3ec\" stroke=\"none\" stroke-width=\"1\"/><path d=\"M193 146V104.2L221.12 74.5L259.6 110.80000000000001L284.76 94.30000000000001L341 113.0V146Z\" stroke=\"#a8c5ba\" stroke-width=\"1\" fill=\"#a8c5ba\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M193 36h148v110h-148Z\" stroke=\"#213e3b\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"215\" y=\"102\" width=\"104\" height=\"11\" rx=\"2\" fill=\"#307667\"/><rect x=\"226.44\" y=\"106.18\" width=\"81.12\" height=\"2.6399999999999997\" rx=\"2\" fill=\"#fffef6\"/><text x=\"267\" y=\"175\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">下边缘贴线</text><path d=\"M6 113L354 113\" stroke=\"#c24c26\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/>",
+    "id": 101413,
+    "ch": 2,
+    "topics": [
+      "字幕排版",
+      "位置与尺寸"
+    ]
+  },
+  {
+    "cn": "字幕行内对齐",
+    "en": "WebVTT Cue Text Alignment",
+    "path": [
+      "网页字幕"
+    ],
+    "alias": "字幕文字对齐 字幕居中 框内对齐",
+    "intent": "保持字幕框不动，只让短句靠另一边排",
+    "desc": "用 align 控制每行文字在字幕框内部的起始位置、居中方式或末端位置。",
+    "why": "先明确字幕框在画面里的位置，再看框内文字。横排可用 left、center、right 让不同长度的句子对齐。需要跨语言时，start 和 end 会参考文字的书写方向。",
+    "flow": [
+      "固定字幕框",
+      "比较长短行",
+      "选文字对齐"
+    ],
+    "names": [
+      "双行说明文字",
+      "固定人物字幕位置"
+    ],
+    "plain": [
+      "上面长句下面短句，想让下句与上句的右端对齐。",
+      "字幕框放在画面右侧，框里文字却想从左边开始。"
+    ],
+    "p": "WebVTT 两行横排文字在同一个固定字幕框中，第二行较短。比较字幕行内对齐 align:left、align:center、align:right，哪项让两行右端齐平？",
+    "ex": "WebVTT 从左到右的双行字幕，框已固定在右侧，明确设置了 position 与 size。只改变字幕行内对齐，如何让文字从左侧齐头？",
+    "results": [
+      "选 align:right。left 会让两行左端齐平，center 则把两行的中心放在同一位置。",
+      "使用 align:left，保持原来的 position 和 size，检查两行左端对齐。"
+    ],
+    "key": [
+      "字幕行内对齐",
+      "字幕行内对齐"
+    ],
+    "label": "W3C WebVTT · Cue Text Alignment",
+    "url": "https://www.w3.org/TR/webvtt/#webvtt-cue-text-alignment",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">同一个字幕框 · 改变行内对齐</text><rect x=\"12\" y=\"54\" width=\"100\" height=\"75\" rx=\"3\" fill=\"#307667\"/><rect x=\"20\" y=\"75\" width=\"79\" height=\"8\" rx=\"2\" fill=\"#fffef6\"/><rect x=\"20\" y=\"99\" width=\"42\" height=\"8\" rx=\"2\" fill=\"#fffef6\"/><text x=\"62\" y=\"159\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">居左</text><rect x=\"130\" y=\"54\" width=\"100\" height=\"75\" rx=\"3\" fill=\"#307667\"/><rect x=\"140.5\" y=\"75\" width=\"79\" height=\"8\" rx=\"2\" fill=\"#fffef6\"/><rect x=\"159.0\" y=\"99\" width=\"42\" height=\"8\" rx=\"2\" fill=\"#fffef6\"/><text x=\"180\" y=\"159\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">居中</text><rect x=\"248\" y=\"54\" width=\"100\" height=\"75\" rx=\"3\" fill=\"#307667\"/><rect x=\"261\" y=\"75\" width=\"79\" height=\"8\" rx=\"2\" fill=\"#fffef6\"/><rect x=\"298\" y=\"99\" width=\"42\" height=\"8\" rx=\"2\" fill=\"#fffef6\"/><text x=\"298\" y=\"159\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">居右</text>",
+    "id": 101414,
+    "ch": 2,
+    "topics": [
+      "字幕排版",
+      "文字方向"
+    ]
+  },
+  {
+    "cn": "竖排字幕",
+    "en": "WebVTT Vertical Writing",
+    "path": [
+      "网页字幕"
+    ],
+    "alias": "竖向字幕 换列方向 竖排文字",
+    "intent": "想把字幕排成竖列，下一列从哪边开始",
+    "desc": "文字沿竖直方向排列，后续各列依据 vertical 设定向左或向右推进。",
+    "why": "先确认需要的是纵向排列的文字，再看阅读时第二列应该落在哪一侧。vertical:rl 从右向左换列，vertical:lr 从左向右换列。实际发布前用目标播放器预览多列和换行。",
+    "flow": [
+      "定首列方向",
+      "选换列顺序",
+      "预览双列"
+    ],
+    "names": [
+      "两列展览题注",
+      "靠左向右增加"
+    ],
+    "plain": [
+      "题注从最右一列开始读，下一列要出现在左边。",
+      "竖排说明已经放在左边，第二列应该往画面中央增加。"
+    ],
+    "p": "为 WebVTT 竖排字幕比较 vertical:rl 与 vertical:lr。首列在右、第二列在左时选哪项？说明两项的换列方向。",
+    "ex": "WebVTT 竖排字幕位于画面左侧，首列靠左，后续列要向右排列。写出 vertical 设置和前三列的空间顺序。",
+    "results": [
+      "选 vertical:rl，新列在前一列左边。vertical:lr 则向右换列。",
+      "设 vertical:lr。第一列在最左，第二列居中，第三列在最右。"
+    ],
+    "key": [
+      "竖排字幕",
+      "竖排字幕"
+    ],
+    "label": "W3C WebVTT · Cue Writing Direction",
+    "url": "https://www.w3.org/TR/webvtt/#webvtt-cue-writing-direction",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"21\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">竖排两列 · 橙色是第一列</text><rect x=\"16\" y=\"35\" width=\"149\" height=\"112\" rx=\"2\" fill=\"#a6ccde\"/><circle cx=\"127.75\" cy=\"68.6\" r=\"15.680000000000001\" fill=\"#f6f3ec\" stroke=\"none\" stroke-width=\"1\"/><path d=\"M16 147V104.44L44.31 74.19999999999999L83.05 111.16000000000001L108.38 94.36L165 113.39999999999999V147Z\" stroke=\"#a8c5ba\" stroke-width=\"1\" fill=\"#a8c5ba\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M16 35h149v112h-149Z\" stroke=\"#213e3b\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"103\" y=\"48\" width=\"24\" height=\"82\" rx=\"2\" fill=\"#c24c26\"/><rect x=\"110\" y=\"56\" width=\"10\" height=\"10\" rx=\"1\" fill=\"#fffef6\"/><rect x=\"110\" y=\"74\" width=\"10\" height=\"10\" rx=\"1\" fill=\"#fffef6\"/><rect x=\"110\" y=\"92\" width=\"10\" height=\"10\" rx=\"1\" fill=\"#fffef6\"/><rect x=\"110\" y=\"110\" width=\"10\" height=\"10\" rx=\"1\" fill=\"#fffef6\"/><rect x=\"64\" y=\"48\" width=\"24\" height=\"82\" rx=\"2\" fill=\"#307667\"/><rect x=\"71\" y=\"56\" width=\"10\" height=\"10\" rx=\"1\" fill=\"#fffef6\"/><rect x=\"71\" y=\"74\" width=\"10\" height=\"10\" rx=\"1\" fill=\"#fffef6\"/><rect x=\"71\" y=\"92\" width=\"10\" height=\"10\" rx=\"1\" fill=\"#fffef6\"/><path d=\"M101 90L90 90\" stroke=\"#213e3b\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(90 90) rotate(180.0)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#213e3b\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"90\" y=\"174\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">rl · 向左换列</text><rect x=\"193\" y=\"35\" width=\"149\" height=\"112\" rx=\"2\" fill=\"#a6ccde\"/><circle cx=\"304.75\" cy=\"68.6\" r=\"15.680000000000001\" fill=\"#f6f3ec\" stroke=\"none\" stroke-width=\"1\"/><path d=\"M193 147V104.44L221.31 74.19999999999999L260.05 111.16000000000001L285.38 94.36L342 113.39999999999999V147Z\" stroke=\"#a8c5ba\" stroke-width=\"1\" fill=\"#a8c5ba\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M193 35h149v112h-149Z\" stroke=\"#213e3b\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"241\" y=\"48\" width=\"24\" height=\"82\" rx=\"2\" fill=\"#c24c26\"/><rect x=\"248\" y=\"56\" width=\"10\" height=\"10\" rx=\"1\" fill=\"#fffef6\"/><rect x=\"248\" y=\"74\" width=\"10\" height=\"10\" rx=\"1\" fill=\"#fffef6\"/><rect x=\"248\" y=\"92\" width=\"10\" height=\"10\" rx=\"1\" fill=\"#fffef6\"/><rect x=\"248\" y=\"110\" width=\"10\" height=\"10\" rx=\"1\" fill=\"#fffef6\"/><rect x=\"280\" y=\"48\" width=\"24\" height=\"82\" rx=\"2\" fill=\"#307667\"/><rect x=\"287\" y=\"56\" width=\"10\" height=\"10\" rx=\"1\" fill=\"#fffef6\"/><rect x=\"287\" y=\"74\" width=\"10\" height=\"10\" rx=\"1\" fill=\"#fffef6\"/><rect x=\"287\" y=\"92\" width=\"10\" height=\"10\" rx=\"1\" fill=\"#fffef6\"/><path d=\"M267 90L278 90\" stroke=\"#213e3b\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(278 90) rotate(0.0)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#213e3b\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"267\" y=\"174\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">lr · 向右换列</text>",
+    "id": 101415,
+    "ch": 2,
+    "topics": [
+      "字幕排版",
+      "文字方向"
+    ]
+  },
+  {
+    "cn": "字幕生效区间",
+    "en": "Active Cue Interval",
+    "path": [
+      "网页字幕"
+    ],
+    "alias": "字幕入点 字幕出点 活跃字幕",
+    "intent": "两句刚好首尾相接，交界那一刻显示哪句",
+    "desc": "正常播放时，已显示轨道中的单条字幕从开始时刻起生效，在结束时刻退出。",
+    "why": "把每一条字幕看成左闭右开的时间区间。播放时间等于开始点就应纳入，等于结束点就应移出。如果两段时间真的重叠，可能会有多条字幕一起生效。",
+    "flow": [
+      "列开始结束",
+      "检查边界时刻",
+      "找生效字幕"
+    ],
+    "names": [
+      "交接时刻",
+      "找重叠片段"
+    ],
+    "plain": [
+      "前一句到第五秒，后一句也从第五秒开始，会撞在一起吗？",
+      "两行同时跳出来，怎么查是不是时间真的重叠？"
+    ],
+    "p": "HTML 视频中一条正在显示的字幕轨里，甲在第 2 至 5 秒，乙在第 5 至 8 秒。按字幕生效区间判断，第 5 秒整应显示哪一句？",
+    "ex": "同一正在显示的网页字幕轨中，甲从第 1 秒到第 4 秒，乙从第 3.5 秒到第 6 秒。求两个字幕生效区间的交集与持续时间。",
+    "results": [
+      "甲已到结束时刻，乙刚好开始。第 5 秒整只有乙生效。",
+      "共同生效从 3.5 秒开始，到 4 秒前结束，重叠时长 0.5 秒。"
+    ],
+    "key": [
+      "字幕生效区间",
+      "字幕生效区间"
+    ],
+    "label": "WHATWG HTML · Time marches on",
+    "url": "https://html.spec.whatwg.org/multipage/media.html#time-marches-on",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"22\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">切换时刻 · 前一句结束，后一句开始</text><path d=\"M32 123v10M32 128H328M328 123v10\" stroke=\"#213e3b\" stroke-width=\"1.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M180 35L180 133\" stroke=\"#c24c26\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><path d=\"M32 66L180 66\" stroke=\"#307667\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"32\" cy=\"66\" r=\"5\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"180\" cy=\"66\" r=\"5\" fill=\"#fffef6\" stroke=\"#307667\" stroke-width=\"2\"/><text x=\"106\" y=\"55\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">甲</text><path d=\"M180 101L328 101\" stroke=\"#307667\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"101\" r=\"5\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"328\" cy=\"101\" r=\"5\" fill=\"#fffef6\" stroke=\"#307667\" stroke-width=\"2\"/><text x=\"254\" y=\"90\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">乙</text><text x=\"32\" y=\"153\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">2 秒</text><text x=\"180\" y=\"153\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">5 秒</text><text x=\"328\" y=\"153\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">8 秒</text><text x=\"180\" y=\"182\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">实心含起点 · 空心不含终点</text>",
+    "id": 101416,
+    "ch": 2,
+    "topics": [
+      "时间校对",
+      "出入点"
+    ]
+  },
+  {
+    "cn": "WebVTT 时间戳",
+    "en": "WebVTT Timestamp",
+    "path": [
+      "网页字幕"
+    ],
+    "alias": "毫秒时间码 字幕时间戳 小数点毫秒",
+    "intent": "把十二秒又四分之一秒写成网页字幕的标准时间",
+    "desc": "字幕文件以分钟、秒和三位毫秒记录时间，有小时数时还要写出小时。",
+    "why": "小数点后表示千分之一秒。四分之一秒要写成 250 毫秒，五毫秒则写成 005。分钟和秒分别占两位且范围为零至五十九。跨过一小时后补上前面的小时字段。",
+    "flow": [
+      "拆时分秒",
+      "补足三位毫秒",
+      "检查进位"
+    ],
+    "names": [
+      "写入四分之一秒",
+      "跨小时进位"
+    ],
+    "plain": [
+      "第十二秒过了四分之一，字幕开始时间怎样写？",
+      "一小时零三秒再多五毫秒，最后面那位怎么补零？"
+    ],
+    "p": "请把 12 秒又四分之一秒写成含小时字段的 WebVTT 时间戳，并列出小数点后的毫秒数。",
+    "ex": "把 1 小时 0 分 3 秒 5 毫秒写成 WebVTT 时间戳，解释 .005 和 .500 有何不同。",
+    "results": [
+      "00:00:12.250。四分之一秒等于 250 毫秒。",
+      "01:00:03.005。末尾 .005 是 5 毫秒，.500 是 500 毫秒。"
+    ],
+    "key": [
+      "WebVTT 时间戳",
+      "WebVTT 时间戳"
+    ],
+    "label": "W3C WebVTT · WebVTT Timestamp",
+    "url": "https://www.w3.org/TR/webvtt/#webvtt-timestamp",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"21\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">放大 12 秒至 13 秒之间的一秒</text><rect x=\"30\" y=\"73\" width=\"300\" height=\"21\" rx=\"2\" fill=\"#a8c5ba\"/><rect x=\"30\" y=\"73\" width=\"75\" height=\"21\" rx=\"2\" fill=\"#307667\"/><path d=\"M105 58V105\" stroke=\"#c24c26\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M30 98v10\" stroke=\"#213e3b\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"30\" y=\"129\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">0</text><path d=\"M105 98v10\" stroke=\"#213e3b\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"105\" y=\"129\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">250</text><path d=\"M180 98v10\" stroke=\"#213e3b\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"180\" y=\"129\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">500</text><path d=\"M255 98v10\" stroke=\"#213e3b\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"255\" y=\"129\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">750</text><path d=\"M330 98v10\" stroke=\"#213e3b\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"330\" y=\"129\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">1000</text><text x=\"105\" y=\"48\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#c24c26\">12.250 秒</text><text x=\"180\" y=\"164\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">这一秒内经过的毫秒数</text>",
+    "id": 101417,
+    "ch": 2,
+    "topics": [
+      "时间校对",
+      "时间格式"
+    ]
+  },
+  {
+    "cn": "字幕段内时间戳",
+    "en": "WebVTT Cue Timestamp",
+    "path": [
+      "网页字幕"
+    ],
+    "alias": "行内时间戳 段内同步 分段提示",
+    "intent": "一句字幕中，怎样给不同讲解步骤安排生效时刻",
+    "desc": "写在单条字幕内部的时间标记，指定后续内容从视频的哪个时刻开始生效。",
+    "why": "段内标记用视频绝对时间。所有标记都要晚于该条字幕的开始时刻、早于其结束时刻，并按先后递增。先核对两端，再检查中间有没有重复或倒序。呈现样式取决于播放器。",
+    "flow": [
+      "查起止点",
+      "剔除越界值",
+      "检查严格递增"
+    ],
+    "names": [
+      "核对讲解步骤",
+      "排除重复点"
+    ],
+    "plain": [
+      "一条字幕从第一秒到第五秒，最后一步正好写第五秒行不行？",
+      "两个提示同时用了相同的时间，能连续写两次吗？"
+    ],
+    "p": "WebVTT 单条字幕从第 1 秒到第 5 秒。候选字幕段内时间戳依次为第 2、3、5 秒。哪些满足时序条件？",
+    "ex": "WebVTT 字幕从第 4 秒到第 9 秒，字幕段内时间戳依次是 5、6、6、8 秒。指出第一处不符合要求的标记，给出删除重复项后的顺序。",
+    "results": [
+      "第 2、3 秒可用。第 5 秒与整条字幕的终点相等，须排除。",
+      "第三个标记与前一个同为 6 秒，没有严格递增。去重后为 5、6、8 秒。"
+    ],
+    "key": [
+      "字幕段内时间戳",
+      "字幕段内时间戳"
+    ],
+    "label": "W3C WebVTT · WebVTT Cue Timestamp",
+    "url": "https://www.w3.org/TR/webvtt/#webvtt-cue-timestamp",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">字幕内分段 · 只允许严格递增的内部时刻</text><rect x=\"30\" y=\"66\" width=\"300\" height=\"39\" rx=\"2\" fill=\"#a8c5ba\"/><rect x=\"105\" y=\"66\" width=\"75\" height=\"39\" rx=\"1\" fill=\"#307667\"/><rect x=\"180\" y=\"66\" width=\"150\" height=\"39\" rx=\"1\" fill=\"#d2e5d6\"/><path d=\"M30 55V114\" stroke=\"#213e3b\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"30\" y=\"134\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">1 秒</text><path d=\"M105 55V114\" stroke=\"#213e3b\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"105\" y=\"134\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">2 秒</text><path d=\"M180 55V114\" stroke=\"#213e3b\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"180\" y=\"134\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">3 秒</text><path d=\"M330 55V114\" stroke=\"#213e3b\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"330\" y=\"134\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">5 秒</text><circle cx=\"105\" cy=\"54\" r=\"5\" fill=\"#c24c26\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"180\" cy=\"54\" r=\"5\" fill=\"#c24c26\" stroke=\"none\" stroke-width=\"1\"/><path d=\"M323 46l14 14M337 46l-14 14\" stroke=\"#c24c26\" stroke-width=\"2.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"183\" y=\"171\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">可用 2 秒、3 秒 · 排除终点 5 秒</text>",
+    "id": 101418,
+    "ch": 2,
+    "topics": [
+      "时间校对",
+      "分段同步"
+    ]
+  },
+  {
+    "cn": "字幕区域锚点",
+    "en": "WebVTT Region Anchor",
+    "path": [
+      "网页字幕"
+    ],
+    "alias": "regionanchor viewportanchor 区域锚点",
+    "intent": "字幕区域长高后，怎样让左下角继续留在原处",
+    "desc": "用区域内部的一个固定点，对准视频画面中的另一个点来放置字幕区域。",
+    "why": "regionanchor 的百分比相对区域本身，viewportanchor 相对画面。坐标从各自的左上角计算，向右和向下增加。若要让字幕区向上扩展，常把区域下沿固定在画面的某处。",
+    "flow": [
+      "选区域内锚点",
+      "定画面位置",
+      "对齐两点"
+    ],
+    "names": [
+      "钉住字幕左下角",
+      "让区域中心对齐"
+    ],
+    "plain": [
+      "字幕多一行后只想向上长，左下角别动。",
+      "想让整个说明框居中，两个坐标都填什么？"
+    ],
+    "p": "WebVTT 中字幕区域锚点为 regionanchor:0%,100%，画面锚点为 viewportanchor:20%,80%。区域哪个角固定在画面哪里？高度增加时往哪边扩展？",
+    "ex": "按 WebVTT 规范把字幕区域锚点选在区域中心，并对齐视频显示区正中心。写出 regionanchor 和 viewportanchor。",
+    "results": [
+      "区域左下角对齐画面从左 20%、从上 80% 的点。锚点不变时，高度增加会向上扩展。",
+      "分别设置 regionanchor:50%,50% 和 viewportanchor:50%,50%。"
+    ],
+    "key": [
+      "字幕区域锚点",
+      "字幕区域锚点"
+    ],
+    "label": "W3C WebVTT · Region and Viewport Anchors",
+    "url": "https://www.w3.org/TR/webvtt/#webvtt-region-anchor",
+    "reviewed": "2026-12-28",
+    "visual": "<rect x=\"27\" y=\"26\" width=\"300\" height=\"145\" rx=\"2\" fill=\"#a6ccde\"/><circle cx=\"252.0\" cy=\"69.5\" r=\"20.3\" fill=\"#f6f3ec\" stroke=\"none\" stroke-width=\"1\"/><path d=\"M27 171V115.9L84.0 76.75L162.0 124.60000000000001L213.0 102.85000000000001L327 127.5V171Z\" stroke=\"#a8c5ba\" stroke-width=\"1\" fill=\"#a8c5ba\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M27 26h300v145h-300Z\" stroke=\"#213e3b\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"87\" y=\"69.5\" width=\"120\" height=\"72.5\" rx=\"2\" fill=\"#307667\"/><rect x=\"97\" y=\"87\" width=\"94\" height=\"16\" rx=\"2\" fill=\"#213e3b\"/><rect x=\"107.34\" y=\"93.08\" width=\"73.32000000000001\" height=\"3.84\" rx=\"2\" fill=\"#fffef6\"/><rect x=\"97\" y=\"110\" width=\"72\" height=\"16\" rx=\"2\" fill=\"#213e3b\"/><rect x=\"104.92\" y=\"116.08\" width=\"56.160000000000004\" height=\"3.84\" rx=\"2\" fill=\"#fffef6\"/><circle cx=\"87\" cy=\"142\" r=\"5.5\" fill=\"#c24c26\" stroke=\"#fffef6\" stroke-width=\"1.6\"/><path d=\"M87 27L87 142\" stroke=\"#c24c26\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><path d=\"M28 142L87 142\" stroke=\"#c24c26\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"87\" y=\"18\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">20%</text><text x=\"53\" y=\"134\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#c24c26\">80%</text><text x=\"242\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">区域左下角</text><path d=\"M204 152L96 144\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(96 144) rotate(-175.76)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"178\" y=\"188\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#213e3b\">区域左下角对齐画面锚点</text>",
+    "id": 101419,
+    "ch": 2,
+    "topics": [
+      "字幕排版",
+      "字幕区域"
+    ]
+  },
+  {
+    "cn": "滚动字幕区",
+    "en": "WebVTT Scrolling Region",
+    "path": [
+      "网页字幕"
+    ],
+    "alias": "scroll:up 向上滚动字幕 字幕行数",
+    "intent": "固定两行空间，新内容来了怎样把旧行往上推",
+    "desc": "在固定行数的 WebVTT 区域中从底部加入新行，并将已显示的内容向上推动。",
+    "why": "先用 lines 限定区域能容纳的行数，再设 scroll:up。新增字幕进入下方，旧行向上移动，超过上边界部分被裁掉。这里按规范说明，发布前要用目标播放器确认区域滚动支持。",
+    "flow": [
+      "限定行数",
+      "启用向上滚动",
+      "核查可见行"
+    ],
+    "names": [
+      "两行滚动区",
+      "多行内容进场"
+    ],
+    "plain": [
+      "已经有两条说明了，第三条进来后谁会消失？",
+      "已经有两行，下一条自己就占两行，结果留下几行旧内容？"
+    ],
+    "p": "WebVTT 滚动字幕区设为 lines:2 和 scroll:up。第一、二、三条依次出现，每条一行且仍有效。第三条完全进入时，上下分别显示哪一条？",
+    "ex": "WebVTT 滚动字幕区设置 lines:3 和 scroll:up。原有甲、乙各占一行，丙新增两行，三条均未到结束时刻。列出滚动完成后从上到下的内容。",
+    "results": [
+      "上面是第二条，下面是第三条。第一条被向上推出可见范围。",
+      "甲移出可见区，只保留一行旧内容。自上而下为乙、丙的第一行、丙的第二行。"
+    ],
+    "key": [
+      "滚动字幕区",
+      "滚动字幕区"
+    ],
+    "label": "W3C WebVTT · Region Scroll",
+    "url": "https://www.w3.org/TR/webvtt/#webvtt-region-scroll",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"21\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">滚动区容纳两行 · 第三行从下方进入</text><rect x=\"13\" y=\"54\" width=\"145\" height=\"84\" rx=\"7\" fill=\"#213e3b\"/><rect x=\"16\" y=\"57\" width=\"139\" height=\"78\" rx=\"5\" fill=\"#f6f3ec\"/><rect x=\"23\" y=\"64\" width=\"94\" height=\"25\" rx=\"2\" fill=\"#2675c5\"/><rect x=\"33.34\" y=\"73.5\" width=\"73.32000000000001\" height=\"6.0\" rx=\"2\" fill=\"#fffef6\"/><rect x=\"23\" y=\"100\" width=\"116\" height=\"25\" rx=\"2\" fill=\"#307667\"/><rect x=\"35.76\" y=\"109.5\" width=\"90.48\" height=\"6.0\" rx=\"2\" fill=\"#fffef6\"/><rect x=\"202\" y=\"54\" width=\"145\" height=\"84\" rx=\"7\" fill=\"#213e3b\"/><rect x=\"205\" y=\"57\" width=\"139\" height=\"78\" rx=\"5\" fill=\"#f6f3ec\"/><rect x=\"212\" y=\"64\" width=\"116\" height=\"25\" rx=\"2\" fill=\"#307667\"/><rect x=\"224.76\" y=\"73.5\" width=\"90.48\" height=\"6.0\" rx=\"2\" fill=\"#fffef6\"/><rect x=\"212\" y=\"100\" width=\"103\" height=\"25\" rx=\"2\" fill=\"#c24c26\"/><rect x=\"223.33\" y=\"109.5\" width=\"80.34\" height=\"6.0\" rx=\"2\" fill=\"#fffef6\"/><path d=\"M162 95L194 95\" stroke=\"#213e3b\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(194 95) rotate(0.0)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#213e3b\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M333 119L333 79\" stroke=\"#307667\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(333 79) rotate(-90.0)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#307667\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"81\" y=\"168\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">第一、二行</text><text x=\"275\" y=\"168\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">第二、三行</text>",
+    "id": 101420,
+    "ch": 2,
+    "topics": [
+      "字幕排版",
+      "字幕区域"
+    ]
+  },
+  {
+    "cn": "青铜爵",
+    "en": "Jue",
+    "alias": "爵杯 青铜三足爵",
+    "path": [
+      "青铜器形"
+    ],
+    "desc": "爵读 jué。常见式样前有倒酒的槽形流，后有尖尾，器侧带把手，下承三足。",
+    "why": "先看器口朝哪边伸。能找出前流与后尾，再数尖足，比单凭“古代酒杯”猜名称更可靠。图录里的“鋬”读 pàn，指便于持握的把手。",
+    "intent": "博物馆里那个像小鸟、前面有嘴后面有尾的三脚铜杯叫什么",
+    "flow": [
+      "分前流后尾",
+      "找侧面把手",
+      "数底足"
+    ],
+    "names": [
+      "两器辨形",
+      "部位标注"
+    ],
+    "plain": [
+      "甲铜杯前面有槽后面有尾，旁边带把手、下面三只尖脚。乙细长、口像喇叭。都能饮酒，名字怎么分？",
+      "展签上的“流、尾、鋬”看不懂，能用一张侧面小图说明各自在哪里吗？"
+    ],
+    "p": "请给两张古代青铜饮酒器的剪影选名称。甲的口沿前面伸出槽状的流，后面有尾，侧面有把手，底下有三只尖足。乙的器身细长，颈部收细，口沿向四周张开像喇叭。请从青铜爵与青铜觚中为甲、乙各选一种，各列两处可见特征，并解释为什么只看“饮酒器”三个字分不出来。",
+    "ex": "给青铜爵画侧面结构图。把槽形流放在左侧，尖尾放在右侧，面向观众的器壁上画出鋬。分别用一句日常话解释这三个名称，避免把鋬标到小柱上。",
+    "results": [
+      "甲是青铜爵，口沿前有流、后有尾，底下三只尖足。乙是青铜觚，颈细长，口沿像喇叭向外张开。两者都可作饮酒器，单看这个用途词分不开。",
+      "左端伸出的浅槽是流，便于引出酒液。右端较尖的延伸部分是尾。杯壁上供手握的弯把是鋬，口沿上方的两根小柱另画，不占用这三个标签。"
+    ],
+    "key": [
+      "青铜爵",
+      "青铜爵"
+    ],
+    "label": "中国国家博物馆 · 吉金溢彩",
+    "url": "https://www.chnmuseum.cn/yj/xscg/xslw/201812/t20181224_33385.shtml",
+    "reviewed": "2026-12-28",
+    "visual": "<g transform=\"translate(96 0) rotate(0)\"><path d=\"M-29 92L-47 144L-17 94M29 92L47 144L17 94M-7 97L0 157L9 97\" stroke=\"#1e443c\" stroke-width=\"2\" fill=\"#2f6154\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-71 35Q-38 42 -16 45L26 44L64 32L39 57Q35 74 35 93Q34 112 0 116Q-39 111 -38 92L-36 57Z\" stroke=\"#213e3b\" stroke-width=\"1.8\" fill=\"#498478\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-71 35Q-21 32 6 35L64 32L28 45H-20Z\" stroke=\"#1e443c\" stroke-width=\"1.6\" fill=\"#2f6154\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-13 59C28 46 31 103 -8 98\" stroke=\"#213e3b\" stroke-width=\"9\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-13 59C28 46 31 103 -8 98\" stroke=\"#96be96\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-33.5\" y=\"21\" width=\"5\" height=\"21\" fill=\"#498478\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><ellipse cx=\"-31\" cy=\"21\" rx=\"7\" ry=\"3\" fill=\"#96be96\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><rect x=\"-19.5\" y=\"13\" width=\"5\" height=\"29\" fill=\"#498478\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><ellipse cx=\"-17\" cy=\"13\" rx=\"7\" ry=\"3\" fill=\"#96be96\" stroke=\"#213e3b\" stroke-width=\"1.2\"/></g><g transform=\"translate(257 0) rotate(0)\"><path d=\"M-45 23Q-13 53 -15 84L-19 91V107L-15 112Q-15 126 -36 151H36Q15 126 15 112L19 107V91L15 84Q13 53 45 23Z\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"#498478\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"23\" rx=\"45\" ry=\"8\" fill=\"#2f6154\" stroke=\"#213e3b\" stroke-width=\"1.5\"/><path d=\"M-19 91H19M-19 106H19M-29 143H29\" stroke=\"#96be96\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"95\" y=\"180\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">甲 · 青铜爵</text><text x=\"259\" y=\"180\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">乙 · 青铜觚</text><text x=\"30\" y=\"64\" text-anchor=\"middle\" fill=\"#993f2c\" font-size=\"14\" font-weight=\"600\">流</text><text x=\"158\" y=\"64\" text-anchor=\"middle\" fill=\"#993f2c\" font-size=\"14\" font-weight=\"600\">尾</text><text x=\"94\" y=\"84\" text-anchor=\"middle\" fill=\"#f5f6de\" font-size=\"14\" font-weight=\"600\">鋬</text><text x=\"323\" y=\"32\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">侈口</text><text x=\"306\" y=\"74\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">细颈</text><path d=\"M30 48L30 40M157 49L157 38M286 71H276\" stroke=\"#c25235\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+    "id": 101421,
+    "ch": 0,
+    "topics": [
+      "酒器",
+      "流尾与侈口"
+    ]
+  },
+  {
+    "cn": "青铜觚",
+    "en": "Gu",
+    "alias": "铜觚 喇叭口觚",
+    "path": [
+      "青铜器形"
+    ],
+    "desc": "觚读 gū。常见圆体式样上端张成喇叭口，中段收细，下接外展的圈足。",
+    "why": "先竖着比三个宽度。上部向各个方向张开，中部变窄，下面再撑开。俯视时还能看到一圈连续口沿，与仅向前伸出一条槽形流的器物有别。",
+    "intent": "古铜杯顶上像喇叭，腰细、脚又宽，怎样把外形拆开看",
+    "flow": [
+      "比口部宽度",
+      "找颈腰收束",
+      "辨圈足"
+    ],
+    "names": [
+      "三段轮廓",
+      "杯口补图"
+    ],
+    "plain": [
+      "能帮我把一只高高的喇叭口铜杯拆成上中下三段，看看哪里宽、哪里窄吗？",
+      "照片只露出一个宽口，有人说是带流的酒杯，补哪两个角度才看得清？"
+    ],
+    "p": "画常见圆体青铜觚的整器和轮廓简图。整器保留侈口、细颈、高圈足，简图用三条横线比较口、颈、足的宽度，并说明侈口是什么意思。",
+    "ex": "给青铜觚的识别卡安排两幅补图。第一幅从斜上方检查器口沿四周是否连续外张，第二幅正面拍出颈到足。写出两处支持圆体觚的可见证据。",
+    "results": [
+      "侈口是口沿向外张开。简图最上横线较长，颈部线段最短，向下到了高圈足再次变宽。下端仍是一圈连续的足。",
+      "斜上图中，器口绕一周均匀外张，前端没有独立流槽。正视图可见细颈和下部外撇的高圈足，两图合起来更接近典型圆体觚。"
+    ],
+    "key": [
+      "青铜觚",
+      "青铜觚"
+    ],
+    "label": "故宫博物院 · 受觚",
+    "url": "https://www.dpm.org.cn/collection/bronze/234404.html",
+    "reviewed": "2026-12-28",
+    "visual": "<g transform=\"translate(116 0) rotate(0)\"><path d=\"M-45 23Q-13 53 -15 84L-19 91V107L-15 112Q-15 126 -36 151H36Q15 126 15 112L19 107V91L15 84Q13 53 45 23Z\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"#498478\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"23\" rx=\"45\" ry=\"8\" fill=\"#2f6154\" stroke=\"#213e3b\" stroke-width=\"1.5\"/><path d=\"M-19 91H19M-19 106H19M-29 143H29\" stroke=\"#96be96\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M71 23H30M100 70H30M80 151H30\" stroke=\"#c25235\" stroke-width=\"1.4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><path d=\"M238 23Q262 56 262 82L260 106Q261 126 242 152H301Q282 126 283 106L281 82Q281 56 305 23Z\" stroke=\"#97c1ad\" stroke-width=\"1.7\" fill=\"#96be96\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M238 23H305M262 77H281M242 152H301\" stroke=\"#213e3b\" stroke-width=\"3.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"117\" y=\"178\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">侈口、细颈、高圈足</text><text x=\"270\" y=\"177\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">宽 → 窄 → 宽</text>",
+    "id": 101422,
+    "ch": 0,
+    "topics": [
+      "酒器",
+      "流尾与侈口"
+    ]
+  },
+  {
+    "cn": "青铜卣",
+    "en": "You Ritual Wine Vessel",
+    "alias": "提梁卣 酒卣",
+    "path": [
+      "青铜器形"
+    ],
+    "desc": "卣读 yǒu。常见形态为有盖、收颈、鼓腹、圈足的盛酒器，提梁跨在器盖上方。",
+    "why": "先沿大弧线从一边追到另一边，确认它的两端是否接在器肩两侧。盖顶小钮只占中央一点，和横跨整器的提梁在大小与连接位置上都有差别。",
+    "intent": "有盖铜罐上那根跨过顶部的大弯梁，和盖子上的小把手是同一个东西吗",
+    "flow": [
+      "找盖顶小钮",
+      "追提梁两端",
+      "看腹与圈足"
+    ],
+    "names": [
+      "弧梁拆分",
+      "补全剪影"
+    ],
+    "plain": [
+      "一件铜器有大弯梁和小盖钮，想画开来看看它们各连在哪里。",
+      "酒器剪影画成了一个有盖圆罐，上面多一根像茶壶把的短弯，怎样改得更像典型卣？"
+    ],
+    "p": "给青铜卣做整器和提梁结构拆图。整器画收颈、鼓腹、盖、圈足。右侧单独示意大弧形提梁跨过盖顶，两端对应左右器肩，用两点区别于盖上的小钮。",
+    "ex": "修正青铜卣轮廓稿。现有收颈、鼓腹和圈足，短弯误接在盖面。保留盖钮，重画跨肩提梁并说明正面剪影应留下哪一块空白。",
+    "results": [
+      "整器上提梁高过盖顶，左右两端落到器肩。拆图中大弧两端各有一个连接点，小钮仅位于盖中心，两者分属不同位置。",
+      "短弯改成从左肩跨至右肩的高提梁，盖钮仍留在盖子中央。梁顶与盖钮之间留出明显空白，两端落在器身侧面，缩小后仍可辨认。"
+    ],
+    "key": [
+      "青铜卣",
+      "青铜卣"
+    ],
+    "label": "故宫博物院 · 青铜酒器知多少 · 卣",
+    "url": "https://www.dpm.org.cn/Uploads/File/2019/12/06/u5dea5e0f7c8cd.pdf",
+    "reviewed": "2026-12-28",
+    "visual": "<g transform=\"translate(90 0) rotate(0)\"><path d=\"M-42 87Q-72 15 0 14Q72 15 42 87\" stroke=\"#213e3b\" stroke-width=\"10\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-42 87Q-72 15 0 14Q72 15 42 87\" stroke=\"#96be96\" stroke-width=\"6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28 68V79C-67 100 -56 135 -27 143L-30 153H30L27 143C56 135 67 100 28 79V68Z\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"#498478\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-32 68Q-30 54 0 55Q30 54 32 68Z\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"#2f6154\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-6\" y=\"46\" width=\"12\" height=\"9\" fill=\"#96be96\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><circle cx=\"-42\" cy=\"88\" r=\"6\" fill=\"#96be96\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><circle cx=\"42\" cy=\"88\" r=\"6\" fill=\"#96be96\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><path d=\"M-26 76H26M-28 143H28\" stroke=\"#213e3b\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M43 88Q11 13 90 13Q169 13 137 88\" stroke=\"#c25235\" stroke-width=\"2.4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M188 106Q178 23 258 23Q338 23 328 106\" stroke=\"#213e3b\" stroke-width=\"10\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M188 106Q178 23 258 23Q338 23 328 106\" stroke=\"#96be96\" stroke-width=\"6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"188\" cy=\"106\" r=\"8\" fill=\"#f8ba79\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><circle cx=\"328\" cy=\"106\" r=\"8\" fill=\"#f8ba79\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><path d=\"M226 94Q258 57 290 94Z\" stroke=\"#213e3b\" stroke-width=\"1.8\" fill=\"#498478\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"252\" y=\"68\" width=\"12\" height=\"10\" fill=\"#498478\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><text x=\"258\" y=\"132\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">两端接在器肩</text><text x=\"90\" y=\"178\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">青铜卣</text><text x=\"258\" y=\"178\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">提梁跨过盖顶</text>",
+    "id": 101423,
+    "ch": 0,
+    "topics": [
+      "酒器",
+      "盖与提梁"
+    ]
+  },
+  {
+    "cn": "青铜圆鼎",
+    "en": "Round Ding",
+    "alias": "圆鼎 三足圆鼎",
+    "path": [
+      "青铜器形"
+    ],
+    "desc": "一类圆体青铜鼎，典型形制有圆口、鼓腹、一对立耳与三只柱足。",
+    "why": "正面看到几个足，受到拍摄方向影响。一只足可能躲在腹底或另外一只足后。给圆鼎补一张底视图，才看得清三处支点如何围成三角。",
+    "intent": "照片正面像只有两条腿，为什么讲解员说这件圆鼎有三足",
+    "flow": [
+      "辨圆口",
+      "看双立耳",
+      "补底面数足"
+    ],
+    "names": [
+      "三足底图",
+      "区别方鼎"
+    ],
+    "plain": [
+      "圆鼎前面两条脚很清楚，后面那条看不全，能不能补个底图让我看懂？",
+      "两件青铜器都有两只立耳，一件圆口三足，另一件方口四足，最短的识别说明怎么写？"
+    ],
+    "p": "为青铜圆鼎画正视略俯和底视示意。圆腹、双立耳、三柱足，靠后的足在主图中局部被器腹遮住。底图用三个点标足根，以虚线连接。",
+    "ex": "写青铜圆鼎和方鼎的对照图签。甲圆口圆腹，底图三处足根。乙方口直壁，四角各有一足。说明哪件是圆鼎，并指出双立耳为何不能单独区分。",
+    "results": [
+      "主图两侧立耳高出口沿，后足只在腹底露出一段。底面三点按前二后一排开，连线成三角，三只足属于同一件圆鼎。",
+      "甲为圆鼎，圆口圆腹，三足分布成三角。乙为方鼎，直壁下四足分列四角。两件都有双立耳，这一项属于共同点。"
+    ],
+    "key": [
+      "青铜圆鼎",
+      "青铜圆鼎"
+    ],
+    "label": "故宫博物院 · 鼎 · 圆体双立耳三柱足",
+    "url": "https://www.dpm.org.cn/collection/bronze/228155.html",
+    "reviewed": "2026-12-28",
+    "visual": "<rect x=\"88\" y=\"99\" width=\"16\" height=\"39\" fill=\"#2f6154\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><rect x=\"38\" y=\"91\" width=\"17\" height=\"65\" fill=\"#498478\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><rect x=\"137\" y=\"91\" width=\"17\" height=\"65\" fill=\"#498478\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><path d=\"M24 53Q23 123 96 125Q169 123 168 53Z\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"#498478\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"96\" cy=\"53\" rx=\"72\" ry=\"12\" fill=\"#2f6154\" stroke=\"#213e3b\" stroke-width=\"2\"/><g transform=\"translate(47 55) rotate(0)\"><path d=\"M-11 0V-26H11V0\" stroke=\"#213e3b\" stroke-width=\"9\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-11 0V-26H11V0\" stroke=\"#96be96\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(145 55) rotate(0)\"><path d=\"M-11 0V-26H11V0\" stroke=\"#213e3b\" stroke-width=\"9\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-11 0V-26H11V0\" stroke=\"#96be96\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M28 75Q95 94 164 75\" stroke=\"#96be96\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"268\" cy=\"86\" r=\"66\" fill=\"#97c1ad\" stroke=\"#213e3b\" stroke-width=\"2\"/><circle cx=\"268\" cy=\"86\" r=\"56\" fill=\"none\" stroke=\"#2f6154\" stroke-width=\"1.3\"/><circle cx=\"268\" cy=\"41\" r=\"10\" fill=\"#2f6154\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><circle cx=\"229\" cy=\"109\" r=\"10\" fill=\"#2f6154\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><circle cx=\"307\" cy=\"109\" r=\"10\" fill=\"#2f6154\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><path d=\"M268 41L229 109H307Z\" stroke=\"#213e3b\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"96\" y=\"179\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">圆腹与双立耳</text><text x=\"269\" y=\"179\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">三只柱足的位置</text>",
+    "id": 101424,
+    "ch": 0,
+    "topics": [
+      "炊食器",
+      "鼎的形制"
+    ]
+  },
+  {
+    "cn": "青铜方鼎",
+    "en": "Fangding",
+    "alias": "方鼎 四足方鼎",
+    "path": [
+      "青铜器形"
+    ],
+    "desc": "器口与器腹呈方形或长方形的鼎，常见双立耳、平直腹壁与四角分列的足。",
+    "why": "“方”并不限定四边一样长。把器口画成有四个角的轮廓，再沿角向下看足位。斜视图可能只露出三只足，核对底图再计数。",
+    "intent": "长方形的青铜鼎也叫方鼎吗，四只脚应该分布在哪",
+    "flow": [
+      "看四角口沿",
+      "识别直壁",
+      "核对四足"
+    ],
+    "names": [
+      "长方鼎示意",
+      "透视遮挡"
+    ],
+    "plain": [
+      "这只鼎口长一些、宽短一些，左右各有耳，底部四足，怎么在图上说明它也叫方鼎？",
+      "展柜斜拍只能数到三只脚，有人把原本的长方鼎标成圆鼎，要怎样查错？"
+    ],
+    "p": "以长方体青铜方鼎为例，左画斜视图，右画底部足位图。保留长方口、双立耳、直壁和四柱足，指出哪项能解释“方”并不要求等边。",
+    "ex": "校对青铜方鼎识别稿。口沿为明显长方形，斜照只见三足，底图四角各存一处足根。指出被挡住的那一足应怎样表示，写出修正理由。",
+    "results": [
+      "左图口沿有四角，前后边长于两侧，下面接直壁。底部四只柱足分居长方形四角。长方形同样属于这一类方鼎。",
+      "以底图四角足根为准，在斜照示意图上用虚线补出被近侧器壁或足挡住的远角支足。方口与四角足位相互印证，不能只按照片露出的数量改名。"
+    ],
+    "key": [
+      "青铜方鼎",
+      "青铜方鼎"
+    ],
+    "label": "故宫博物院 · 田告方鼎",
+    "url": "https://www.dpm.org.cn/collection/bronze/234345.html",
+    "reviewed": "2026-12-28",
+    "visual": "<rect x=\"55\" y=\"82\" width=\"15\" height=\"50\" fill=\"#2f6154\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><rect x=\"158\" y=\"82\" width=\"15\" height=\"50\" fill=\"#2f6154\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><rect x=\"29\" y=\"100\" width=\"16\" height=\"55\" fill=\"#498478\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><rect x=\"131\" y=\"100\" width=\"16\" height=\"55\" fill=\"#498478\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><rect x=\"23\" y=\"60\" width=\"130\" height=\"45\" fill=\"#498478\" stroke=\"#213e3b\" stroke-width=\"2\"/><path d=\"M153 60 181 38 181 83 153 105Z\" stroke=\"#213e3b\" stroke-width=\"1.4\" fill=\"#2f6154\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M23 60 51 38 181 38 153 60Z\" stroke=\"#213e3b\" stroke-width=\"1.4\" fill=\"#96be96\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M39 56 56 43 164 43 148 56Z\" stroke=\"#213e3b\" stroke-width=\"1.4\" fill=\"#2f6154\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(38 57) rotate(0)\"><path d=\"M-11 0V-26H11V0\" stroke=\"#213e3b\" stroke-width=\"9\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-11 0V-26H11V0\" stroke=\"#96be96\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(160 46) rotate(0)\"><path d=\"M-11 0V-26H11V0\" stroke=\"#213e3b\" stroke-width=\"9\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-11 0V-26H11V0\" stroke=\"#96be96\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"207\" y=\"44\" width=\"136\" height=\"89\" fill=\"#97c1ad\" stroke=\"#213e3b\" stroke-width=\"2\"/><path d=\"M222 58H328V119H222Z\" stroke=\"#213e3b\" stroke-width=\"1.4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><circle cx=\"222\" cy=\"58\" r=\"9\" fill=\"#2f6154\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><circle cx=\"222\" cy=\"119\" r=\"9\" fill=\"#2f6154\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><circle cx=\"328\" cy=\"58\" r=\"9\" fill=\"#2f6154\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><circle cx=\"328\" cy=\"119\" r=\"9\" fill=\"#2f6154\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><text x=\"99\" y=\"177\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">长方口，腹壁直</text><text x=\"274\" y=\"177\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">底部四角各一足</text>",
+    "id": 101425,
+    "ch": 0,
+    "topics": [
+      "炊食器",
+      "鼎的形制"
+    ]
+  },
+  {
+    "cn": "青铜簋",
+    "en": "Gui Food Vessel",
+    "alias": "铜簋 盛食簋",
+    "path": [
+      "青铜器形"
+    ],
+    "desc": "簋读 guǐ，古代用来盛放煮熟谷物的器具，器形多样，可见双耳、圈足或方座等。",
+    "why": "把功能和外观分开记录。盛熟谷物解释了用途，耳的数量和底座样式说明眼前是哪一种形制。不能把某一件的耳数当成全部簋的固定标准。",
+    "intent": "看见一个两边有耳、下面没有高脚的古铜饭盆，图签上的簋该怎么读",
+    "flow": [
+      "读准名称",
+      "看双耳和足",
+      "说明盛食"
+    ],
+    "names": [
+      "有盖饭器",
+      "方座争议"
+    ],
+    "plain": [
+      "一只鼓着肚子的铜饭器，盖顶像个圆环，旁边有两把手，想知道它叫什么、里面装什么。",
+      "同一个展柜的两件簋底下一个是方座，一个是圈足，标签是不是一定错了？"
+    ],
+    "p": "给青铜簋做双图识别卡。左图参考有盖双耳、鼓腹、低圈足的样式，标读音；右图只示意熟谷物用途。另用一句话说明耳数是否固定。",
+    "ex": "核对两件青铜簋的识别卡。甲为圆腹方座双耳，乙为圈足四耳。记录都表明用于盛熟食。请指出相同功能、不同形制，以及能否只凭底座差异否定其中一件。",
+    "results": [
+      "青铜簋的簋读 guǐ。左图两耳附在器腹，盖顶是环形捉手，底下圈足较低。右图表示可盛熟谷物。双耳是此例的特征，别的簋还可有其他耳数。",
+      "两件都可作为盛食器，差别在座形与耳数。方座与圈足、两耳与四耳都可见于簋，单凭这些差异不足以否定器名。"
+    ],
+    "key": [
+      "青铜簋",
+      "青铜簋"
+    ],
+    "label": "中国国家博物馆 · 吉金溢彩",
+    "url": "https://www.chnmuseum.cn/yj/xscg/xslw/201812/t20181224_33385.shtml",
+    "reviewed": "2026-12-28",
+    "visual": "<g transform=\"translate(95 0) rotate(0)\"><rect x=\"-34\" y=\"133\" width=\"68\" height=\"14\" fill=\"#498478\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><path d=\"M-52 76Q-82 131 0 137Q82 131 52 76Z\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"#498478\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-54 76Q-42 48 0 48Q42 48 54 76Z\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"#96be96\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-22\" y=\"37\" width=\"44\" height=\"12\" fill=\"#498478\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><ellipse cx=\"0\" cy=\"37\" rx=\"22\" ry=\"6\" fill=\"#2f6154\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><ellipse cx=\"0\" cy=\"37\" rx=\"15\" ry=\"3\" fill=\"#96be96\" stroke=\"#213e3b\" stroke-width=\"1.2\"/></g><path d=\"M41 81C8 68 6 125 39 115M149 81C182 68 184 125 151 115\" stroke=\"#213e3b\" stroke-width=\"10\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M41 81C8 68 6 125 39 115M149 81C182 68 184 125 151 115\" stroke=\"#96be96\" stroke-width=\"6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M196 56H331Q330 125 264 128Q198 125 196 56Z\" stroke=\"#213e3b\" stroke-width=\"1.7\" fill=\"#498478\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"264\" cy=\"57\" rx=\"68\" ry=\"18\" fill=\"#2f6154\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><ellipse cx=\"219\" cy=\"55\" rx=\"6\" ry=\"3\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.65\"/><ellipse cx=\"232\" cy=\"55\" rx=\"6\" ry=\"3\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.65\"/><ellipse cx=\"245\" cy=\"55\" rx=\"6\" ry=\"3\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.65\"/><ellipse cx=\"258\" cy=\"55\" rx=\"6\" ry=\"3\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.65\"/><ellipse cx=\"271\" cy=\"55\" rx=\"6\" ry=\"3\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.65\"/><ellipse cx=\"284\" cy=\"55\" rx=\"6\" ry=\"3\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.65\"/><ellipse cx=\"297\" cy=\"55\" rx=\"6\" ry=\"3\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.65\"/><ellipse cx=\"310\" cy=\"55\" rx=\"6\" ry=\"3\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.65\"/><ellipse cx=\"225\" cy=\"60\" rx=\"6\" ry=\"3\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.65\"/><ellipse cx=\"238\" cy=\"60\" rx=\"6\" ry=\"3\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.65\"/><ellipse cx=\"251\" cy=\"60\" rx=\"6\" ry=\"3\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.65\"/><ellipse cx=\"264\" cy=\"60\" rx=\"6\" ry=\"3\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.65\"/><ellipse cx=\"277\" cy=\"60\" rx=\"6\" ry=\"3\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.65\"/><ellipse cx=\"290\" cy=\"60\" rx=\"6\" ry=\"3\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.65\"/><ellipse cx=\"303\" cy=\"60\" rx=\"6\" ry=\"3\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.65\"/><ellipse cx=\"231\" cy=\"65\" rx=\"6\" ry=\"3\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.65\"/><ellipse cx=\"244\" cy=\"65\" rx=\"6\" ry=\"3\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.65\"/><ellipse cx=\"257\" cy=\"65\" rx=\"6\" ry=\"3\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.65\"/><ellipse cx=\"270\" cy=\"65\" rx=\"6\" ry=\"3\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.65\"/><ellipse cx=\"283\" cy=\"65\" rx=\"6\" ry=\"3\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.65\"/><ellipse cx=\"296\" cy=\"65\" rx=\"6\" ry=\"3\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.65\"/><text x=\"94\" y=\"175\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">双附耳，低圈足</text><text x=\"263\" y=\"155\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">簋可盛熟谷物</text><path d=\"M201 73Q265 100 327 73\" stroke=\"#96be96\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+    "id": 101426,
+    "ch": 0,
+    "topics": [
+      "炊食器",
+      "盛食器"
+    ]
+  },
+  {
+    "cn": "青铜豆",
+    "en": "Dou Food Vessel",
+    "alias": "铜豆 高柄豆",
+    "path": [
+      "青铜器形"
+    ],
+    "desc": "古代盛食器的一类，常见形态为上部盛器接一段高柄，柄下再展开成圈足。",
+    "why": "先用手挡住上盖，沿着盛器底部向下看。如果中间有一根连续的高柄，最下端才展开成足，就能和低圈足紧贴器腹的例子分开。",
+    "intent": "展柜里的豆看着像一只有盖的高脚碗，哪一段是柄，哪一段才是足",
+    "flow": [
+      "找上部盛器",
+      "沿柄向下",
+      "标底部圈足"
+    ],
+    "names": [
+      "高柄拆分",
+      "两件食器"
+    ],
+    "plain": [
+      "能把一只有盖的高脚铜碗拆开解释一下吗？中间长长的一段也叫圈足吗？",
+      "甲是带高柄的盘形盛器，乙的圆腹直接落在一圈矮足上，哪张适合讲高柄豆？"
+    ],
+    "p": "以有盖青铜豆为例，画整器和下部结构拆解。将盛器、高柄、圈足分别标示，突出高柄与贴地圈足之间的形状变化。",
+    "ex": "为青铜豆入门插图选轮廓。甲上部盛器与圈足之间有一段明显高柄，乙圆腹直接接低圈足。指出选图依据，以及为什么不能只根据有无盖来选。",
+    "results": [
+      "上方盖与腹合成盛放食物的空间。腹下较窄而明显延长的一段是高柄，柄的下端再向外展开成圈足。分解图按上、中、下依次排放。",
+      "选甲。把盛器底与足顶之间的细长段着色，高柄这一结构便能单独辨认。盖只说明上部有覆盖件，无法代替对柄部的观察。"
+    ],
+    "key": [
+      "青铜豆",
+      "青铜豆"
+    ],
+    "label": "故宫博物院 · 几何纹豆",
+    "url": "https://www.dpm.org.cn/collection/bronze/234342.html",
+    "reviewed": "2026-12-28",
+    "visual": "<path d=\"M46 68Q49 97 79 100V134L50 149H155L126 134V100Q156 97 159 68Z\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"#498478\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M45 68Q48 30 102 30Q156 30 160 68Z\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"#96be96\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"86\" y=\"18\" width=\"33\" height=\"12\" fill=\"#498478\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><path d=\"M87 101H119V133H87Z\" stroke=\"#2f6154\" stroke-width=\"1.4\" fill=\"#2f6154\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M142 46H202M126 117H209M155 147H209\" stroke=\"#c25235\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><path d=\"M209 44H338Q327 75 274 75Q220 75 209 44Z\" stroke=\"#213e3b\" stroke-width=\"1.7\" fill=\"#498478\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"264\" y=\"85\" width=\"20\" height=\"35\" fill=\"#2f6154\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><path d=\"M265 132 283 132 321 153 228 153Z\" stroke=\"#213e3b\" stroke-width=\"1.4\" fill=\"#96be96\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"275\" y=\"34\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">上部盛器</text><text x=\"302\" y=\"107\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">高柄</text><text x=\"274\" y=\"178\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">下承圈足</text><text x=\"102\" y=\"178\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">有盖高柄豆</text>",
+    "id": 101427,
+    "ch": 0,
+    "topics": [
+      "炊食器",
+      "盛食器"
+    ]
+  },
+  {
+    "cn": "青铜甗",
+    "en": "Yan Steamer",
+    "alias": "铜甗 古代蒸器",
+    "path": [
+      "青铜器形"
+    ],
+    "desc": "甗读 yǎn。上部甑盛食物，下部鬲装水，中间隔着带孔的箅，让蒸汽上行。",
+    "why": "判断一张示意图是否讲清了蒸食，先检查米和水有没有分层，再沿箭头追踪蒸汽。如果隔层画成完全封闭，读者就看不到上下两部分如何配合。",
+    "intent": "古代蒸饭的铜器里，米、水和带孔隔层分别在哪",
+    "flow": [
+      "下层找水",
+      "中间找孔",
+      "上层找谷物"
+    ],
+    "names": [
+      "蒸食剖面",
+      "纠正倒置"
+    ],
+    "plain": [
+      "想给孩子讲古人蒸饭，把谷物和水画在哪一层，蒸汽从哪里过去？",
+      "插图把水画在上层、把米画在下面，还用一块实心板隔开，怎么指出哪两处错了？"
+    ],
+    "p": "画青铜甗的功能剖面，只表现内部三层。上部甑放谷物，中间箅留通孔，下部鬲装水。用箭头表示水面上方的蒸汽怎样到达谷物。",
+    "ex": "给青铜甗内部构造图做两条改图批注。原稿上层是水、下层是米，中间无孔。分别改正上下分工和隔层结构，补上蒸汽方向。",
+    "results": [
+      "上层浅黄谷粒由隔层托住，下层蓝色水面低于箅。箭头从水面上方升起，穿过箅上的小孔进入甑，表现水和谷物分开、蒸汽相通。",
+      "第一处把水移到下部鬲，把谷物移到上部甑。第二处把实心板改画成有孔的箅，让蒸汽箭头从下向上穿过小孔，抵达谷物层。"
+    ],
+    "key": [
+      "青铜甗",
+      "青铜甗"
+    ],
+    "label": "中国国家博物馆 · 吉金溢彩",
+    "url": "https://www.chnmuseum.cn/yj/xscg/xslw/201812/t20181224_33385.shtml",
+    "reviewed": "2026-12-28",
+    "visual": "<path d=\"M41 22H183L162 85Q180 147 146 150H78Q44 147 62 85Z\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"#96be96\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 29H174L157 80H67Z\" stroke=\"#213e3b\" stroke-width=\"1.6\" fill=\"#f5f6de\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M68 91Q54 142 79 142H145Q170 142 156 91Z\" stroke=\"#213e3b\" stroke-width=\"1.5\" fill=\"#f5f6de\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M66 121H158L155 140H69Z\" stroke=\"#386a91\" stroke-width=\"1\" fill=\"#94c0cc\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"76\" cy=\"69\" rx=\"6\" ry=\"4\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.8\"/><ellipse cx=\"88\" cy=\"69\" rx=\"6\" ry=\"4\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.8\"/><ellipse cx=\"100\" cy=\"69\" rx=\"6\" ry=\"4\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.8\"/><ellipse cx=\"112\" cy=\"69\" rx=\"6\" ry=\"4\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.8\"/><ellipse cx=\"124\" cy=\"69\" rx=\"6\" ry=\"4\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.8\"/><ellipse cx=\"136\" cy=\"69\" rx=\"6\" ry=\"4\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.8\"/><ellipse cx=\"148\" cy=\"69\" rx=\"6\" ry=\"4\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.8\"/><ellipse cx=\"82\" cy=\"60\" rx=\"6\" ry=\"4\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.8\"/><ellipse cx=\"94\" cy=\"60\" rx=\"6\" ry=\"4\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.8\"/><ellipse cx=\"106\" cy=\"60\" rx=\"6\" ry=\"4\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.8\"/><ellipse cx=\"118\" cy=\"60\" rx=\"6\" ry=\"4\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.8\"/><ellipse cx=\"130\" cy=\"60\" rx=\"6\" ry=\"4\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.8\"/><ellipse cx=\"142\" cy=\"60\" rx=\"6\" ry=\"4\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.8\"/><ellipse cx=\"88\" cy=\"51\" rx=\"6\" ry=\"4\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.8\"/><ellipse cx=\"100\" cy=\"51\" rx=\"6\" ry=\"4\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.8\"/><ellipse cx=\"112\" cy=\"51\" rx=\"6\" ry=\"4\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.8\"/><ellipse cx=\"124\" cy=\"51\" rx=\"6\" ry=\"4\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.8\"/><ellipse cx=\"136\" cy=\"51\" rx=\"6\" ry=\"4\" fill=\"#f6ce66\" stroke=\"#213e3b\" stroke-width=\"0.8\"/><rect x=\"80\" y=\"79\" width=\"8\" height=\"14\" fill=\"#f5f6de\" stroke=\"none\" stroke-width=\"1.2\"/><path d=\"M84 117q-7 -6 0 -12t0 -14V78m-4 5l4 -5 4 5\" stroke=\"#386a91\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"108\" y=\"79\" width=\"8\" height=\"14\" fill=\"#f5f6de\" stroke=\"none\" stroke-width=\"1.2\"/><path d=\"M112 117q-7 -6 0 -12t0 -14V78m-4 5l4 -5 4 5\" stroke=\"#386a91\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"136\" y=\"79\" width=\"8\" height=\"14\" fill=\"#f5f6de\" stroke=\"none\" stroke-width=\"1.2\"/><path d=\"M140 117q-7 -6 0 -12t0 -14V78m-4 5l4 -5 4 5\" stroke=\"#386a91\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M172 49H216M163 85H216M162 131H216\" stroke=\"#213e3b\" stroke-width=\"1.4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"275\" y=\"54\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">甑 · 盛谷物</text><text x=\"275\" y=\"90\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">箅 · 孔通蒸汽</text><text x=\"275\" y=\"136\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">鬲 · 盛水</text><text x=\"112\" y=\"174\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">上食下水，蒸汽穿孔</text>",
+    "id": 101428,
+    "ch": 0,
+    "topics": [
+      "炊食器",
+      "蒸食结构"
+    ]
+  },
+  {
+    "cn": "青铜匜",
+    "en": "Yi Water Ewer",
+    "alias": "铜匜 盥洗注水匜",
+    "path": [
+      "青铜器形"
+    ],
+    "desc": "匜读 yí。盥洗时用来注水，常见器形像瓢，前部有导水的流，后侧有鋬。",
+    "why": "从水走的方向辨认前后最方便。流是和腹腔连在一起的槽口，鋬则给手握持。和下面承水的盘放在一起，两件器物的分工尤其清楚。",
+    "intent": "博物馆里像瓢的铜器前端有槽，后面带把，应该往哪边倒水",
+    "flow": [
+      "分前流后鋬",
+      "追水流",
+      "找下方承器"
+    ],
+    "names": [
+      "辨认水流",
+      "盥洗配对"
+    ],
+    "plain": [
+      "铜瓢有一边像槽，另一边有把手，给我画一下水从哪边倒出来。",
+      "场景里有个带流的铜瓢和一个宽口浅盘，讲解图却让盘从上面往下倒水，位置对吗？"
+    ],
+    "p": "给青铜匜画侧视注水图。让鋬在左、短槽流在右，器身向右略倾，水从槽口落向下方的小接盘。标出前后两处的名称与用途。",
+    "ex": "校对古代盥洗图中的青铜匜和盘。根据匜有流、盘宽浅的形制，安排两器在手的上下位置，并用一条连续路径说明水流方向。",
+    "results": [
+      "后方弧把是鋬，供握持。右侧伸出的短槽是流，与器腹连通。水从右端离开匜口，落向下面的接盘，方向与握把相反。",
+      "匜放在手的上方，流口对准手。盘放在手下，宽口承接流下的水。画箭头时按匜口、手、盘底的顺序连接。"
+    ],
+    "key": [
+      "青铜匜",
+      "青铜匜"
+    ],
+    "label": "中国国家博物馆 · 吉金溢彩",
+    "url": "https://www.chnmuseum.cn/yj/xscg/xslw/201812/t20181224_33385.shtml",
+    "reviewed": "2026-12-28",
+    "visual": "<g transform=\"translate(126 78) rotate(16)\"><path d=\"M-78 -24Q-108 -36 -107 -8Q-104 11 -79 10\" stroke=\"#213e3b\" stroke-width=\"11\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-78 -24Q-108 -36 -107 -8Q-104 11 -79 10\" stroke=\"#96be96\" stroke-width=\"6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-86 -33Q-88 36 -53 42H24Q59 31 71 -8L109 -27L101 -40L58 -33Z\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"#498478\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-86 -33Q-11 -60 58 -33L101 -40L109 -27L68 -13Q-20 0 -86 -33Z\" stroke=\"#213e3b\" stroke-width=\"1.7\" fill=\"#2f6154\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-68 -24Q-12 -37 63 -26L103 -32L65 -18Q-27 -5 -68 -24Z\" stroke=\"#94c0cc\" stroke-width=\"1\" fill=\"#94c0cc\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M237 79Q274 93 278 116M285 125V135M270 118V132\" stroke=\"#386a91\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M250 143H334L322 155H262Z\" stroke=\"#213e3b\" stroke-width=\"1.3\" fill=\"#96be96\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"52\" y=\"129\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">后鋬</text><text x=\"232\" y=\"46\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">前流</text><text x=\"179\" y=\"179\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">水沿槽状流注向下方</text>",
+    "id": 101429,
+    "ch": 0,
+    "topics": [
+      "盥洗水器",
+      "注水与承水"
+    ]
+  },
+  {
+    "cn": "青铜盘",
+    "en": "Pan Water Basin",
+    "alias": "铜盘 盥洗承水盘",
+    "path": [
+      "青铜器形"
+    ],
+    "desc": "古代盥洗礼中承接用水的器皿，常见样式为圆形宽口、浅腹，器侧可有附耳。",
+    "why": "在展教图中看它和手、水流的相对位置。开阔的盘口在下方接水，浅腹形成可见的承水区。仅把盘画成平面圆环，很难说明它为什么能装水。",
+    "intent": "洗手场景里底下那个浅浅的大铜盘是做什么的，怎么和上方的注水器区分",
+    "flow": [
+      "标手的位置",
+      "向下追水",
+      "看宽口浅腹"
+    ],
+    "names": [
+      "承水场景",
+      "剖面辨深浅"
+    ],
+    "plain": [
+      "古人洗手时下边有个大盘，能把水流从手指落进盘里的那一刻画出来吗？",
+      "正上方看只是一个大圆，孩子以为是平板，没有深度。补画什么才能看出它能接水？"
+    ],
+    "p": "为青铜盘画盥洗场景。只取手部和下方承水盘，露出宽圆盘口、浅腹和两侧附耳。水从上方经过手再滴入盘，盘内用小波纹标落点。",
+    "ex": "补画青铜盘的侧面简图。正面俯看是宽圆口，要求在第二图中标出盘口边缘、浅腹最低点和少量水面，并解释哪两处有高度差。",
+    "results": [
+      "画面上部是一只摊开的手，水越过手指向下滴。下方铜盘的开口比手宽，浅腹承住水，水面小波纹位于手的正下方。",
+      "侧图画出边高而中间略低的浅弧，腹底低于口沿。水面在两者之间横向展开。把它和俯视大圆并排，能看出宽口同时具有一定深度。"
+    ],
+    "key": [
+      "青铜盘",
+      "青铜盘"
+    ],
+    "label": "中国国家博物馆 · 吉金溢彩",
+    "url": "https://www.chnmuseum.cn/yj/xscg/xslw/201812/t20181224_33385.shtml",
+    "reviewed": "2026-12-28",
+    "visual": "<path d=\"M66 110Q20 71 53 131M294 110Q340 71 307 131\" stroke=\"#213e3b\" stroke-width=\"10\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M66 110Q20 71 53 131M294 110Q340 71 307 131\" stroke=\"#96be96\" stroke-width=\"6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M40 114Q59 158 180 158Q301 158 320 114Z\" stroke=\"#213e3b\" stroke-width=\"1.9\" fill=\"#498478\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"180\" cy=\"114\" rx=\"140\" ry=\"23\" fill=\"#2f6154\" stroke=\"#213e3b\" stroke-width=\"2\"/><ellipse cx=\"180\" cy=\"118\" rx=\"108\" ry=\"13\" fill=\"#94c0cc\" stroke=\"#386a91\" stroke-width=\"1.5\"/><path d=\"M91 20L132 21Q150 13 167 22L189 29Q196 32 192 37Q189 40 179 37L163 34L218 43Q229 45 222 50L178 45L219 54Q227 57 220 61L176 54L208 64Q215 69 208 72L169 63L190 73Q196 77 190 81L153 69Q141 65 128 50L91 49Z\" stroke=\"#213e3b\" stroke-width=\"1.8\" fill=\"#f8ba79\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M168 11Q171 25 181 40M161 78Q157 90 158 101M191 85V111M215 68Q225 84 217 96\" stroke=\"#386a91\" stroke-width=\"3.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"184\" cy=\"120\" rx=\"35\" ry=\"5\" fill=\"none\" stroke=\"#386a91\" stroke-width=\"1.6\"/><text x=\"285\" y=\"52\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">洗手</text><text x=\"180\" y=\"181\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">下方宽浅铜盘承水</text>",
+    "id": 101430,
+    "ch": 0,
+    "topics": [
+      "盥洗水器",
+      "注水与承水"
+    ]
+  },
+  {
+    "cn": "轮廓质心",
+    "en": "Contour Centroid",
+    "path": [
+      "轮廓分析",
+      "点与位置"
+    ],
+    "alias": "轮廓重心 图像矩 几何面积中心",
+    "intent": "图标在框里偏向右上，锚点怎样跟着形状调整",
+    "desc": "把轮廓内部当成均匀薄片，它的面积中心就是质心。外接框只看最外面的点，内部面积的分布可以让质心偏离框中心。",
+    "why": "用横向一阶矩除以面积得到 x，纵向一阶矩除以面积得到 y。先检查面积非零，再看坐标方向。图像行号向下增大，y 减小表示向上移动。",
+    "flow": [
+      "读取面积矩",
+      "计算坐标",
+      "对比框中心"
+    ],
+    "names": [
+      "图标锚点",
+      "空心线段"
+    ],
+    "plain": [
+      "框中心总觉得偏了点，图标的面积中心在哪？",
+      "一条直线也能按面积算出中心吗？"
+    ],
+    "p": "要把图标锚点放到轮廓质心。图像坐标向右为 x 正向、向下为 y 正向。轮廓矩 M00＝40，M10＝480，M01＝320。请算出质心坐标，再判断相对外接框中心（10，10）应该向哪两个方向各移动几像素。",
+    "ex": "计算轮廓质心前发现三点（2，4）、（5，4）、（8，4）共线。请判断能否使用面积矩相除，再给出想要线段中点时的做法。",
+    "results": [
+      "480÷40＝12，320÷40＝8，质心为（12，8）。从（10，10）向右 2、向上 2 像素。",
+      "三点围成的面积是零，无法做面积矩除法。若只需线段中点，可将两端坐标分别平均，得到（5，4）。"
+    ],
+    "key": [
+      "轮廓质心",
+      "轮廓质心"
+    ],
+    "label": "OpenCV · Contour Features",
+    "url": "https://docs.opencv.org/4.x/dd/d49/tutorial_py_contour_features.html",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"22\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">锚点从框中心移到轮廓质心</text><path d=\"M27 38v120\" stroke=\"#98baae\" stroke-width=\"0.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M39 38v120\" stroke=\"#98baae\" stroke-width=\"0.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M51 38v120\" stroke=\"#98baae\" stroke-width=\"0.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M63 38v120\" stroke=\"#98baae\" stroke-width=\"0.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M75 38v120\" stroke=\"#98baae\" stroke-width=\"0.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M87 38v120\" stroke=\"#98baae\" stroke-width=\"0.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M99 38v120\" stroke=\"#98baae\" stroke-width=\"0.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M111 38v120\" stroke=\"#98baae\" stroke-width=\"0.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M123 38v120\" stroke=\"#98baae\" stroke-width=\"0.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M135 38v120\" stroke=\"#98baae\" stroke-width=\"0.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M147 38v120\" stroke=\"#98baae\" stroke-width=\"0.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M27 38h120\" stroke=\"#98baae\" stroke-width=\"0.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M27 50h120\" stroke=\"#98baae\" stroke-width=\"0.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M27 62h120\" stroke=\"#98baae\" stroke-width=\"0.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M27 74h120\" stroke=\"#98baae\" stroke-width=\"0.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M27 86h120\" stroke=\"#98baae\" stroke-width=\"0.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M27 98h120\" stroke=\"#98baae\" stroke-width=\"0.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M27 110h120\" stroke=\"#98baae\" stroke-width=\"0.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M27 122h120\" stroke=\"#98baae\" stroke-width=\"0.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M27 134h120\" stroke=\"#98baae\" stroke-width=\"0.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M27 146h120\" stroke=\"#98baae\" stroke-width=\"0.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M27 158h120\" stroke=\"#98baae\" stroke-width=\"0.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"27\" y=\"38\" width=\"120\" height=\"120\" fill=\"none\" rx=\"0\" stroke=\"#498277\" stroke-width=\"1.7\"/><path d=\"M27 38H147V158L99 86Z\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"#98baae\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(87 98) rotate(0.0) scale(1)\"><path d=\"M0 0H24.0m-4 -2.8 4 2.8 -4 2.8\" stroke=\"#9a4428\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(111 98) rotate(-90.0) scale(1)\"><path d=\"M0 0H24.0m-4 -2.8 4 2.8 -4 2.8\" stroke=\"#9a4428\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><circle cx=\"87\" cy=\"98\" r=\"5\" fill=\"#417394\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><circle cx=\"111\" cy=\"74\" r=\"5\" fill=\"#9a4428\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><circle cx=\"182\" cy=\"64\" r=\"5\" fill=\"#417394\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><text x=\"198\" y=\"69\" font-size=\"14\" font-weight=\"600\" text-anchor=\"start\" fill=\"#417394\">框中心（10，10）</text><circle cx=\"182\" cy=\"98\" r=\"5\" fill=\"#9a4428\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><text x=\"198\" y=\"103\" font-size=\"14\" font-weight=\"600\" text-anchor=\"start\" fill=\"#9a4428\">质心（12，8）</text><text x=\"249\" y=\"138\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">每格 1 像素</text><text x=\"180\" y=\"182\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">向右 2 格，向上 2 格</text>",
+    "id": 101431,
+    "ch": 6,
+    "topics": [
+      "面积中心"
+    ]
+  },
+  {
+    "cn": "轮廓极值点",
+    "en": "Contour Extreme Points",
+    "path": [
+      "轮廓分析",
+      "点与位置"
+    ],
+    "alias": "左右极点 上下极点 最外点",
+    "intent": "怎样找到叶片最靠左、最靠右和最高最低的点",
+    "desc": "把一圈边界点按横纵坐标分别比较，取出四个方向最靠外的点。图像坐标通常从左上开始，最上方对应最小纵坐标。",
+    "why": "极值点一定在原轮廓上。同一个点可以占两个方向，平边也可能产生并列。给并列者指定取第一个或全部列出的规则，能让结果可重复。",
+    "flow": [
+      "分开横纵轴",
+      "比较大小",
+      "处理并列"
+    ],
+    "names": [
+      "叶片轮廓",
+      "标签平边"
+    ],
+    "plain": [
+      "怎样找出叶尖和两侧最突出的点？",
+      "矩形顶部两个角一样高，能把它们都标出来吗？"
+    ],
+    "p": "轮廓按顺序为甲（1，5）、乙（5，1）、丙（9，4）、丁（6，8）。图像朝下为 y 正向。用轮廓极值点分别标出最左、最右、最上、最下的点。",
+    "ex": "对（2，3）、（8，3）、（8，6）、（2，6）求最上方的轮廓极值点。纵轴向下，保留所有并列顶点，列出坐标。",
+    "results": [
+      "最左甲，最右丙，最上乙，最下丁。前两项比较 x，后两项比较 y。",
+      "纵坐标最小值为 3，前两点都符合。输出（2，3）与（8，3），不要将横向中心误当成原顶点。"
+    ],
+    "key": [
+      "轮廓极值点",
+      "轮廓极值点"
+    ],
+    "label": "OpenCV · Contour Properties",
+    "url": "https://docs.opencv.org/4.x/d1/d32/tutorial_py_contour_properties.html",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"22\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">图像向下为正，最上点的 y 最小</text><path d=\"M48 88L142 46 254 86 173 149 85 126Z\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"#98baae\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"48\" cy=\"88\" r=\"5\" fill=\"#d55d36\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><text x=\"48\" y=\"75\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">左</text><circle cx=\"142\" cy=\"46\" r=\"5\" fill=\"#d55d36\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><text x=\"178\" y=\"49\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">上</text><circle cx=\"254\" cy=\"86\" r=\"5\" fill=\"#d55d36\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><text x=\"291\" y=\"91\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">右</text><circle cx=\"173\" cy=\"149\" r=\"5\" fill=\"#d55d36\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><text x=\"208\" y=\"153\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">下</text><g transform=\"translate(314 45) rotate(90.0) scale(1)\"><path d=\"M0 0H90.0m-6 -4.199999999999999 6 4.199999999999999 -6 4.199999999999999\" stroke=\"#417394\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"314\" y=\"153\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#417394\">y</text><text x=\"180\" y=\"183\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">左右看 x 的最小、最大值</text>",
+    "id": 101432,
+    "ch": 6,
+    "topics": [
+      "方向端点"
+    ]
+  },
+  {
+    "cn": "点到轮廓的有符号距离",
+    "en": "Signed Distance to a Contour",
+    "path": [
+      "轮廓分析",
+      "点与位置"
+    ],
+    "alias": "点多边形测试 pointPolygonTest 边界带符号距离",
+    "intent": "点落在图案里还是图案外，离最近边缘有多远",
+    "desc": "按 OpenCV 的点多边形测试约定，开启距离测量后，轮廓内的点得到正值，边界上为零，外部为负值。数值大小取到轮廓的最短距离。",
+    "why": "先问清函数是否真的测距离。只做内外判断时也可能看到正负号，但返回的 1 或 −1 只是位置类别，不能换算成到边的像素数。",
+    "flow": [
+      "确认测距开关",
+      "读符号",
+      "看绝对值"
+    ],
+    "names": [
+      "贴纸内外",
+      "判读返回值"
+    ],
+    "plain": [
+      "这三个点离贴纸边缘各有多远？",
+      "函数返回负一，是刚好离边缘一像素吗？"
+    ],
+    "p": "按 OpenCV 点到轮廓的有符号距离，开启测距。矩形范围为 x 从 0 到 10，y 从 0 到 6。依次求（3，2）、（10，4）、（12，4）的位置和距离。",
+    "ex": "在 OpenCV 中核对点到轮廓的有符号距离。一次调用关闭 measureDist，返回 −1。先解释能确定什么，再说明需要真实间距时应如何设置。",
+    "results": [
+      "第一点在内，距上边最近，结果为 +2。第二点在右边上，结果为 0。第三点在右侧外部，结果为 −2。",
+      "只确定点在外部，无法据此判断相隔几个像素。打开 measureDist 后，再对返回值取绝对值得到实际距离。"
+    ],
+    "key": [
+      "点到轮廓的有符号距离",
+      "点到轮廓的有符号距离"
+    ],
+    "label": "OpenCV · Contours · More Functions",
+    "url": "https://docs.opencv.org/4.x/d5/d45/tutorial_py_contours_more_functions.html",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"22\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">点在轮廓的哪一边</text><rect x=\"49\" y=\"41\" width=\"175\" height=\"107\" fill=\"#98baae\" rx=\"0\" stroke=\"#213e3b\" stroke-width=\"2\"/><path d=\"M158 95H286\" stroke=\"#213e3b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"4 4\"/><circle cx=\"185\" cy=\"95\" r=\"5\" fill=\"#498277\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><text x=\"185\" y=\"70\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">内部 ＋</text><circle cx=\"224\" cy=\"95\" r=\"5\" fill=\"#9a4428\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><text x=\"254\" y=\"132\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">线上 0</text><circle cx=\"278\" cy=\"95\" r=\"5\" fill=\"#417394\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><text x=\"278\" y=\"70\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">外部 −</text><text x=\"180\" y=\"180\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">绝对值是到最近边界的距离</text>",
+    "id": 101433,
+    "ch": 6,
+    "topics": [
+      "内外判断"
+    ]
+  },
+  {
+    "cn": "轮廓面积",
+    "en": "Contour Area",
+    "path": [
+      "轮廓分析",
+      "大小与边界"
+    ],
+    "alias": "contourArea 多边形面积 轮廓围成面积",
+    "intent": "贴纸少了一角，算用料时怎样扣掉空白",
+    "desc": "按闭合边界所围的平面区域计算几何面积。即使顶点是整数像素坐标，这个数也可能和逐个点亮的像素数量不同。",
+    "why": "先确认要算外轮廓、孔洞还是整个前景。规则的缺角形可以用包围矩形减去空缺，再拿结果核对程序计算的面积。长宽用像素时结果为平方像素。",
+    "flow": [
+      "闭合边界",
+      "扣除缺角",
+      "写面积单位"
+    ],
+    "names": [
+      "缺角贴纸",
+      "中空标签"
+    ],
+    "plain": [
+      "一个角剪掉了，实际还剩多大的图案？",
+      "一个标签中心有圆孔，怎么把空白扣掉？"
+    ],
+    "p": "求缺角贴纸的轮廓面积。几何外框宽 60、高 40 像素，右下角去掉宽 30、高 20 的矩形。列出拆分算式和面积单位。",
+    "ex": "外轮廓面积为 500 平方像素，唯一内孔的轮廓面积为 80 平方像素。分别报告外边界围成的面积与实际有颜色的净面积。",
+    "results": [
+      "外框 60×40＝2400，缺口 30×20＝600，轮廓围成的面积是 1800 平方像素。",
+      "外边界仍围住 500 平方像素，净面积要扣掉孔，500−80＝420 平方像素。"
+    ],
+    "key": [
+      "轮廓面积",
+      "轮廓面积"
+    ],
+    "label": "OpenCV · Contour Features",
+    "url": "https://docs.opencv.org/4.x/dd/d49/tutorial_py_contour_features.html",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"19\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">用大矩形减去右下角的空缺</text><g transform=\"translate(33 52) rotate(0) scale(1)\"><path d=\"M0 0H144V48H72V96H0Z\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"#498277\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M72 48V96H144V48\" stroke=\"#d55d36\" stroke-width=\"1.8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"4 4\"/><path d=\"M72 0V48\" stroke=\"#ffffff\" stroke-width=\"1.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"4 3\"/><text x=\"108\" y=\"78\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">600</text></g><path d=\"M33 45h144M33 41v8m144 0v-8\" stroke=\"#213e3b\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"105.0\" y=\"39\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">60</text><text x=\"19\" y=\"106\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">40</text><text x=\"262\" y=\"76\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">总面积 2400</text><text x=\"262\" y=\"111\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">减去 600</text><text x=\"262\" y=\"146\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#498277\">剩余 1800</text><text x=\"180\" y=\"182\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">面积的单位是平方像素</text>",
+    "id": 101434,
+    "ch": 6,
+    "topics": [
+      "包围面积"
+    ]
+  },
+  {
+    "cn": "轮廓弧长",
+    "en": "Contour Arc Length",
+    "path": [
+      "轮廓分析",
+      "大小与边界"
+    ],
+    "alias": "arcLength 闭合轮廓周长 折线弧长",
+    "intent": "同样三个点，为什么工具有时算出七，有时算出十二",
+    "desc": "按次序把相邻采样点的距离加起来得到折线长度。若标记为闭合，还要计入末点回到起点的一段。",
+    "why": "先区分笔画经过的路线和围成区域的外周。对开放轨迹强制闭合，会把两端之间没画过的直线也加进去。",
+    "flow": [
+      "按顺序连点",
+      "决定是否闭合",
+      "累加各边"
+    ],
+    "names": [
+      "三角形边线",
+      "笔迹轨迹"
+    ],
+    "plain": [
+      "这条折线两段是三和四，接回起点多长？",
+      "画了方框的三条边，怎样避免工具多算一条？"
+    ],
+    "p": "用轮廓弧长比较同一组点（0，0）、（0，3）、（4，3）。按 OpenCV 的开放与闭合两种设置计算长度，指出多出的那一段。",
+    "ex": "按轮廓弧长统计笔尖路径，依次经过（0，0）、（6，0）、（6，6）、（0，6），笔尖没有返回。说明闭合开关应如何设置，给出总长。",
+    "results": [
+      "开放长度 3＋4＝7，闭合加上从末点到起点的斜边 5，合计 12。",
+      "选开放折线。三段各长 6，总长 18。错误闭合会额外加上 6，变成 24。"
+    ],
+    "key": [
+      "轮廓弧长",
+      "轮廓弧长"
+    ],
+    "label": "OpenCV · Contour Features",
+    "url": "https://docs.opencv.org/4.x/dd/d49/tutorial_py_contour_features.html",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"22\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">同样三个点，末点要不要接回起点</text><g transform=\"translate(34 52) rotate(0) scale(1)\"><path d=\"M0 0V78H104\" stroke=\"#213e3b\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"0\" r=\"5\" fill=\"#417394\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><circle cx=\"104\" cy=\"78\" r=\"5\" fill=\"#417394\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><text x=\"-12\" y=\"45\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">3</text><text x=\"52\" y=\"97\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">4</text><text x=\"51\" y=\"126\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">开放 7</text></g><g transform=\"translate(218 52) rotate(0) scale(1)\"><path d=\"M0 0V78H104\" stroke=\"#213e3b\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M104 78L0 0\" stroke=\"#d55d36\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"0\" r=\"5\" fill=\"#417394\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><circle cx=\"104\" cy=\"78\" r=\"5\" fill=\"#417394\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><text x=\"-12\" y=\"45\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">3</text><text x=\"52\" y=\"97\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">4</text><text x=\"65\" y=\"32\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">5</text><text x=\"51\" y=\"126\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">闭合 12</text></g>",
+    "id": 101435,
+    "ch": 6,
+    "topics": [
+      "折线长度"
+    ]
+  },
+  {
+    "cn": "最小包围圆",
+    "en": "Minimum Enclosing Circle",
+    "path": [
+      "轮廓分析",
+      "大小与边界"
+    ],
+    "alias": "最小覆盖圆 minEnclosingCircle 最小外包圆",
+    "intent": "要把剪影放进圆形图标，最小的圆需要多大",
+    "desc": "完全覆盖给定轮廓的圆中，半径最小的一个。决定圆大小的是最外侧的约束点，圆心未必是图案的质心。",
+    "why": "先找最远的两点，以它们的连线为直径试画一个圆。如果仍有点落在外面，不能直接用两点距离的一半作答案，应对全体点求最小包围圆。",
+    "flow": [
+      "找到外侧点",
+      "试画包围圆",
+      "检查所有点"
+    ],
+    "names": [
+      "三角图标",
+      "徽章留白"
+    ],
+    "plain": [
+      "直角三角形两边长六和八，圆形底图至少多大？",
+      "已经测出最小半径，想在外侧再留三像素怎么办？"
+    ],
+    "p": "用最小包围圆计算直角边长 6、8 的三角图标所需圆形画布，不留边距。写出最小直径、半径及圆心所在位置。",
+    "ex": "一枚徽章的最小包围圆半径为 27 像素。沿半径方向向外留 3 像素空白，圆心不变。求最终半径和直径并说明增加量。",
+    "results": [
+      "斜边长 10，圆要容纳它的两端。以斜边中点为圆心、半径 5 的圆也经过第三点，因此直径 10 足够。",
+      "半径增至 30 像素，直径从 54 增到 60 像素。径向多留 3 像素使直径增加 6 像素。"
+    ],
+    "key": [
+      "最小包围圆",
+      "最小包围圆"
+    ],
+    "label": "OpenCV · Contour Features",
+    "url": "https://docs.opencv.org/4.x/dd/d49/tutorial_py_contour_features.html",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"22\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">给三角形剪影套一个最小的圆</text><circle cx=\"99\" cy=\"95\" r=\"60\" fill=\"none\" stroke=\"#417394\" stroke-width=\"2.2\"/><path d=\"M51 59H147V131Z\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"#98baae\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M51 59L147 131\" stroke=\"#9a4428\" stroke-width=\"2.3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"99\" cy=\"95\" r=\"5\" fill=\"#9a4428\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><text x=\"248\" y=\"67\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">直角边 6、8</text><text x=\"248\" y=\"101\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">斜边 10</text><text x=\"248\" y=\"135\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#417394\">半径 5</text><text x=\"180\" y=\"181\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">两端落在圆上，斜边就是直径</text>",
+    "id": 101436,
+    "ch": 6,
+    "topics": [
+      "圆形包围"
+    ]
+  },
+  {
+    "cn": "等效圆直径",
+    "en": "Equivalent Diameter",
+    "path": [
+      "轮廓分析",
+      "大小与边界"
+    ],
+    "alias": "等面积圆直径 等面积直径 圆等效直径",
+    "intent": "形状不同的碎片，能不能用同一种长度比较大小",
+    "desc": "找到与原轮廓面积相同的圆，取它的直径。若面积为 A，直径就是 2 乘以 A 除以 π 后的平方根。",
+    "why": "想比较占地大小时用等面积圆。要判断物体能否放进圆框时，需要能完整包住外缘的圆。细长图形即使面积很小，最长跨度也可能很大。",
+    "flow": [
+      "取得面积",
+      "算同面积半径",
+      "半径乘二"
+    ],
+    "names": [
+      "纸片换算",
+      "面积放大"
+    ],
+    "plain": [
+      "不规则纸片面积是 100π，那相当于多大的圆？",
+      "两团墨迹的面积差了四倍，等效直径也差四倍吗？"
+    ],
+    "p": "按等效圆直径把面积 100π 平方毫米的纸片换算成圆。先给半径与直径，再说明直径能不能直接当作纸片最长边。",
+    "ex": "甲、乙两处墨迹面积为 9π、36π 平方像素。分别求等效圆直径，解释直径之比与面积之比为何不同。",
+    "results": [
+      "圆面积除以 π 得 100，开方得半径 10 毫米，直径 20 毫米。同面积不能确定纸片的最长边。",
+      "甲直径 6、乙直径 12 像素。直径与面积的平方根成正比，面积变为四倍，直径只变为两倍。"
+    ],
+    "key": [
+      "等效圆直径",
+      "等效圆直径"
+    ],
+    "label": "OpenCV · Contour Properties",
+    "url": "https://docs.opencv.org/4.x/d1/d32/tutorial_py_contour_properties.html",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"22\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">不同形状，面积相同</text><rect x=\"21\" y=\"72\" width=\"115.2\" height=\"54.54375\" fill=\"#498277\" rx=\"2\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"79\" y=\"105\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#ffffff\">面积 100π</text><g transform=\"translate(149 99) rotate(0.0) scale(1)\"><path d=\"M0 0H44.0m-6 -4.199999999999999 6 4.199999999999999 -6 4.199999999999999\" stroke=\"#d55d36\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><circle cx=\"262\" cy=\"99\" r=\"44.72\" fill=\"#498277\" stroke=\"none\" stroke-width=\"1.5\"/><path d=\"M217.28 99H306.72\" stroke=\"#ffffff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"262\" y=\"89\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#ffffff\">20</text><text x=\"180\" y=\"181\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">找一个面积相同的圆，读取直径</text>",
+    "id": 101437,
+    "ch": 6,
+    "topics": [
+      "等面积换算"
+    ]
+  },
+  {
+    "cn": "轮廓凸包",
+    "en": "Contour Convex Hull",
+    "path": [
+      "轮廓分析",
+      "凹陷与填充"
+    ],
+    "alias": "凸壳 convexHull 橡皮筋包络",
+    "intent": "想抓取外轮廓的大形，把内凹的小口暂时跨过去",
+    "desc": "包含所有轮廓点的最小凸区域。可以想象一圈橡皮筋套住图形后收紧，碰到向内的凹口时，橡皮筋会直接跨过。",
+    "why": "先把原始边线和凸包叠画，找出哪几段被直线替代。凸包只由外侧约束点决定，不会把凹口算成必须经过的拐角。",
+    "flow": [
+      "圈住全部点",
+      "绷紧外边界",
+      "对照凹口"
+    ],
+    "names": [
+      "纸旗缺口",
+      "多余采样点"
+    ],
+    "plain": [
+      "旗子剪了一个三角口，外面套一圈橡皮筋会卡进去吗？",
+      "正方形中间和边上都加点，外形会跟着变吗？"
+    ],
+    "p": "矩形纸旗上边中段去掉一个向内的三角形，四个外角保留。画出轮廓凸包，说明缺口底点是否仍是凸包顶点，面积如何变化。",
+    "ex": "已有正方形四角，新增一个内部点与一条边的中点。比较加点前后的轮廓凸包，说明最小凸区域和面积有没有变化。",
+    "results": [
+      "凸包仍是原矩形，顶边直接跨过缺口。凹口底点在内部，凸包面积比旗面多出缺掉的三角形。",
+      "新增点都在原凸区域之内或边界上。外轮廓保持同一正方形，面积不变。"
+    ],
+    "key": [
+      "轮廓凸包",
+      "轮廓凸包"
+    ],
+    "label": "OpenCV · Contour Features",
+    "url": "https://docs.opencv.org/4.x/dd/d49/tutorial_py_contour_features.html",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"22\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">橡皮筋绷紧后，越过凹口</text><g transform=\"translate(29 48) rotate(0) scale(1)\"><path d=\"M0 0H120V100H0Z\" stroke=\"#9a4428\" stroke-width=\"2\" fill=\"#f3e7ce\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"6 4\"/><path d=\"M0 0H35L60 47 85 0H120V100H0Z\" stroke=\"#498277\" stroke-width=\"1.8\" fill=\"#98baae\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(155 98) rotate(0.0) scale(1)\"><path d=\"M0 0H45.0m-6 -4.199999999999999 6 4.199999999999999 -6 4.199999999999999\" stroke=\"#d55d36\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"211\" y=\"48\" width=\"120\" height=\"100\" fill=\"#98baae\" rx=\"0\" stroke=\"#9a4428\" stroke-width=\"2\"/><path d=\"M246 48L271 95L296 48\" stroke=\"#498277\" stroke-width=\"1.8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"4 4\"/><text x=\"89\" y=\"178\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">原轮廓</text><text x=\"271\" y=\"178\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">凸包</text>",
+    "id": 101438,
+    "ch": 6,
+    "topics": [
+      "凸包边界"
+    ]
+  },
+  {
+    "cn": "凸缺陷",
+    "en": "Convexity Defect",
+    "path": [
+      "轮廓分析",
+      "凹陷与填充"
+    ],
+    "alias": "凸性缺陷 凸包缺陷 convexityDefects",
+    "intent": "两个边缘之间有个凹口，怎样量最深处到外边的距离",
+    "desc": "轮廓相对凸包向内凹下的部分。可以用跨过凹口的凸包边两端、离这条边最远的轮廓点和相应的深度描述。",
+    "why": "先连凹口两侧的外点，再往凹陷方向量垂距。比较不同凹口时使用同一比例尺，并分清量的是口宽，还是从外缘往内的深度。",
+    "flow": [
+      "连接两端",
+      "找最远点",
+      "量凹口深度"
+    ],
+    "names": [
+      "纸雕凹口",
+      "比较缺口"
+    ],
+    "plain": [
+      "开口宽二十像素，最深的地方究竟有多深？",
+      "一个缺口宽，另一个缺口深，怎样才不比错？"
+    ],
+    "p": "用凸缺陷计算纸雕缺口。凸包边从（10，5）到（30，5），轮廓只在（20，13）向内折一次。分别求口宽、最深点和以像素表示的垂直深度。",
+    "ex": "两处凸缺陷均以相同像素比例测量。甲开口宽 24、深 6，乙宽 12、深 9。只按凹陷深度排序并算出差值，再说明宽度为何不参与。",
+    "results": [
+      "口宽为 30−10＝20 像素。最深点为（20，13），到水平边 y＝5 的垂距为 8 像素。",
+      "乙比甲深 3 像素。宽度是两端间的距离，深度是最远点到凸包边的距离，两者可以独立变化。"
+    ],
+    "key": [
+      "凸缺陷",
+      "凸缺陷"
+    ],
+    "label": "OpenCV · Contours · More Functions",
+    "url": "https://docs.opencv.org/4.x/d5/d45/tutorial_py_contours_more_functions.html",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"22\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">从凸包直边量到凹口最深处</text><g transform=\"translate(28 49) rotate(0) scale(1)\"><path d=\"M0 0H120V100H0Z\" stroke=\"#9a4428\" stroke-width=\"2\" fill=\"#f3e7ce\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"6 4\"/><path d=\"M0 0H35L60 47 85 0H120V100H0Z\" stroke=\"#498277\" stroke-width=\"1.8\" fill=\"#98baae\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M35 0H85\" stroke=\"#d55d36\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"35\" cy=\"0\" r=\"5\" fill=\"#9a4428\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><circle cx=\"85\" cy=\"0\" r=\"5\" fill=\"#9a4428\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><g transform=\"translate(60 3) rotate(90.0) scale(1)\"><path d=\"M0 0H40.0m-5 -3.5 5 3.5 -5 3.5\" stroke=\"#d55d36\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><circle cx=\"60\" cy=\"47\" r=\"5\" fill=\"#9a4428\" stroke=\"#ffffff\" stroke-width=\"1.3\"/></g><path d=\"M88 96H185\" stroke=\"#9a4428\" stroke-width=\"1.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"4 3\"/><text x=\"249\" y=\"63\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">缺口两端</text><text x=\"249\" y=\"101\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">最深点</text><text x=\"249\" y=\"139\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">取垂直距离</text><text x=\"180\" y=\"181\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">红色短箭头标出凹陷深度</text>",
+    "id": 101439,
+    "ch": 6,
+    "topics": [
+      "凹口深度"
+    ]
+  },
+  {
+    "cn": "轮廓实心度",
+    "en": "Contour Solidity",
+    "path": [
+      "轮廓分析",
+      "凹陷与填充"
+    ],
+    "alias": "凸包面积比 实度系数 形状充实度",
+    "intent": "两个剪影都带缺口，怎样比较哪一个更接近饱满的外形",
+    "desc": "用轮廓面积除以凸包面积得到比值。对没有内部孔洞的简单轮廓，越接近 1，说明相对于凸包缺掉的面积比例越小。",
+    "why": "分母应采用同一物体的凸包面积。面积比能概括整体缺失程度，但不会告诉你缺口的位置或数量。凸包面积为零时不计算。",
+    "flow": [
+      "求轮廓面积",
+      "求凸包面积",
+      "比较占比"
+    ],
+    "names": [
+      "剪纸比较",
+      "缩放复核"
+    ],
+    "plain": [
+      "两张纸外框一样大，哪一张挖掉的面积更小？",
+      "把有缺口的叶片放大两倍，分数会变化吗？"
+    ],
+    "p": "比较轮廓实心度。两张纸的凸包面积都是 100 平方厘米，甲轮廓面积 80，乙为 60。列出各自比值和相对凸包缺掉的比例。",
+    "ex": "叶片的轮廓面积为 36，凸包面积为 48。宽高同时放大两倍，忽略像素离散误差。计算放大前后的轮廓实心度并解释原因。",
+    "results": [
+      "甲为 0.8，缺 20%。乙为 0.6，缺 40%。甲相对于自身凸包更饱满。",
+      "原值为 36÷48＝0.75。放大后面积都乘四，144÷192 仍为 0.75。"
+    ],
+    "key": [
+      "轮廓实心度",
+      "轮廓实心度"
+    ],
+    "label": "OpenCV · Contour Properties",
+    "url": "https://docs.opencv.org/4.x/d1/d32/tutorial_py_contour_properties.html",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"22\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">同一外框，内部缺得越多，比值越小</text><g transform=\"translate(27 48) rotate(0) scale(1)\"><rect x=\"0\" y=\"0\" width=\"120\" height=\"100\" fill=\"#f3e7ce\" rx=\"0\" stroke=\"#9a4428\" stroke-width=\"1.7\"/><path d=\"M0 0L60 40L120 0V100H0Z\" stroke=\"#498277\" stroke-width=\"2\" fill=\"#498277\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"60\" y=\"94\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#ffffff\">80%</text></g><g transform=\"translate(208 48) rotate(0) scale(1)\"><rect x=\"0\" y=\"0\" width=\"120\" height=\"100\" fill=\"#f3e7ce\" rx=\"0\" stroke=\"#9a4428\" stroke-width=\"1.7\"/><path d=\"M0 0L60 80L120 0V100H0Z\" stroke=\"#498277\" stroke-width=\"2\" fill=\"#498277\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"60\" y=\"94\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#ffffff\">60%</text></g><text x=\"180\" y=\"181\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">轮廓面积 ÷ 凸包面积</text>",
+    "id": 101440,
+    "ch": 6,
+    "topics": [
+      "面积比率"
+    ]
+  },
+  {
+    "cn": "双弹规则",
+    "en": "Two-Bounce Rule",
+    "path": [
+      "匹克球"
+    ],
+    "alias": "两次落地规则 双落地规则 接发回球",
+    "intent": "发完球就冲到网前，对面一回球能马上拦吗",
+    "desc": "发出的球和接发方回击的球都必须各落地一次，双方才可进入常规截击。",
+    "why": "先按击球顺序分清发球、接发、发球方首次回击。第一弹在接发方场地，第二弹在发球方场地。两次分属两个来球。标准站立组中，同一个来球在己方场地弹两次才回击已经太晚。",
+    "flow": [
+      "等发球落地",
+      "接发回击",
+      "再等一次落地"
+    ],
+    "names": [
+      "发球后上网",
+      "区分同一侧两次弹跳"
+    ],
+    "plain": [
+      "对面已经等球弹过一次，我能直接截回去吗？",
+      "我以为要让球在我这边弹两下，第二次弹起来再回。"
+    ],
+    "p": "匹克球双弹规则要求发出的球在接发方场地弹一次，接发方回击后还须在发球方场地再弹一次，才允许发球方击球。现在只完成第一次落地，接发回球仍在空中飞向发球方。发球方这一拍应该“直接截击”还是“等球落地一次再打”？仅输出所选动作，不写过程。",
+    "ex": "标准站立组匹克球接发时，接发方让同一个发球在己方场内连续弹两次才回击。用双弹规则和单次来球的弹跳上限判定。",
+    "results": [
+      "等球落地一次再打",
+      "接发方犯规。应在发球第一次弹起后、第二次落地前回击。双弹中的另一次落地属于接发回球，在另一侧完成。"
+    ],
+    "key": [
+      "双弹规则",
+      "双弹规则"
+    ],
+    "label": "USA Pickleball 官方规则 2026 · 10.A–10.B",
+    "url": "https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf?court=2026#page=28",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">发球先落一次 · 接发回球再落一次</text><path d=\"M18 150H342\" stroke=\"#213e3b\" stroke-width=\"2.4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"177\" y=\"94\" width=\"6\" height=\"56\" rx=\"0\" fill=\"#307667\"/><path d=\"M174 93H185\" stroke=\"#213e3b\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M27 95Q173 29 267 144Q295 80 325 98\" stroke=\"#307667\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M325 98Q157 -46 84 144Q53 84 28 90\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><path d=\"M167 71L193 84\" stroke=\"#307667\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(193 84) rotate(26.57)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#307667\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M220 37L188 36\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(188 36) rotate(-178.21)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"266\" cy=\"144\" r=\"6\" fill=\"#f9c632\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"264.02\" cy=\"142.02\" r=\"1.3\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"268.4\" cy=\"145\" r=\"1.2\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"84\" cy=\"144\" r=\"6\" fill=\"#f9c632\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"82.02\" cy=\"142.02\" r=\"1.3\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"86.4\" cy=\"145\" r=\"1.2\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"190\" cy=\"34\" r=\"8\" fill=\"#f9c632\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"187.36\" cy=\"31.36\" r=\"1.3\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"193.2\" cy=\"35\" r=\"1.2\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><text x=\"46\" y=\"61\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">发球方</text><text x=\"304\" y=\"40\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">接发方</text><text x=\"266\" y=\"176\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#307667\">① 已落地</text><text x=\"84\" y=\"176\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#c24c26\">② 等待落地</text>",
+    "id": 101441,
+    "ch": 5,
+    "topics": [
+      "回合判定",
+      "首次回击"
+    ]
+  },
+  {
+    "cn": "非截击区",
+    "en": "Non-Volley Zone",
+    "path": [
+      "匹克球"
+    ],
+    "alias": "厨房区 禁截击区 NVZ",
+    "intent": "网前那块区域能不能站人，脚压线算进去了么",
+    "desc": "球网两侧各延伸七英尺的区域，包含围成它的线，限制在区内截击。",
+    "why": "先分清来球是否反弹过。截击是球没有落地就打出去，截击时脚不能碰非截击区或其边线。若处理已经弹起的球，可以站在该区域。区域只在地面上划分，不向上无限延伸。",
+    "flow": [
+      "找球网",
+      "标两侧边线",
+      "分落地和截击"
+    ],
+    "names": [
+      "脚踩厨房线",
+      "捡网前短球"
+    ],
+    "plain": [
+      "脚尖压在距网七英尺的白线上，可以直接打空中球吗？",
+      "球已经在厨房里弹了一下，我能站进去打吗？"
+    ],
+    "p": "标准匹克球回合已完成双弹。球员一脚踩在离球网 7 英尺的非截击区线上，准备击打未落地的来球。该线属于哪一区，能否截击？",
+    "ex": "按 USA Pickleball 规则，普通相持中来球在非截击区内落地一次，球员进区，在第二次落地前回击。仅看区域限制是否合法？",
+    "results": [
+      "边线属于非截击区。脚踩线时不能截击未落地的来球。",
+      "合法。来球已经落地，这一拍属于反弹后回击，可以在区内完成。"
+    ],
+    "key": [
+      "非截击区",
+      "非截击区"
+    ],
+    "label": "USA Pickleball 官方规则 2026 · 3.A.4.c、11.A",
+    "url": "https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf?court=2026#page=12",
+    "reviewed": "2026-12-28",
+    "visual": "<rect x=\"26\" y=\"30\" width=\"308\" height=\"140\" rx=\"1\" fill=\"#307667\"/><rect x=\"131\" y=\"30\" width=\"98\" height=\"140\" rx=\"0\" fill=\"#a8c5ba\"/><path d=\"M131 30V170M229 30V170M26 100H131M229 100H334\" stroke=\"#fffef6\" stroke-width=\"2.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M180 25V175\" stroke=\"#213e3b\" stroke-width=\"3.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">网两侧各 7 英尺 · 边线计入区域</text><path d=\"M134 85H177M134 79v12M177 79v12\" stroke=\"#213e3b\" stroke-width=\"1.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"155.5\" y=\"72\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#213e3b\">7</text><path d=\"M183 85H226M183 79v12M226 79v12\" stroke=\"#213e3b\" stroke-width=\"1.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"204.5\" y=\"72\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#213e3b\">7</text><path d=\"M121 120q0 -16 9 -16t9 16l-2 22q0 8 -7 8t-7 -8Z\" stroke=\"#213e3b\" stroke-width=\"1.5\" fill=\"#c24c26\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M125 123h10M126 128h8\" stroke=\"#fffef6\" stroke-width=\"1.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"78\" y=\"132\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#fffef6\">踩线</text><text x=\"279\" y=\"84\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#fffef6\">可截击</text><text x=\"279\" y=\"130\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#fffef6\">区外</text>",
+    "id": 101442,
+    "ch": 5,
+    "topics": [
+      "网前判定",
+      "场地边界"
+    ]
+  },
+  {
+    "cn": "截击惯性犯规",
+    "en": "Non-Volley Zone Momentum Fault",
+    "path": [
+      "匹克球"
+    ],
+    "alias": "惯性进区 冲进厨房 截击后踩线",
+    "intent": "打球时在外面，收不住脚又踏进去了，算不算犯规",
+    "desc": "截击带来的惯性让球员触及非截击区，或碰到与该区域接触的人或物。",
+    "why": "观察从触球到恢复平衡的整个动作。即使球已经成为死球，只要进区仍是那次截击造成的惯性，就可能构成犯规。若已经站稳、动作结束后另行走入，则要和原来的截击分开判断。",
+    "flow": [
+      "确认截击",
+      "追踪惯性",
+      "看最终接触"
+    ],
+    "names": [
+      "得分后冲进区",
+      "碰到队友"
+    ],
+    "plain": [
+      "打出去时脚在外面，对面没接到，我还没站稳就冲进去了。",
+      "自己始终没踩线，可前冲时扶到了站在厨房里的队友。"
+    ],
+    "p": "匹克球员在非截击区外合法起始截击，球已成死球，身体仍被本次动作带入非截击区。按截击惯性犯规判断本次接触。",
+    "ex": "匹克球双打，截击者因本次截击的惯性碰到一名正踩在非截击区内的搭档。按截击惯性犯规判断由谁承担。",
+    "results": [
+      "仍是犯规。导致进区的是本次截击的惯性，球先成为死球不会解除这一限制。",
+      "截击者犯规。他因截击惯性接触了与非截击区相连的搭档。"
+    ],
+    "key": [
+      "截击惯性犯规",
+      "截击惯性犯规"
+    ],
+    "label": "USA Pickleball 官方规则 2026 · 11.A.2",
+    "url": "https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf?court=2026#page=30",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"22\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">截击后仍在前冲 · 惯性带进区内</text><rect x=\"16\" y=\"42\" width=\"326\" height=\"108\" rx=\"1\" fill=\"#d2e5d6\"/><rect x=\"212\" y=\"42\" width=\"130\" height=\"108\" rx=\"1\" fill=\"#a8c5ba\"/><path d=\"M212 42V150\" stroke=\"#fffef6\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M72 75q0 -16 9 -16t9 16l-2 22q0 8 -7 8t-7 -8Z\" stroke=\"#213e3b\" stroke-width=\"1.5\" fill=\"#307667\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M76 78h10M77 83h8\" stroke=\"#fffef6\" stroke-width=\"1.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M101 104q0 -16 9 -16t9 16l-2 22q0 8 -7 8t-7 -8Z\" stroke=\"#213e3b\" stroke-width=\"1.5\" fill=\"#307667\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M105 107h10M106 112h8\" stroke=\"#fffef6\" stroke-width=\"1.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M131 99L227 99\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(227 99) rotate(0.0)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M250 92q0 -16 9 -16t9 16l-2 22q0 8 -7 8t-7 -8Z\" stroke=\"#213e3b\" stroke-width=\"1.5\" fill=\"#c24c26\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M254 95h10M255 100h8\" stroke=\"#fffef6\" stroke-width=\"1.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M297 93l12 12M309 93l-12 12\" stroke=\"#c24c26\" stroke-width=\"2.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"95\" y=\"177\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">击球时在外</text><text x=\"266\" y=\"177\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">未停稳就踩入</text>",
+    "id": 101443,
+    "ch": 5,
+    "topics": [
+      "网前判定",
+      "动作延续"
+    ]
+  },
+  {
+    "cn": "离区后截击",
+    "en": "Re-establishing Position Outside the NVZ",
+    "path": [
+      "匹克球"
+    ],
+    "alias": "离开厨房 双脚出区 再次截击",
+    "intent": "刚从厨房里跳出来，两脚还没都落地，能截吗",
+    "desc": "接触过非截击区后，须让双脚都完全接触区外地面，才能重新截击。",
+    "why": "从最近一次踩入非截击区开始回放。先查一只脚是否已经完整落在界线外，再查另一只脚。人在空中越过界线并不等于已经完成双脚区外触地。恢复后还要避免截击惯性带回区内。",
+    "flow": [
+      "定位上次入区",
+      "查双脚着地",
+      "再看截击"
+    ],
+    "names": [
+      "一脚仍悬空",
+      "从区内跳起"
+    ],
+    "plain": [
+      "人已经退出来，一脚在地上，另一脚还没落下。",
+      "直接从厨房起跳，空中打完球再落在外面，可以吗？"
+    ],
+    "p": "匹克球正常相持中，甲乙都刚踩过非截击区。甲只有一脚在区外着地，另一脚还未落地。乙已双脚完全在区外着地。只按离区后截击条件，谁能截？",
+    "ex": "匹克球员从区内起跳，先在空中截击，再双脚落在区外。按离区后截击的时间顺序判断。",
+    "results": [
+      "乙已满足双脚在区外触地条件，甲还要等另一脚也在区外着地。",
+      "犯规。双脚全部在区外触地必须发生在截击之前，事后落在区外来不及补足条件。"
+    ],
+    "key": [
+      "离区后截击",
+      "离区后截击"
+    ],
+    "label": "USA Pickleball 官方规则 2026 · 11.A.3",
+    "url": "https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf?court=2026#page=30",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"21\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">离开非截击区 · 双脚都要在外落地</text><rect x=\"12\" y=\"37\" width=\"160\" height=\"111\" rx=\"4\" fill=\"#d2e5d6\"/><rect x=\"12\" y=\"37\" width=\"50\" height=\"111\" rx=\"0\" fill=\"#a8c5ba\"/><path d=\"M62 37V148\" stroke=\"#fffef6\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M93 73q0 -16 9 -16t9 16l-2 22q0 8 -7 8t-7 -8Z\" stroke=\"#213e3b\" stroke-width=\"1.5\" fill=\"#307667\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M97 76h10M98 81h8\" stroke=\"#fffef6\" stroke-width=\"1.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M141 80q-14 0 -11 24t11 24q14 0 11 -24t-11 -24Z\" stroke=\"#c24c26\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><path d=\"M135 98l12 12M147 98l-12 12\" stroke=\"#c24c26\" stroke-width=\"2.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"92\" y=\"176\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">一脚仍悬空</text><rect x=\"188\" y=\"37\" width=\"160\" height=\"111\" rx=\"4\" fill=\"#d2e5d6\"/><rect x=\"188\" y=\"37\" width=\"50\" height=\"111\" rx=\"0\" fill=\"#a8c5ba\"/><path d=\"M238 37V148\" stroke=\"#fffef6\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M269 73q0 -16 9 -16t9 16l-2 22q0 8 -7 8t-7 -8Z\" stroke=\"#213e3b\" stroke-width=\"1.5\" fill=\"#307667\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M273 76h10M274 81h8\" stroke=\"#fffef6\" stroke-width=\"1.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M308 96q0 -16 9 -16t9 16l-2 22q0 8 -7 8t-7 -8Z\" stroke=\"#213e3b\" stroke-width=\"1.5\" fill=\"#307667\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M312 99h10M313 104h8\" stroke=\"#fffef6\" stroke-width=\"1.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"268\" y=\"176\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">双脚区外着地</text>",
+    "id": 101444,
+    "ch": 5,
+    "topics": [
+      "网前判定",
+      "恢复位置"
+    ]
+  },
+  {
+    "cn": "单打发球方位",
+    "en": "Singles Serving Position",
+    "path": [
+      "匹克球"
+    ],
+    "alias": "单数左区 双数右区 匹克球站位",
+    "intent": "比分五比四，轮到我发球，该站哪一边",
+    "desc": "单打依据发球方自己的分数决定左右发球位置，零或偶数从右侧，奇数从左侧。",
+    "why": "以球员各自面向球网时的左右为准。两人的同名发球区在俯视图里呈对角关系。只查发球者的分数，标准计分中他赢一分就换边继续发球，输掉回合则交出发球权。",
+    "flow": [
+      "锁定发球者",
+      "判断奇偶",
+      "对角找落点"
+    ],
+    "names": [
+      "五比四站位",
+      "得分后换位"
+    ],
+    "plain": [
+      "我有五分对方四分，是看谁的分数选左右？",
+      "从右边发球赢了第一分，还在右边发吗？"
+    ],
+    "p": "标准全场匹克球单打，发球方 5 分、接发方 4 分。按单打发球方位规则确认起始侧和目标接发区，左右均从各自视角判断。",
+    "ex": "标准计分的匹克球单打，发球者从 0 分开始，赢下本回合。按单打发球方位规则判断下次由谁从哪边发。",
+    "results": [
+      "发球者 5 分为奇数，从左侧发向对方左侧接发区，俯视恰为对角。",
+      "原发球者得到 1 分，继续发球，改从左侧发向对方左侧接发区。"
+    ],
+    "key": [
+      "单打发球方位",
+      "单打发球方位"
+    ],
+    "label": "USA Pickleball 官方规则 2026 · 5.A.1–5.A.3",
+    "url": "https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf?court=2026#page=17",
+    "reviewed": "2026-12-28",
+    "visual": "<rect x=\"26\" y=\"30\" width=\"308\" height=\"140\" rx=\"1\" fill=\"#307667\"/><rect x=\"131\" y=\"30\" width=\"98\" height=\"140\" rx=\"0\" fill=\"#a8c5ba\"/><path d=\"M131 30V170M229 30V170M26 100H131M229 100H334\" stroke=\"#fffef6\" stroke-width=\"2.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M180 25V175\" stroke=\"#213e3b\" stroke-width=\"3.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"230\" y=\"101\" width=\"103\" height=\"68\" rx=\"0\" fill=\"#d2e5d6\"/><circle cx=\"13\" cy=\"62\" r=\"10\" fill=\"#c24c26\" stroke=\"#213e3b\" stroke-width=\"1\"/><path d=\"M27 62L284 133\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(284 133) rotate(15.44)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"284\" cy=\"133\" r=\"8\" fill=\"#f9c632\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"281.36\" cy=\"130.36\" r=\"1.3\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"287.2\" cy=\"134\" r=\"1.2\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><text x=\"79\" y=\"53\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#fffef6\">左区发球</text><text x=\"277\" y=\"156\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#213e3b\">对方左区</text><text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">单打 · 发球方 5 分，接发方 4 分</text>",
+    "id": 101445,
+    "ch": 5,
+    "topics": [
+      "发球规则",
+      "单双分站位"
+    ]
+  },
+  {
+    "cn": "匹克球擦网发球",
+    "en": "Net-Cord Serve in Pickleball",
+    "path": [
+      "匹克球"
+    ],
+    "alias": "擦网发球 发球蹭网 发球触网",
+    "intent": "发球蹭到网带后还落在对角区，是否重发",
+    "desc": "发球碰网后仍可以继续有效，取决于是否越过非截击区并落入正确接发区。",
+    "why": "先看碰的是球网本身，还是网柱等支撑构件。仅擦网带且其他发球条件都满足时，继续跟球找到第一次落地的位置。越过非截击区落在正确接发区便继续比赛，落入网前区则发球失误。",
+    "flow": [
+      "认触网部位",
+      "跟第一落点",
+      "核对接发区"
+    ],
+    "names": [
+      "擦网后进区",
+      "被网带挡短"
+    ],
+    "plain": [
+      "球碰网带后飞过去了，正好落到正确的斜对面，还要重发吗？",
+      "同样是碰了一下网，这次球就掉在对面网脚附近了。"
+    ],
+    "p": "按 USA Pickleball 2026 规则判断匹克球擦网发球。球只触网带，越过非截击区，落入正确对角接发区内，动作其余条件合规。如何继续？",
+    "ex": "匹克球擦网发球后，球落在对方非截击区内，未到接发区。按标准规则指出失误原因与责任方。",
+    "results": [
+      "发球有效，接发方按正常程序回击，无须重发。",
+      "发球方失误。发球落入非截击区，没有到达正确的接发区。"
+    ],
+    "key": [
+      "匹克球擦网发球",
+      "匹克球擦网发球"
+    ],
+    "label": "USA Pickleball 官方规则 2026 · 7.E、7.E.2",
+    "url": "https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf?court=2026#page=23",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"21\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">发球擦网 · 看最终落点</text><path d=\"M18 150H342\" stroke=\"#213e3b\" stroke-width=\"2.4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"177\" y=\"94\" width=\"6\" height=\"56\" rx=\"0\" fill=\"#307667\"/><path d=\"M174 93H185\" stroke=\"#213e3b\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M24 96Q118 10 180 87Q224 56 302 144\" stroke=\"#c24c26\" stroke-width=\"2.4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"87\" r=\"6\" fill=\"#f9c632\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"178.02\" cy=\"85.02\" r=\"1.3\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"182.4\" cy=\"88\" r=\"1.2\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"302\" cy=\"144\" r=\"6\" fill=\"#f9c632\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"300.02\" cy=\"142.02\" r=\"1.3\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"304.4\" cy=\"145\" r=\"1.2\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><rect x=\"183\" y=\"152\" width=\"47\" height=\"14\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"230\" y=\"152\" width=\"112\" height=\"14\" rx=\"1\" fill=\"#307667\"/><text x=\"187\" y=\"57\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">触网带</text><text x=\"277\" y=\"185\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">越过非截击区</text>",
+    "id": 101446,
+    "ch": 5,
+    "topics": [
+      "发球规则",
+      "发球落点"
+    ]
+  },
+  {
+    "cn": "匹克球压线判定",
+    "en": "Pickleball Line Calls",
+    "path": [
+      "匹克球"
+    ],
+    "alias": "压非截击区线 边线判罚 匹克球界内",
+    "intent": "落在同一条白线上，为什么发球和相持的判法不同",
+    "desc": "发球须越过非截击区线，普通回球则可合法落在场内的这条线上。",
+    "why": "先标出这是哪条线，再区分发球和相持回球。正确接发区包括与其相邻的中线、底线和边线，但靠网的非截击区线属于网前区。普通回球落在对方场内的这条线上仍属界内。",
+    "flow": [
+      "辨发球回球",
+      "认压线位置",
+      "判有效性"
+    ],
+    "names": [
+      "同一位置两种判定",
+      "压到中线"
+    ],
+    "plain": [
+      "两次都落到厨房线，一次发球、一次普通回球，有区别吗？",
+      "发球没有完全落到斜对角，正好压到中线，是否出界？"
+    ],
+    "p": "按匹克球压线判定，甲的发球首次落在对方非截击区线上，乙的普通相持回球首次落在同一位置。其余条件正常，分别如何判？",
+    "ex": "按照匹克球压线判定，发球已完全越过对方非截击区，第一落点压在正确接发区一侧的中线上，远离底线。算界内吗？",
+    "results": [
+      "甲发球失误，球压非截击区线。乙是相持回球，这个位置在对方场内，属于界内球。",
+      "算界内。中线是接发区的一部分，落点已经越过非截击区线。"
+    ],
+    "key": [
+      "匹克球压线判定",
+      "匹克球压线判定"
+    ],
+    "label": "USA Pickleball 官方规则 2026 · 8.B–8.C、3.A.4.f",
+    "url": "https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf?court=2026#page=24",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"21\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">同一条非截击区线 · 区分发球与回球</text><rect x=\"13\" y=\"37\" width=\"158\" height=\"102\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"66\" y=\"37\" width=\"105\" height=\"102\" rx=\"0\" fill=\"#307667\"/><path d=\"M66 37V139M66 88H171\" stroke=\"#fffef6\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"66\" cy=\"67\" r=\"9\" fill=\"#f9c632\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"63.03\" cy=\"64.03\" r=\"1.3\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"69.6\" cy=\"68\" r=\"1.2\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><path d=\"M113 62l12 12M125 62l-12 12\" stroke=\"#c24c26\" stroke-width=\"2.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"92\" y=\"168\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">发球压线 · 失误</text><rect x=\"189\" y=\"37\" width=\"158\" height=\"102\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"242\" y=\"37\" width=\"105\" height=\"102\" rx=\"0\" fill=\"#307667\"/><path d=\"M242 37V139M242 88H347\" stroke=\"#fffef6\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"242\" cy=\"67\" r=\"9\" fill=\"#f9c632\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"239.03\" cy=\"64.03\" r=\"1.3\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"245.6\" cy=\"68\" r=\"1.2\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><path d=\"M286 67l6 6l12 -14\" stroke=\"#fffef6\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"268\" y=\"168\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">相持压线 · 界内</text>",
+    "id": 101447,
+    "ch": 5,
+    "topics": [
+      "发球规则",
+      "发球落点"
+    ]
+  },
+  {
+    "cn": "匹克球双打报分",
+    "en": "Doubles Score Call",
+    "path": [
+      "匹克球"
+    ],
+    "alias": "三位报分 发球员序号 零零二",
+    "intent": "为什么两队比赛，发球员却要报三个数字",
+    "desc": "标准双打依次报发球队分数、接发球队分数和本轮发球员序号。",
+    "why": "先辨别采用的是传统发球得分制还是每球得分制。标准双打最后一位用一或二区分本轮发球员。开局只有一次发球员机会，所以第一轮从零、零、二开始。",
+    "flow": [
+      "认标准计分",
+      "先报两队分",
+      "再报序号"
+    ],
+    "names": [
+      "辨认 6、4、2",
+      "开局报分"
+    ],
+    "plain": [
+      "听到六、四、二，最后那个二是还差两分吗？",
+      "第一局刚开始，两队都没有分，第三个数字怎么报？"
+    ],
+    "p": "按 USA Pickleball 标准计分的匹克球双打报分规则解释 6、4、2，逐项列出各数字的含义。",
+    "ex": "匹克球双打报分采用标准发球得分制。在本局第一球发出前写出三个数字，并解释末位。",
+    "results": [
+      "6 是发球队分数，4 是接发球队分数，2 表示这一轮的第二发球员在发球。",
+      "报 0、0、2。开局发球者按第二发球员处理，这一轮本方输掉回合就交出发球权。"
+    ],
+    "key": [
+      "匹克球双打报分",
+      "匹克球双打报分"
+    ],
+    "label": "USA Pickleball 官方规则 2026 · 6.B.2、5.B.2",
+    "url": "https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf?court=2026#page=19",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"22\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">标准双打 · 发球方 6 分，接发方 4 分</text><rect x=\"23\" y=\"43\" width=\"84\" height=\"79\" rx=\"7\" fill=\"#213e3b\"/><rect x=\"26\" y=\"46\" width=\"78\" height=\"73\" rx=\"5\" fill=\"#213e3b\"/><text x=\"65\" y=\"96\" text-anchor=\"middle\" font-size=\"35\" font-weight=\"600\" fill=\"#fffef6\">6</text><text x=\"65\" y=\"154\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">发球方</text><circle cx=\"45\" cy=\"175\" r=\"3.2\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"53\" cy=\"175\" r=\"3.2\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"61\" cy=\"175\" r=\"3.2\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"69\" cy=\"175\" r=\"3.2\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"77\" cy=\"175\" r=\"3.2\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"85\" cy=\"175\" r=\"3.2\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><rect x=\"138\" y=\"43\" width=\"84\" height=\"79\" rx=\"7\" fill=\"#213e3b\"/><rect x=\"141\" y=\"46\" width=\"78\" height=\"73\" rx=\"5\" fill=\"#213e3b\"/><text x=\"180\" y=\"96\" text-anchor=\"middle\" font-size=\"35\" font-weight=\"600\" fill=\"#fffef6\">4</text><text x=\"180\" y=\"154\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">接发方</text><circle cx=\"168\" cy=\"175\" r=\"3.2\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"176\" cy=\"175\" r=\"3.2\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"184\" cy=\"175\" r=\"3.2\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"192\" cy=\"175\" r=\"3.2\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><rect x=\"253\" y=\"43\" width=\"84\" height=\"79\" rx=\"7\" fill=\"#213e3b\"/><rect x=\"256\" y=\"46\" width=\"78\" height=\"73\" rx=\"5\" fill=\"#c24c26\"/><text x=\"295\" y=\"96\" text-anchor=\"middle\" font-size=\"35\" font-weight=\"600\" fill=\"#fffef6\">2</text><text x=\"295\" y=\"154\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">第几发球员</text><circle cx=\"285\" cy=\"173\" r=\"7\" fill=\"#a8c5ba\" stroke=\"#213e3b\" stroke-width=\"1\"/><circle cx=\"305\" cy=\"173\" r=\"7\" fill=\"#c24c26\" stroke=\"#213e3b\" stroke-width=\"1\"/>",
+    "id": 101448,
+    "ch": 5,
+    "topics": [
+      "双打计分",
+      "比分顺序"
+    ]
+  },
+  {
+    "cn": "匹克球换发球权",
+    "en": "Pickleball Side Out",
+    "path": [
+      "匹克球"
+    ],
+    "alias": "发球权轮换 换发球方 第二发球员",
+    "intent": "双打输掉一个回合，是搭档接着发还是马上交给对方",
+    "desc": "标准双打常规轮次先由两名搭档依次获得发球机会，第二人失去发球后换队。",
+    "why": "正常换队拿到发球权后，正确站在右侧的人为第一发球员。他输掉回合，由搭档发。第二人也输掉回合，才轮到另一队。整局开头的首个轮次例外，只有第二发球员这一次机会。",
+    "flow": [
+      "认是否开局",
+      "查发球序号",
+      "判断换人换队"
+    ],
+    "names": [
+      "连丢两个回合",
+      "首轮特例"
+    ],
+    "plain": [
+      "开局以后我们拿回发球，接连输两球，谁轮到谁？",
+      "开局第一球就丢了，我搭档怎么没轮到？"
+    ],
+    "p": "标准双打匹克球换发球权后，本队第一发球员输掉第一回合，搭档再输下一回合。分别写两次失利后由谁发球。",
+    "ex": "按标准双打匹克球换发球权规则，本局开局发球方第一球被对手赢下。现在应由哪一队发球，接发方是否因此得分？",
+    "results": [
+      "第一回合后由本队第二发球员发球。第二回合后发球权交给对方，由对方正确站在右侧的第一发球员发球。",
+      "开局发球者已是第二发球员，对方获得发球权。标准计分中接发方赢下这一回合不直接得分。"
+    ],
+    "key": [
+      "匹克球换发球权",
+      "匹克球换发球权"
+    ],
+    "label": "USA Pickleball 官方规则 2026 · 5.B.5–5.B.6、5.B.2、4.A",
+    "url": "https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf?court=2026#page=18",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"22\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">标准双打 · 正常轮次连续输两回合</text><rect x=\"23\" y=\"41\" width=\"90\" height=\"99\" rx=\"1\" fill=\"#a8c5ba\"/><path d=\"M22 91h92\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M68 41v99\" stroke=\"#fffef6\" stroke-width=\"1.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"46\" cy=\"116\" r=\"10\" fill=\"#307667\" stroke=\"#213e3b\" stroke-width=\"1\"/><circle cx=\"90\" cy=\"116\" r=\"10\" fill=\"#307667\" stroke=\"#213e3b\" stroke-width=\"1\"/><circle cx=\"97\" cy=\"108\" r=\"6\" fill=\"#f9c632\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"95.02\" cy=\"106.02\" r=\"1.3\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"99.4\" cy=\"109\" r=\"1.2\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"46\" cy=\"66\" r=\"10\" fill=\"#c24c26\" stroke=\"#213e3b\" stroke-width=\"1\"/><circle cx=\"90\" cy=\"66\" r=\"10\" fill=\"#c24c26\" stroke=\"#213e3b\" stroke-width=\"1\"/><text x=\"68\" y=\"169\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">本方第一人</text><path d=\"M115 90L132 90\" stroke=\"#213e3b\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(132 90) rotate(0.0)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#213e3b\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"136\" y=\"41\" width=\"90\" height=\"99\" rx=\"1\" fill=\"#a8c5ba\"/><path d=\"M135 91h92\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M181 41v99\" stroke=\"#fffef6\" stroke-width=\"1.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"159\" cy=\"116\" r=\"10\" fill=\"#307667\" stroke=\"#213e3b\" stroke-width=\"1\"/><circle cx=\"166\" cy=\"108\" r=\"6\" fill=\"#f9c632\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"164.02\" cy=\"106.02\" r=\"1.3\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"168.4\" cy=\"109\" r=\"1.2\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"203\" cy=\"116\" r=\"10\" fill=\"#307667\" stroke=\"#213e3b\" stroke-width=\"1\"/><circle cx=\"159\" cy=\"66\" r=\"10\" fill=\"#c24c26\" stroke=\"#213e3b\" stroke-width=\"1\"/><circle cx=\"203\" cy=\"66\" r=\"10\" fill=\"#c24c26\" stroke=\"#213e3b\" stroke-width=\"1\"/><text x=\"181\" y=\"169\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">本方第二人</text><path d=\"M228 90L245 90\" stroke=\"#213e3b\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(245 90) rotate(0.0)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#213e3b\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"249\" y=\"41\" width=\"90\" height=\"99\" rx=\"1\" fill=\"#a8c5ba\"/><path d=\"M248 91h92\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M294 41v99\" stroke=\"#fffef6\" stroke-width=\"1.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"272\" cy=\"116\" r=\"10\" fill=\"#307667\" stroke=\"#213e3b\" stroke-width=\"1\"/><circle cx=\"316\" cy=\"116\" r=\"10\" fill=\"#307667\" stroke=\"#213e3b\" stroke-width=\"1\"/><circle cx=\"272\" cy=\"66\" r=\"10\" fill=\"#c24c26\" stroke=\"#213e3b\" stroke-width=\"1\"/><circle cx=\"279\" cy=\"58\" r=\"6\" fill=\"#f9c632\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"277.02\" cy=\"56.02\" r=\"1.3\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"281.4\" cy=\"59\" r=\"1.2\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"316\" cy=\"66\" r=\"10\" fill=\"#c24c26\" stroke=\"#213e3b\" stroke-width=\"1\"/><text x=\"294\" y=\"169\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">换对方发球</text>",
+    "id": 101449,
+    "ch": 5,
+    "topics": [
+      "双打计分",
+      "轮换顺序"
+    ]
+  },
+  {
+    "cn": "绕柱回击",
+    "en": "Around-the-Post Return",
+    "path": [
+      "匹克球"
+    ],
+    "alias": "ATP球 绕网柱击球 柱外回球",
+    "intent": "被拉到边线外，可以把球从网柱外侧绕回去吗",
+    "desc": "从网柱外侧把来球送回对方场内的合法回击路线。",
+    "why": "球网端部附近要分清三条路线。绕过网柱外侧可以，穿过球网和网柱之间的缝隙或从网下穿过会犯规。判断完飞行路径，还要继续核对落点是否在对方场内。",
+    "flow": [
+      "看网柱位置",
+      "追踪球路",
+      "核对落点"
+    ],
+    "names": [
+      "比较两条路线",
+      "落点在边线外"
+    ],
+    "plain": [
+      "一球从柱外绕过，一球从网与柱的缝穿过，两球都进了场。",
+      "球很漂亮地绕过网柱，落地却差了一点。"
+    ],
+    "p": "匹克球正常回合内，甲球绕网柱外侧进入对方场内，乙球穿过网和网柱之间的间隙也落进对方场内。按绕柱回击规则比较。",
+    "ex": "匹克球绕柱回击全程没有碰网柱，也未触及对手，第一落点与对方边线之间有清楚可见的空隙且在外侧。判断得失。",
+    "results": [
+      "甲路线合法。乙从网与网柱之间穿过，击球方犯规，即使落在场内也无效。",
+      "绕柱路径允许，但球首次落在对方场外，回击方失误。"
+    ],
+    "key": [
+      "绕柱回击",
+      "绕柱回击"
+    ],
+    "label": "USA Pickleball 官方规则 2026 · 13.C–13.E、10.C.1",
+    "url": "https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf?court=2026#page=32",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">俯视球网一端 · 比较柱外与柱间两条路线</text><rect x=\"15\" y=\"83\" width=\"330\" height=\"79\" rx=\"1\" fill=\"#d2e5d6\"/><path d=\"M15 83H345\" stroke=\"#307667\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M178 82V162\" stroke=\"#213e3b\" stroke-width=\"6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"178\" cy=\"60\" r=\"8\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><path d=\"M39 105Q134 -27 306 114\" stroke=\"#307667\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M39 105Q177 36 307 114\" stroke=\"#c24c26\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><path d=\"M172 67l12 12M184 67l-12 12\" stroke=\"#c24c26\" stroke-width=\"2.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"39\" cy=\"105\" r=\"6\" fill=\"#f9c632\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"37.02\" cy=\"103.02\" r=\"1.3\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"41.4\" cy=\"106\" r=\"1.2\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"306\" cy=\"114\" r=\"6\" fill=\"#f9c632\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"304.02\" cy=\"112.02\" r=\"1.3\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"308.4\" cy=\"115\" r=\"1.2\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><text x=\"93\" y=\"147\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">回击点</text><text x=\"267\" y=\"147\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">界内落点</text><text x=\"180\" y=\"184\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">绕柱外侧 · 不能穿网柱间隙</text>",
+    "id": 101450,
+    "ch": 5,
+    "topics": [
+      "回合判定",
+      "绕网路线"
+    ]
+  }
+]
