@@ -47,7 +47,7 @@ function card(d){
   <div class="cardtext">
     <div class="tit"><button aria-label="打开${d.cn}">${d.cn}</button><span>${esc(d.en)}</span></div>
     <p>${esc(d.desc)}</p>
-    <div class="cardbase"><span>${d.path[0]}</span><span class="morelink">看例子 ↗</span></div>
+    <div class="cardbase"><span>${esc(d.subject)}</span><span class="morelink">看例子 ↗</span></div>
   </div>
  </section>`
 }
@@ -90,7 +90,7 @@ function search(src,text){
  for(const d of src){
   const title=norm([d.cn,d.en,d.alias,aliases[d.id]].join(' '))
   const phrases=norm([everyday[d.id],d.intent,...d.plain].join(' '))
-  const material=norm([title,phrases,d.desc,d.path.join(''),...d.names,d.why,d.p,d.ex,...d.results].join(' '))
+  const material=norm([title,phrases,d.desc,d.path.join(''),...(d.topics||[]),...d.names,d.why,d.p,d.ex,...d.results].join(' '))
   let score=0
   if(query===norm(d.cn)||query===norm(d.en))score=100
   else if(title.includes(query))score=90
@@ -108,24 +108,85 @@ function search(src,text){
  return hits.sort((a,b)=>b.score-a.score).map(h=>h.d)
 }
 let branch='',dates=[...new Set(all.map(d=>d.date).filter(Boolean))].reverse(),day=dates[0],variant=0,drafts=[]
-function catalogTree(src,k=0,p=''){
- let num=i=>String(i+1).padStart(2,'0')
- if(k===3)return src.map((d,i)=>`<button class="cat depth3" data-leaf="${d.id}"><i>${num(i)}</i>${d.cn}</button>`).join('')
- return [...new Set(src.map(d=>d.path[k]))].map((v,i)=>{
- let key=p+v+'/',items=src.filter(d=>d.path[k]===v),expanded=branch.startsWith(key)
- return `<button class="cat depth${k} ${branch===key?'on':''}" data-node="${key}" aria-expanded="${expanded}"><i>${num(i)}</i>${v}<small>${items.length}</small>${icon('down')}</button>`+(expanded?catalogTree(items,k+1,key):'')
- }).join('')
+// A node can have both direct entries and further categories. Keep paths
+// independent of the current search results so selections stay predictable.
+const subjectOrder=new Map(chapters.subjects.map((name,i)=>[name,i]))
+const bySubject=[...all].sort((a,b)=>subjectOrder.get(a.subject)-subjectOrder.get(b.subject))
+function groupCards(cards){
+ const node=()=>({children:new Map,terms:[],count:0})
+ const root=node()
+ for(const d of cards){
+  let group=root
+  group.count++
+  for(const name of d.path){
+   if(!group.children.has(name))group.children.set(name,node())
+   group=group.children.get(name)
+   group.count++
+  }
+  group.terms.push(d)
+ }
+ return root
+}
+const directory=groupCards(bySubject)
+function catalogTree(root,selected){
+ const num=i=>String(i+1).padStart(2,'0')
+ const html=[],todo=[{group:root,path:'',level:0}]
+ while(todo.length){
+  const {group,path,level,row}=todo.pop()
+  if(row)html.push(row)
+  if(!group)continue
+  const entries=group.terms.map((d,i)=>
+   `<button class="cat term" style="--level:${level}" data-leaf="${d.id}"><i>${num(i)}</i><span>${esc(d.cn)}</span></button>`).join('')
+  if(entries)todo.push({row:entries})
+  const children=[...group.children]
+  for(let i=children.length-1;i>=0;i--){
+   const [name,child]=children[i],id=path+name+'/',expanded=selected.startsWith(id)
+   const cls='cat '+(level?'sub ':'')+(selected===id?'on':'')
+   const row=`<button class="${cls}" style="--level:${level}" data-node="${esc(id)}" aria-expanded="${expanded}"${selected===id?' aria-current="true"':''}><i>${num(i)}</i><span>${esc(name)}</span><small>${child.count}</small>${icon('down')}</button>`
+   todo.push({row,level:level+1,path:id,group:expanded?child:null})
+  }
+ }
+ return html.join('')
+}
+function breadcrumbs(parts){
+ let path=''
+ return ['全部专业',...parts].map((name,i)=>{
+  if(i)path+=name+'/'
+  return `<button data-path="${esc(path)}">${esc(name)}</button>`
+ }).join('<span aria-hidden="true">›</span>')
+}
+function choosePath(next,source){
+ const mobile=$('filter').open
+ const wasKeyboard=document.activeElement===source
+ branch=next
+ limit=18
+ render()
+ if(mobile&&!next)$('filter').close()
+ if(!mobile||!next)jumpGallery()
+ const panel=mobile&&next?$('mcat'):$('cat')
+ const button=[...panel.querySelectorAll('[data-node]')].find(b=>b.dataset.node===next)
+ if(button&&button.offsetWidth){
+  if(wasKeyboard)button.focus({preventScroll:true})
+  const area=mobile&&next?panel:panel.parentElement
+  const top=button.getBoundingClientRect().top-area.getBoundingClientRect().top
+  if(top<38||top+155>area.clientHeight)area.scrollTop+=top-67
+ }
 }
 function render(){
  $('nSave').textContent=marks.size||''
  for(let b of document.querySelectorAll('nav button,.save'))b.classList.toggle('on',b.dataset.nav===page)
  let src=page==='daily'?all.filter(d=>d.date===day):page==='save'?all.filter(d=>marks.has(d.id)):all
  let full=q?search(src,q):src
- rows=full.filter(d=>(d.path.join('/')+'/').startsWith(branch))
+ const tree=full===all?directory:groupCards([...full].sort((a,b)=>subjectOrder.get(a.subject)-subjectOrder.get(b.subject)))
+ if(branch&&!full.some(d=>(d.path.join('/')+'/').startsWith(branch)))branch=''
+ rows=branch?full.filter(d=>(d.path.join('/')+'/').startsWith(branch)):full
  if(!q&&!branch&&page==='all')rows=order
 
- let cats=`<button class="cat ${branch?'':'on'}" data-node="">${icon('grid')} 全部专业<small>${full.length}</small></button>`+catalogTree(full)
+ let cats=`<button class="cat ${branch?'':'on'}" data-node="">${icon('grid')} 全部专业<small>${full.length}</small></button>`+catalogTree(tree,branch)
  $('cat').innerHTML=$('mcat').innerHTML=cats
+ $('filter').querySelector('.done').textContent=`查看 ${rows.length} 条词条`
+ const trail=branch?branch.slice(0,-1).split('/').slice(0,-1):[]
+ $('trail').innerHTML=branch?breadcrumbs(trail):''
  $('heading').textContent=branch?branch.split('/').at(-2):q?'搜索结果':({all:'全部词条',save:'我的收藏',daily:'每日上新'})[page]
  $('total').textContent=rows.length
  $('random').hidden=rows.length<2
@@ -153,10 +214,22 @@ document.addEventListener('click',e=>{
  if(data.nav)return navigate(data.nav)
  if(data.fav)return fav(+data.fav)
  if(data.step)return step(+data.step)
- if(b?.hasAttribute('data-close'))return b.closest('dialog').close()
+ if(b?.hasAttribute('data-close')){
+  b.closest('dialog').close()
+  if(b.classList.contains('done'))jumpGallery()
+  return
+ }
+ if(data.path!==undefined){
+  if(dlg.open){
+   dlg.close()
+   if(page==='all')input.value=q=''
+  }
+  return choosePath(data.path,b)
+ }
  if(data.node!==undefined){
- branch=branch.startsWith(data.node)&&data.node?data.node.split('/').slice(0,-2).map(t=>t+'/').join(''):data.node
- limit=18;render();if(!data.node)$('filter').close();if(!$('filter').open)jumpGallery();return
+  const path=data.node
+  const next=path===branch?path.slice(0,path.lastIndexOf('/',path.length-2)+1):path
+  return choosePath(next,b)
  }
  if(data.leaf){$('filter').close();return openCard(+data.leaf)}
  if(data.v!==undefined)return switchPrompt(+data.v)
@@ -169,7 +242,11 @@ document.addEventListener('click',e=>{
  case 'up':window.scrollTo(0,0);break
  case 'edit':editMode($('prompt').hidden);break
  case 'compare':toggleComparison();break
- case 'category':$('filter').showModal();break
+ case 'category':
+  $('filter').showModal()
+  if(!branch)$('mcat').scrollTop=0
+  else $('mcat').querySelector('[aria-current]')?.scrollIntoView({block:'nearest'})
+  break
  case 'copyPrompt':copy($('prompt').value,b);break
  case 'undo':$('prompt').value=library[active-1][variant?'ex':'p'];editMode(false);break
  case 'zoom':enlargeDiagram();break

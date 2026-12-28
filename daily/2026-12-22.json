@@ -3,9 +3,7 @@
     "cn": "潮差",
     "en": "Tidal Range",
     "path": [
-      "海洋观测",
-      "潮汐观测",
-      "潮位读数"
+      "海洋观测"
     ],
     "alias": "高低潮位差",
     "label": "NOAA · 潮汐与潮流术语表 · Tidal Range",
@@ -36,15 +34,17 @@
     "key": [
       "潮差",
       "潮差"
+    ],
+    "topics": [
+      "潮汐观测",
+      "潮位读数"
     ]
   },
   {
     "cn": "潮汐日不等",
     "en": "Diurnal Inequality",
     "path": [
-      "海洋观测",
-      "潮汐观测",
-      "潮位读数"
+      "海洋观测"
     ],
     "alias": "日潮不等",
     "label": "NOAA · 潮汐与潮流术语表 · Diurnal Inequality",
@@ -75,15 +75,17 @@
     "key": [
       "潮汐日不等",
       "潮汐日不等"
+    ],
+    "topics": [
+      "潮汐观测",
+      "潮位读数"
     ]
   },
   {
     "cn": "太阴日",
     "en": "Lunar Day",
     "path": [
-      "海洋观测",
-      "潮汐观测",
-      "时间基准"
+      "海洋观测"
     ],
     "alias": "潮汐日",
     "label": "NOAA · 太阴日与潮汐",
@@ -114,15 +116,17 @@
     "key": [
       "太阴日",
       "太阴日"
+    ],
+    "topics": [
+      "潮汐观测",
+      "时间基准"
     ]
   },
   {
     "cn": "全日潮",
     "en": "Diurnal Tide",
     "path": [
-      "海洋观测",
-      "潮汐观测",
-      "潮型辨认"
+      "海洋观测"
     ],
     "alias": "一日一潮",
     "label": "NOAA · 潮型与周期",
@@ -153,15 +157,17 @@
     "key": [
       "全日潮",
       "全日潮"
+    ],
+    "topics": [
+      "潮汐观测",
+      "潮型辨认"
     ]
   },
   {
     "cn": "半日潮",
     "en": "Semidiurnal Tide",
     "path": [
-      "海洋观测",
-      "潮汐观测",
-      "潮型辨认"
+      "海洋观测"
     ],
     "alias": "正规半日潮",
     "label": "NOAA · 潮型与周期",
@@ -192,15 +198,17 @@
     "key": [
       "半日潮",
       "半日潮"
+    ],
+    "topics": [
+      "潮汐观测",
+      "潮型辨认"
     ]
   },
   {
     "cn": "混合半日潮",
     "en": "Mixed Semidiurnal Tide",
     "path": [
-      "海洋观测",
-      "潮汐观测",
-      "潮型辨认"
+      "海洋观测"
     ],
     "alias": "不正规半日潮",
     "label": "NOAA · 潮型与周期",
@@ -231,15 +239,17 @@
     "key": [
       "混合半日潮",
       "混合半日潮"
+    ],
+    "topics": [
+      "潮汐观测",
+      "潮型辨认"
     ]
   },
   {
     "cn": "大潮",
     "en": "Spring Tide",
     "path": [
-      "海洋观测",
-      "潮汐观测",
-      "月相与潮差"
+      "海洋观测"
     ],
     "alias": "朔望大潮",
     "label": "NOAA · 大潮与小潮",
@@ -270,15 +280,17 @@
     "key": [
       "大潮",
       "大潮"
+    ],
+    "topics": [
+      "潮汐观测",
+      "月相与潮差"
     ]
   },
   {
     "cn": "小潮",
     "en": "Neap Tide",
     "path": [
-      "海洋观测",
-      "潮汐观测",
-      "月相与潮差"
+      "海洋观测"
     ],
     "alias": "弦月小潮",
     "label": "NOAA · 大潮与小潮",
@@ -309,15 +321,17 @@
     "key": [
       "小潮",
       "小潮"
+    ],
+    "topics": [
+      "潮汐观测",
+      "月相与潮差"
     ]
   },
   {
     "cn": "潮流",
     "en": "Tidal Current",
     "path": [
-      "海洋观测",
-      "潮汐观测",
-      "水流方向"
+      "海洋观测"
     ],
     "alias": "潮汐流",
     "label": "NOAA · 潮汐与潮流术语表 · Tidal Current",
@@ -348,15 +362,17 @@
     "key": [
       "潮流",
       "潮流"
+    ],
+    "topics": [
+      "潮汐观测",
+      "水流方向"
     ]
   },
   {
     "cn": "憩流",
     "en": "Slack Water",
     "path": [
-      "海洋观测",
-      "潮汐观测",
-      "水流方向"
+      "海洋观测"
     ],
     "alias": "憩流期",
     "label": "NOAA · 潮汐与潮流的关系",
@@ -387,15 +403,17 @@
     "key": [
       "憩流",
       "憩流"
+    ],
+    "topics": [
+      "潮汐观测",
+      "水流方向"
     ]
   },
   {
     "cn": "基线",
     "en": "Baseline",
     "path": [
-      "字体设计",
-      "西文字形",
-      "高度参照"
+      "字体设计"
     ],
     "alias": "字母基准线",
     "intent": "为什么有些字母下面拖着尾巴还能排齐",
@@ -426,15 +444,17 @@
     ],
     "label": "Monotype · Baseline",
     "url": "https://www.monotype.com/resources/expertise/typography-terms-and-definitions",
-    "reviewed": "2026-12-22"
+    "reviewed": "2026-12-22",
+    "topics": [
+      "西文字形",
+      "高度参照"
+    ]
   },
   {
     "cn": "x 高度",
     "en": "X-height",
     "path": [
-      "字体设计",
-      "西文字形",
-      "高度参照"
+      "字体设计"
     ],
     "alias": "小写字母主体高度",
     "intent": "两个字体字号明明一样为什么小写字看着大小不同",
@@ -465,15 +485,17 @@
     ],
     "label": "Monotype · X-height",
     "url": "https://www.monotype.com/resources/expertise/typography-terms-and-definitions",
-    "reviewed": "2026-12-22"
+    "reviewed": "2026-12-22",
+    "topics": [
+      "西文字形",
+      "高度参照"
+    ]
   },
   {
     "cn": "大写高度",
     "en": "Cap Height",
     "path": [
-      "字体设计",
-      "西文字形",
-      "高度参照"
+      "字体设计"
     ],
     "alias": "大写字母高度",
     "intent": "英文全大写标志该量到哪里",
@@ -504,15 +526,17 @@
     ],
     "label": "Monotype · Cap Height",
     "url": "https://www.monotype.com/resources/expertise/typography-terms-and-definitions",
-    "reviewed": "2026-12-22"
+    "reviewed": "2026-12-22",
+    "topics": [
+      "西文字形",
+      "高度参照"
+    ]
   },
   {
     "cn": "升部",
     "en": "Ascender",
     "path": [
-      "字体设计",
-      "西文字形",
-      "上下伸展"
+      "字体设计"
     ],
     "alias": "上伸部",
     "intent": "小写字母里高出来的竖笔叫什么",
@@ -543,15 +567,17 @@
     ],
     "label": "Monotype · Ascender",
     "url": "https://www.monotype.com/resources/expertise/typography-terms-and-definitions",
-    "reviewed": "2026-12-22"
+    "reviewed": "2026-12-22",
+    "topics": [
+      "西文字形",
+      "上下伸展"
+    ]
   },
   {
     "cn": "降部",
     "en": "Descender",
     "path": [
-      "字体设计",
-      "西文字形",
-      "上下伸展"
+      "字体设计"
     ],
     "alias": "下伸部",
     "intent": "为什么字母 p 和 y 的底下总被切掉",
@@ -582,15 +608,17 @@
     ],
     "label": "Monotype · Descender",
     "url": "https://www.monotype.com/resources/expertise/typography-terms-and-definitions",
-    "reviewed": "2026-12-22"
+    "reviewed": "2026-12-22",
+    "topics": [
+      "西文字形",
+      "上下伸展"
+    ]
   },
   {
     "cn": "字腔",
     "en": "Counter",
     "path": [
-      "字体设计",
-      "西文字形",
-      "留白与开口"
+      "字体设计"
     ],
     "alias": "字怀",
     "intent": "字母中间的白洞变小怎么办",
@@ -621,15 +649,17 @@
     ],
     "label": "Monotype · Counter",
     "url": "https://www.monotype.com/resources/expertise/typography-terms-and-definitions",
-    "reviewed": "2026-12-22"
+    "reviewed": "2026-12-22",
+    "topics": [
+      "西文字形",
+      "留白与开口"
+    ]
   },
   {
     "cn": "字腔开口",
     "en": "Aperture",
     "path": [
-      "字体设计",
-      "西文字形",
-      "留白与开口"
+      "字体设计"
     ],
     "alias": "字形开口",
     "intent": "小写 c 看起来像 o 怎么改",
@@ -660,15 +690,17 @@
     ],
     "label": "Monotype · Aperture",
     "url": "https://www.monotype.com/resources/expertise/typography-terms-and-definitions",
-    "reviewed": "2026-12-22"
+    "reviewed": "2026-12-22",
+    "topics": [
+      "西文字形",
+      "留白与开口"
+    ]
   },
   {
     "cn": "衬线",
     "en": "Serif",
     "path": [
-      "字体设计",
-      "西文字形",
-      "笔画结构"
+      "字体设计"
     ],
     "alias": "字脚",
     "intent": "英文字母笔画末端的小脚叫什么",
@@ -699,15 +731,17 @@
     ],
     "label": "Monotype · Serif",
     "url": "https://www.monotype.com/resources/expertise/typography-terms-and-definitions",
-    "reviewed": "2026-12-22"
+    "reviewed": "2026-12-22",
+    "topics": [
+      "西文字形",
+      "笔画结构"
+    ]
   },
   {
     "cn": "连接横画",
     "en": "Crossbar",
     "path": [
-      "字体设计",
-      "西文字形",
-      "笔画结构"
+      "字体设计"
     ],
     "alias": "横杠",
     "intent": "怎么描述 A 和 H 中间那一横",
@@ -738,15 +772,17 @@
     ],
     "label": "Monotype · Crossbar",
     "url": "https://www.monotype.com/resources/expertise/typography-terms-and-definitions",
-    "reviewed": "2026-12-22"
+    "reviewed": "2026-12-22",
+    "topics": [
+      "西文字形",
+      "笔画结构"
+    ]
   },
   {
     "cn": "视觉补偿量",
     "en": "Overshoot",
     "path": [
-      "字体设计",
-      "西文字形",
-      "笔画结构"
+      "字体设计"
     ],
     "alias": "字形超出量",
     "intent": "圆的 O 跟方的 H 一样高为什么看起来更矮",
@@ -777,16 +813,18 @@
     ],
     "label": "Monotype · Overshoot",
     "url": "https://www.monotype.com/resources/expertise/typography-terms-and-definitions",
-    "reviewed": "2026-12-22"
+    "reviewed": "2026-12-22",
+    "topics": [
+      "西文字形",
+      "笔画结构"
+    ]
   },
   {
     "cn": "编织密度",
     "en": "Knitting Gauge",
     "alias": "针行密度 小样密度",
     "path": [
-      "棒针编织",
-      "图样读法",
-      "尺寸与针数"
+      "棒针编织"
     ],
     "label": "Craft Yarn Council · 针织说明与密度",
     "url": "https://www.craftyarncouncil.com/node/81",
@@ -816,6 +854,10 @@
     "key": [
       "编织密度",
       "编织密度"
+    ],
+    "topics": [
+      "图样读法",
+      "尺寸与针数"
     ]
   },
   {
@@ -823,9 +865,7 @@
     "en": "Cast On",
     "alias": "CO 建立起始针目",
     "path": [
-      "棒针编织",
-      "图样读法",
-      "尺寸与针数"
+      "棒针编织"
     ],
     "label": "Craft Yarn Council · 棒针图样读法",
     "url": "https://www.craftyarncouncil.com/standards/how-to-read-knitting-pattern",
@@ -855,6 +895,10 @@
     "key": [
       "起针",
       "起针"
+    ],
+    "topics": [
+      "图样读法",
+      "尺寸与针数"
     ]
   },
   {
@@ -862,9 +906,7 @@
     "en": "Pattern Repeat",
     "alias": "花样重复 单元花 rep",
     "path": [
-      "棒针编织",
-      "图样读法",
-      "重复符号"
+      "棒针编织"
     ],
     "label": "Craft Yarn Council · 棒针图样读法",
     "url": "https://www.craftyarncouncil.com/standards/how-to-read-knitting-pattern",
@@ -894,6 +936,10 @@
     "key": [
       "花样循环",
       "花样循环"
+    ],
+    "topics": [
+      "图样读法",
+      "重复符号"
     ]
   },
   {
@@ -901,9 +947,7 @@
     "en": "Stockinette Stitch",
     "alias": "平针组织 St st 正面下针",
     "path": [
-      "棒针编织",
-      "织物纹理",
-      "平整表面"
+      "棒针编织"
     ],
     "label": "Craft Yarn Council · 棒针图样读法",
     "url": "https://www.craftyarncouncil.com/standards/how-to-read-knitting-pattern",
@@ -933,6 +977,10 @@
     "key": [
       "正面平针",
       "正面平针"
+    ],
+    "topics": [
+      "织物纹理",
+      "平整表面"
     ]
   },
   {
@@ -940,9 +988,7 @@
     "en": "Garter Stitch",
     "alias": "起伏针 来回下针",
     "path": [
-      "棒针编织",
-      "织物纹理",
-      "双面纹理"
+      "棒针编织"
     ],
     "label": "Craft Yarn Council · 棒针图样读法",
     "url": "https://www.craftyarncouncil.com/standards/how-to-read-knitting-pattern",
@@ -972,6 +1018,10 @@
     "key": [
       "搓板针",
       "搓板针"
+    ],
+    "topics": [
+      "织物纹理",
+      "双面纹理"
     ]
   },
   {
@@ -979,9 +1029,7 @@
     "en": "2×2 Ribbing",
     "alias": "双螺纹 两下两上 2×2罗纹",
     "path": [
-      "棒针编织",
-      "织物纹理",
-      "弹性竖纹"
+      "棒针编织"
     ],
     "label": "Craft Yarn Council · 棒针图样读法",
     "url": "https://www.craftyarncouncil.com/standards/how-to-read-knitting-pattern",
@@ -1011,6 +1059,10 @@
     "key": [
       "双罗纹",
       "双罗纹"
+    ],
+    "topics": [
+      "织物纹理",
+      "弹性竖纹"
     ]
   },
   {
@@ -1018,9 +1070,7 @@
     "en": "Yarn Over",
     "alias": "YO 空加针 挂线加针",
     "path": [
-      "棒针编织",
-      "针数变化",
-      "加针方法"
+      "棒针编织"
     ],
     "label": "Knit Picks · 绕线加针图解",
     "url": "https://tutorials.knitpicks.com/yarn-over-increase/",
@@ -1050,6 +1100,10 @@
     "key": [
       "绕线加针",
       "绕线加针"
+    ],
+    "topics": [
+      "针数变化",
+      "加针方法"
     ]
   },
   {
@@ -1057,9 +1111,7 @@
     "en": "Knit Front and Back",
     "alias": "KFB 一针织两针",
     "path": [
-      "棒针编织",
-      "针数变化",
-      "加针方法"
+      "棒针编织"
     ],
     "label": "Craft Yarn Council · 棒针缩写标准",
     "url": "https://www.craftyarncouncil.com/standards/knitting-abbreviations",
@@ -1089,6 +1141,10 @@
     "key": [
       "前后针加针",
       "前后针加针"
+    ],
+    "topics": [
+      "针数变化",
+      "加针方法"
     ]
   },
   {
@@ -1096,9 +1152,7 @@
     "en": "Knit Two Together",
     "alias": "K2tog 右倾下针二并一",
     "path": [
-      "棒针编织",
-      "针数变化",
-      "减针方向"
+      "棒针编织"
     ],
     "label": "Craft Yarn Council · 棒针缩写标准",
     "url": "https://www.craftyarncouncil.com/standards/knitting-abbreviations",
@@ -1128,6 +1182,10 @@
     "key": [
       "右倾并针",
       "右倾并针"
+    ],
+    "topics": [
+      "针数变化",
+      "减针方向"
     ]
   },
   {
@@ -1135,9 +1193,7 @@
     "en": "Centered Double Decrease",
     "alias": "S2KP2 中上三并一",
     "path": [
-      "棒针编织",
-      "针数变化",
-      "减针方向"
+      "棒针编织"
     ],
     "label": "Craft Yarn Council · 棒针缩写标准",
     "url": "https://www.craftyarncouncil.com/standards/knitting-abbreviations",
@@ -1167,15 +1223,17 @@
     "key": [
       "居中双减针",
       "居中双减针"
+    ],
+    "topics": [
+      "针数变化",
+      "减针方向"
     ]
   },
   {
     "cn": "代数记谱法",
     "en": "Algebraic Notation",
     "path": [
-      "国际象棋",
-      "棋盘与复盘",
-      "读写棋谱"
+      "国际象棋"
     ],
     "alias": "国际象棋坐标记谱",
     "label": "FIDE · 国际象棋规则 附录 C.2–C.9",
@@ -1206,15 +1264,17 @@
     "key": [
       "代数记谱法",
       "代数记谱法"
+    ],
+    "topics": [
+      "棋盘与复盘",
+      "读写棋谱"
     ]
   },
   {
     "cn": "记谱消歧",
     "en": "Move Disambiguation",
     "path": [
-      "国际象棋",
-      "棋盘与复盘",
-      "读写棋谱"
+      "国际象棋"
     ],
     "alias": "同类棋子区分记法",
     "label": "FIDE · 国际象棋规则 附录 C.10",
@@ -1245,15 +1305,17 @@
     "key": [
       "记谱消歧",
       "记谱消歧"
+    ],
+    "topics": [
+      "棋盘与复盘",
+      "读写棋谱"
     ]
   },
   {
     "cn": "斜线",
     "en": "Diagonal",
     "path": [
-      "国际象棋",
-      "棋盘与复盘",
-      "识别线路"
+      "国际象棋"
     ],
     "alias": "棋盘对角线",
     "label": "FIDE · 国际象棋规则 第 2.4、3.2、3.5 条",
@@ -1284,15 +1346,17 @@
     "key": [
       "斜线",
       "斜线"
+    ],
+    "topics": [
+      "棋盘与复盘",
+      "识别线路"
     ]
   },
   {
     "cn": "王车易位",
     "en": "Castling",
     "path": [
-      "国际象棋",
-      "特殊着法",
-      "王与车"
+      "国际象棋"
     ],
     "alias": "短易位 长易位",
     "label": "FIDE · 国际象棋规则 第 3.8.2 条、附录 C.13",
@@ -1323,15 +1387,17 @@
     "key": [
       "王车易位",
       "王车易位"
+    ],
+    "topics": [
+      "特殊着法",
+      "王与车"
     ]
   },
   {
     "cn": "吃过路兵",
     "en": "En Passant",
     "path": [
-      "国际象棋",
-      "特殊着法",
-      "兵的特殊走法"
+      "国际象棋"
     ],
     "alias": "过路兵吃法",
     "label": "FIDE · 国际象棋规则 第 3.7.3.1–3.7.3.2 条",
@@ -1362,15 +1428,17 @@
     "key": [
       "吃过路兵",
       "吃过路兵"
+    ],
+    "topics": [
+      "特殊着法",
+      "兵的特殊走法"
     ]
   },
   {
     "cn": "兵的升变",
     "en": "Pawn Promotion",
     "path": [
-      "国际象棋",
-      "特殊着法",
-      "兵的特殊走法"
+      "国际象棋"
     ],
     "alias": "兵升变",
     "label": "FIDE · 国际象棋规则 第 3.7.3.3–3.7.3.5 条",
@@ -1401,15 +1469,17 @@
     "key": [
       "兵的升变",
       "兵的升变"
+    ],
+    "topics": [
+      "特殊着法",
+      "兵的特殊走法"
     ]
   },
   {
     "cn": "将军",
     "en": "Check",
     "path": [
-      "国际象棋",
-      "局面判断",
-      "王的处境"
+      "国际象棋"
     ],
     "alias": "叫将",
     "label": "FIDE · 国际象棋规则 第 3.9 条、附录 C.13",
@@ -1440,15 +1510,17 @@
     "key": [
       "将军",
       "将军"
+    ],
+    "topics": [
+      "局面判断",
+      "王的处境"
     ]
   },
   {
     "cn": "将死",
     "en": "Checkmate",
     "path": [
-      "国际象棋",
-      "局面判断",
-      "王的处境"
+      "国际象棋"
     ],
     "alias": "杀王 将杀",
     "label": "FIDE · 国际象棋规则 第 1.4、5.1.1 条、附录 C.13",
@@ -1479,15 +1551,17 @@
     "key": [
       "将死",
       "将死"
+    ],
+    "topics": [
+      "局面判断",
+      "王的处境"
     ]
   },
   {
     "cn": "逼和",
     "en": "Stalemate",
     "path": [
-      "国际象棋",
-      "局面判断",
-      "和棋条件"
+      "国际象棋"
     ],
     "alias": "无子可动和棋",
     "label": "FIDE · 国际象棋规则 第 5.2.1 条",
@@ -1518,15 +1592,17 @@
     "key": [
       "逼和",
       "逼和"
+    ],
+    "topics": [
+      "局面判断",
+      "和棋条件"
     ]
   },
   {
     "cn": "死局",
     "en": "Dead Position",
     "path": [
-      "国际象棋",
-      "局面判断",
-      "和棋条件"
+      "国际象棋"
     ],
     "alias": "不可能将死的局面",
     "label": "FIDE · 国际象棋规则 第 5.2.2 条",
@@ -1557,15 +1633,17 @@
     "key": [
       "死局",
       "死局"
+    ],
+    "topics": [
+      "局面判断",
+      "和棋条件"
     ]
   },
   {
     "cn": "交替题名",
     "en": "Alternative Title",
     "path": [
-      "数字编目",
-      "都柏林核心元数据",
-      "名称与编号"
+      "数字编目"
     ],
     "alias": "其他题名",
     "label": "DCMI · Metadata Terms · alternative",
@@ -1596,15 +1674,17 @@
     "key": [
       "交替题名",
       "交替题名"
+    ],
+    "topics": [
+      "都柏林核心元数据",
+      "名称与编号"
     ]
   },
   {
     "cn": "资源标识符",
     "en": "Identifier",
     "path": [
-      "数字编目",
-      "都柏林核心元数据",
-      "名称与编号"
+      "数字编目"
     ],
     "alias": "馆藏唯一编号",
     "label": "DCMI · Metadata Terms · identifier",
@@ -1635,15 +1715,17 @@
     "key": [
       "资源标识符",
       "资源标识符"
+    ],
+    "topics": [
+      "都柏林核心元数据",
+      "名称与编号"
     ]
   },
   {
     "cn": "创作者",
     "en": "Creator",
     "path": [
-      "数字编目",
-      "都柏林核心元数据",
-      "责任归属"
+      "数字编目"
     ],
     "alias": "资源创建者",
     "label": "DCMI · Metadata Terms · creator",
@@ -1674,15 +1756,17 @@
     "key": [
       "创作者",
       "创作者"
+    ],
+    "topics": [
+      "都柏林核心元数据",
+      "责任归属"
     ]
   },
   {
     "cn": "贡献者",
     "en": "Contributor",
     "path": [
-      "数字编目",
-      "都柏林核心元数据",
-      "责任归属"
+      "数字编目"
     ],
     "alias": "协作责任者",
     "label": "DCMI · Metadata Terms · contributor",
@@ -1713,15 +1797,17 @@
     "key": [
       "贡献者",
       "贡献者"
+    ],
+    "topics": [
+      "都柏林核心元数据",
+      "责任归属"
     ]
   },
   {
     "cn": "编目主题词",
     "en": "DCMI Subject",
     "path": [
-      "数字编目",
-      "都柏林核心元数据",
-      "内容检索"
+      "数字编目"
     ],
     "alias": "主题标引词",
     "label": "DCMI · Metadata Terms · subject",
@@ -1752,15 +1838,17 @@
     "key": [
       "编目主题词",
       "编目主题词"
+    ],
+    "topics": [
+      "都柏林核心元数据",
+      "内容检索"
     ]
   },
   {
     "cn": "空间覆盖范围",
     "en": "Spatial Coverage",
     "path": [
-      "数字编目",
-      "都柏林核心元数据",
-      "内容检索"
+      "数字编目"
     ],
     "alias": "内容所涉地区",
     "label": "DCMI · Metadata Terms · spatial",
@@ -1791,15 +1879,17 @@
     "key": [
       "空间覆盖范围",
       "空间覆盖范围"
+    ],
+    "topics": [
+      "都柏林核心元数据",
+      "内容检索"
     ]
   },
   {
     "cn": "时间覆盖范围",
     "en": "Temporal Coverage",
     "path": [
-      "数字编目",
-      "都柏林核心元数据",
-      "内容检索"
+      "数字编目"
     ],
     "alias": "内容所涉时期",
     "label": "DCMI · Metadata Terms · temporal",
@@ -1830,15 +1920,17 @@
     "key": [
       "时间覆盖范围",
       "时间覆盖范围"
+    ],
+    "topics": [
+      "都柏林核心元数据",
+      "内容检索"
     ]
   },
   {
     "cn": "正式发布日期",
     "en": "Date Issued",
     "path": [
-      "数字编目",
-      "都柏林核心元数据",
-      "版本与发布"
+      "数字编目"
     ],
     "alias": "发行日期",
     "label": "DCMI · Metadata Terms · issued",
@@ -1869,15 +1961,17 @@
     "key": [
       "正式发布日期",
       "正式发布日期"
+    ],
+    "topics": [
+      "都柏林核心元数据",
+      "版本与发布"
     ]
   },
   {
     "cn": "所属资源关系",
     "en": "Is Part Of",
     "path": [
-      "数字编目",
-      "都柏林核心元数据",
-      "资源关联"
+      "数字编目"
     ],
     "alias": "部分与整体关系",
     "label": "DCMI · Metadata Terms · isPartOf",
@@ -1908,15 +2002,17 @@
     "key": [
       "所属资源关系",
       "所属资源关系"
+    ],
+    "topics": [
+      "都柏林核心元数据",
+      "资源关联"
     ]
   },
   {
     "cn": "资源规模",
     "en": "Extent",
     "path": [
-      "数字编目",
-      "都柏林核心元数据",
-      "载体描述"
+      "数字编目"
     ],
     "alias": "资源大小与时长",
     "label": "DCMI · Metadata Terms · extent",
@@ -1947,6 +2043,10 @@
     "key": [
       "资源规模",
       "资源规模"
+    ],
+    "topics": [
+      "都柏林核心元数据",
+      "载体描述"
     ]
   }
 ]

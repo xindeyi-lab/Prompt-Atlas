@@ -11,7 +11,7 @@ function openCard(id,scene){
  const nav=rows.length>1
  const views=comparisons[id]
  dlg.innerHTML=`<div class="detailbar">
-    <div>${d.path.join('　/　')}</div>
+    <div class="crumbs" role="group" aria-label="词条路径">${breadcrumbs(d.path)}</div>
     ${pin(d.id)}<button class="small" data-close aria-label="关闭">${icon('close')}</button>
   </div>
   <div class="lesson" ${attr(d)}>

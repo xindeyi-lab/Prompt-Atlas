@@ -55,6 +55,33 @@ with sync_playwright() as pw:
 
     assert p.locator("nav button").all_text_contents() == ["词条图鉴", "每日上新"]
     assert p.evaluate("!('templates' in chapters) && all.some(d=>d.edition)")
+    # Follow every branch, including direct cards that share a parent with subgroups.
+    assert p.evaluate("""()=>{
+      function checkTree(tree){
+        const todo=[[tree,'']],seen=new Set(),box=document.createElement('div')
+        while(todo.length){
+          const [group,path]=todo.pop()
+          box.innerHTML=catalogTree(tree,path)
+          const buttons=new Map([...box.querySelectorAll('[data-node]')].map(b=>[b.dataset.node,b]))
+          if(path && buttons.get(path)?.getAttribute('aria-current')!=='true')throw Error(path)
+          for(const [name,child] of group.children){
+            const key=path+name+'/',button=buttons.get(key)
+            if(!button || +button.querySelector('small').textContent!==child.count)throw Error(key)
+            todo.push([child,key])
+          }
+          for(const d of group.terms){
+            const term=box.querySelector('[data-leaf="'+d.id+'"]')
+            if(!term||term.querySelector('span').textContent!==d.cn||seen.has(d.id))throw Error(d.cn)
+            seen.add(d.id)
+          }
+        }
+        return seen.size===tree.count
+      }
+      const deep=Array.from({length:40},(_,i)=>'分支 '+i)
+      const sample=[['甲'],['甲','同名'],['甲',...deep],['甲',...deep,'同名'],['甲乙','同名']]
+      const mixed=groupCards(sample.map((path,id)=>({path,id,cn:'词条 '+id})))
+      return checkTree(mixed)&&checkTree(directory)&&directory.count===all.length
+    }""")
     assert "组合示例" not in Path("stage.md").read_text(encoding="utf-8")
     p.screenshot(path="page.png")
     # An old bookmark to a retired card must not hide a valid professional term.
@@ -86,8 +113,8 @@ with sync_playwright() as pw:
         if mobile:
             p.click("#category")
         prefix = "#mcat " if mobile else "#cat "
-        for term in ("图片编辑", "局部修图", "选区控制", "蒙版"):
-            p.locator(prefix + ".cat").filter(has_text=term).first.click()
+        for term in ("图像与摄影", "图片编辑", "局部修图", "蒙版"):
+            p.get_by_text(term, exact=True).and_(p.locator(prefix + ".cat span")).first.click()
         assert p.inner_text("#detailTitle").startswith("蒙版")
         p.screenshot(path=f"detail{w}.png")
         p.click("#zoom")
@@ -117,6 +144,21 @@ with sync_playwright() as pw:
         p.click("#copyPrompt")
         p.wait_for_function("document.getElementById('status').textContent.includes('已复制')")
         p.click("#dialog [data-close]")
+        p.click('#trail [data-path="图像与摄影/图片编辑/"]')
+        assert p.evaluate("rows.some(d=>d.cn==='蒙版')&&rows.some(d=>d.cn==='正片叠底')")
+        if mobile:
+            p.click("#category")
+        route = ""
+        for term in ("编程与网站", "网页制作", "网页前端", "页面布局", "弹性排列"):
+            route += term + "/"
+            p.click(prefix + f'[data-node="{route}"]')
+        assert p.evaluate("rows.length>0 && rows.every(d=>d.path.includes('弹性排列'))")
+        p.locator(prefix + "[data-leaf]").first.click()
+        p.click('#dialog [data-path="编程与网站/"]')
+        assert p.evaluate("branch==='编程与网站/' && rows.every(d=>d.path[0]==='编程与网站')")
+        p.fill("#query", "选区控制")
+        assert p.evaluate("rows.some(d=>d.cn==='蒙版')")
+        p.keyboard.press("Escape")
         p.click(".brand")
         assert p.inner_text("#total") == str(p.evaluate("all.length"))
         p.click("#next")

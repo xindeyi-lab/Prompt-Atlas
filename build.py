@@ -92,8 +92,37 @@ def render_figures(cards, scripts):
     return drawings
 
 
+def check_path(parts, context):
+    require(isinstance(parts, list) and parts, (context, "missing path"))
+    for part in parts:
+        require(isinstance(part, str) and part and part == part.strip()
+                and not re.search(r"[/<>\x00-\x1f]", part), (context, part))
+
+
+def catalog():
+    """The order of the directory is independent of the permanent card IDs."""
+    parents = {}
+    for branch, subjects in json.loads(read("catalog.json")).items():
+        names = branch.split("/")
+        check_path(names, branch)
+        check_path(subjects, branch)
+        for subject in subjects:
+            require(subject not in parents, ("duplicate discipline", subject))
+            parents[subject] = names
+    return parents
+
+
+def place(d, parents):
+    subject = d["path"][0]
+    require(subject in parents, ("Add the discipline to catalog.json", subject))
+    return dict(d, subject=subject, path=parents[subject] + d["path"])
+
+
 def validate(d):
     name = d["cn"]
+    check_path(d.get("path"), name)
+    if "topics" in d:
+        check_path(d["topics"], name)
     d.pop("writing", None)
     if d["path"][0] in WRITING:
         d["writing"] = True
@@ -101,17 +130,16 @@ def validate(d):
         d["visual"] = visual_fragment(d["visual"], name)
     for field in "cn en desc why alias intent p ex label url".split():
         require(isinstance(d[field], str) and d[field].strip(), (name, field))
-    for field, length in (("names", 2), ("plain", 2), ("results", 2), ("path", 3)):
+    for field, length in (("names", 2), ("plain", 2), ("results", 2)):
         pairs = d[field]
         require(len(pairs) == len(set(pairs)) == length and all(v.strip() for v in pairs),
                 (name, field))
-    require("/" not in "".join(d["path"]), name)
     url = urlsplit(d["url"])
     require(url.scheme == "https" and url.hostname and '"' not in d["url"], name)
     for i, key in enumerate(["p", "ex"]):
         require(len({d["plain"][i], d[key], d["results"][i]}) == 3, (name, i))
         require(d["key"][i] and d["key"][i] in d[key], (name, "key", i))
-    require(not re.search(r'[<>"]', name) and all(not re.search(r'[<>"]', v) for v in d["path"]), name)
+    require(not re.search(r'[<>"]', name), name)
     require(d.get("state", "") in ("", "待复测", "已失效"), name)
 
 
@@ -204,7 +232,7 @@ def load_atlas():
     return rows, templates, max(d.get("edition", d.get("date", "")) for d in rows)
 
 
-def handbook(rows, day):
+def handbook(rows, day, subjects):
     md = ["# 一词 · Prompt Atlas", "用自己的话，找到专业的说法。",
           f"新的一 出品 · {len(rows)} 个词条 · {day}"]
     def literal(s):
@@ -222,7 +250,7 @@ def handbook(rows, day):
         for i, title in enumerate(d["names"]):
             prompt = d[["p", "ex"][i]]
             left, term, right = prompt.partition(d["key"][i])
-            md.append(f"###### {title}")
+            md.append(f"##### {title}")
             result = d["results"][i]
             if fmt is literal:
                 result = "`` " + result + " ``"
@@ -231,26 +259,32 @@ def handbook(rows, day):
                        "**效果示例**　" + result])
         if d.get("url"):
             md.append(f"[{d['label']}]({d['url']})")
-    def section(group, depth):
-        groups = defaultdict(list)
-        for d in group:
-            groups[d["path"][depth]].append(d)
-        for i, (name, members) in enumerate(groups.items(), 1):
-            md.append("#" * (depth + 2) + f" {i:02} {name}")
-            if depth < 2:
-                section(members, depth + 1)
-            else:
-                for j, d in enumerate(members, 1):
-                    lesson(d, f"##### {j:02} {d['cn']} · {d['en']}")
-    section(rows, 0)
+    # Markdown supports six heading sizes. A full breadcrumb works at any depth.
+    order = {subject: i for i, subject in enumerate(subjects)}
+    groups = defaultdict(list)
+    for d in sorted(rows, key=lambda d: order[d["subject"]]):
+        groups[tuple(d["path"])].append(d)
+    section = None
+    number = 0
+    for path, members in groups.items():
+        if section != path[0]:
+            number += 1
+            section = path[0]
+            md.append(f"## {number:02} {literal(section)}")
+        if len(path) > 1:
+            md.append("### " + " › ".join(map(literal, path[1:])))
+        for i, d in enumerate(members, 1):
+            lesson(d, f"#### {i:02} {d['cn']} · {d['en']}")
     return "\n\n".join(md) + "\n"
 
 
 def build():
     rows, _, day = load_atlas()
-    visible = [{k:v for k,v in d.items() if k not in ("cases","reviewed","state")}
+    parents = catalog()
+    visible = [place({k:v for k,v in d.items() if k not in ("cases","reviewed","state")}, parents)
                for d in rows if d.get("state")!="已失效"]
-    data = json.dumps({"rows": visible}, ensure_ascii=False, separators=(",", ":"))
+    subjects = [*parents]
+    data = json.dumps({"rows": visible, "subjects": subjects}, ensure_ascii=False, separators=(",", ":"))
     require(not re.search(r"房地产|地产|房号|户型|购房|公摊|套内|楼盘|房源|售楼|置业|开发商|房产|看房|建筑面积|量房|楼栋", data), "Out-of-scope entry")
     graphics = "\n".join(read(f"{x}.js") for x in GRAPHICS)
     diagrams = render_figures(visible, graphics)
@@ -258,7 +292,7 @@ def build():
     html = (read("shell.html").replace("__STYLE__", read("style.css") + read("plus.css"))
             .replace("__SCRIPT__", scripts).replace("__DATA__", data.replace("<", r"\u003c")))
     Path("stage.html").write_text(html, encoding="utf-8")
-    Path("stage.md").write_text(handbook(visible, day), encoding="utf-8")
+    Path("stage.md").write_text(handbook(visible, day, subjects), encoding="utf-8")
     if "--check" in sys.argv:
         subprocess.run([sys.executable, "check.py"], input=json.dumps(diagrams), text=True, check=True)
     Path("figures").mkdir(exist_ok=True)
