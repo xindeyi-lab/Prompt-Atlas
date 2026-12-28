@@ -8,7 +8,7 @@
 
 [在线使用](https://xindeyi-lab.github.io/Prompt-Atlas/)　·　[下载离线图鉴](https://github.com/xindeyi-lab/Prompt-Atlas/releases/latest/download/index.html)　·　[阅读手册](HANDBOOK.md)　·　[参与维护](CONTRIBUTING.md)
 
-**v1.3 图解版**　收录 723 个词条。623 个非写作词条都有图解。点开卡片后，点图可放大。100 个小说、修辞和诗歌词条保留文字示范。
+**图解版**　点开词条即可放大图解。小说、修辞和诗歌词条用文段示范，其余词条都配有图形。首页显示最新收录总数。
 
 ![一词 · Prompt Atlas 首页，展示日常用语搜索、专业目录和图解卡片](preview.png)
 
@@ -33,7 +33,7 @@
 - 切换场景，对照两种说法。点击「复制提示词」只复制专业说法。点击「改写」可在当前卡片里改动文字。
 - 「每日上新」按收录日期浏览。
 
-在线图鉴随 main 分支更新。日更每批 50 条，跨五个专业各抽测一条。这次另收录的 [500 条专题词卡](collections/2026-12-21/) 独立于日更，抽测了 [50 条文字指令](reviews/collection-2026-12-21.json)。创作软件类抽测的是操作方案。图解用于说明概念，实际输出会随素材和工具而变。
+在线图鉴随 main 分支更新。每天收录 50 条，跨五个专业各抽测一条。[专题扩充](collections/) 单独归档，和日更一起进入专业目录与搜索结果。[抽测记录](reviews/) 包含模型回答和核验结果。创作软件类抽测的是操作方案。
 
 要离线查看最新内容，打开 [index.html](index.html) 并点击「Download raw file」。单个 HTML 已内嵌全部图形。离线阅读 Markdown 可下载[带图手册压缩包](https://github.com/xindeyi-lab/Prompt-Atlas/releases/latest/download/Prompt-Atlas-handbook.zip)，解压后让手册和 `figures` 目录放在一起。各版离线文件见 [Releases](https://github.com/xindeyi-lab/Prompt-Atlas/releases)。
 

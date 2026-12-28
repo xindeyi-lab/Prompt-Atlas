@@ -115,29 +115,46 @@ def validate(d):
     require(d.get("state", "") in ("", "待复测", "已失效"), name)
 
 
-def collection(folder):
-    """Large editions have permanent IDs, independent of the daily sequence."""
-    day = date.fromisoformat(folder.name).isoformat()
-    entries = []
-    for part in sorted(folder.glob("*.json")):
-        for d in json.loads(read(part)):
-            require(d["reviewed"] == day and d["id"] >= 100001, d["cn"])
-            require(0 <= d["ch"] < 15 and "date" not in d, d["cn"])
-            require(len(d["flow"]) == 3 and all(0 < len(t) <= 6 and not re.search(r'[<>"]', t)
-                    for t in d["flow"]), d["cn"])
-            d.update(edition=day, topic=part.stem)
-            entries.append(d)
-    require(len(entries) == 500, folder)
-    tests = json.loads(read(Path("reviews") / f"collection-{day}.json"))
+def collection_reviews(entries, day, review_file, count):
+    tests = json.loads(read(review_file))
     by_name = {d["cn"]: d for d in entries}
-    require(len(tests) == len({t["cn"] for t in tests}) == 50, day)
+    require(len(tests) == len({t["cn"] for t in tests}) == count, review_file)
     for t in tests:
+        require(t["cn"] in by_name, (review_file, t["cn"]))
         d = by_name[t["cn"]]
         require(t["field"] in ("p", "ex") and t["input"] == d[t["field"]], d["cn"])
         require(t["date"] == day and t["verdict"] in ("通过", "待复测", "已失效"), d["cn"])
         require(all(t[k] for k in ("model", "result", "output", "issue", "previous")), d["cn"])
         if t["verdict"] != "通过":
             d["state"] = t["verdict"]
+    if count == 5:
+        require(len({by_name[t["cn"]]["path"][0] for t in tests}) == 5, review_file)
+
+
+def collection(folder):
+    """Keep the original edition intact. Later parts are independently reviewed."""
+    day = date.fromisoformat(folder.name).isoformat()
+    original = day == "2026-12-21"
+    entries = []
+    for part in sorted(folder.glob("*.json")):
+        batch = json.loads(read(part))
+        for d in batch:
+            require(d["reviewed"] == day and d["id"] >= 100001, d["cn"])
+            require(0 <= d["ch"] < 15 and "date" not in d, d["cn"])
+            require(len(d["flow"]) == 3 and all(0 < len(t) <= 6 and not re.search(r'[<>"]', t)
+                    for t in d["flow"]), d["cn"])
+            d.update(edition=day, topic=part.stem)
+            if not original and d["path"][0] not in WRITING:
+                require(d.get("visual"), (d["cn"], "missing visual"))
+        if not original:
+            require(len(batch) == 50, part)
+            review = Path("reviews") / f"collection-{day}-{part.name}"
+            collection_reviews(batch, day, review, 5)
+        entries.extend(batch)
+    if original:
+        require(len(entries) == 500, folder)
+        collection_reviews(entries, day, Path("reviews") / f"collection-{day}.json", 50)
+    require(entries, folder)
     return sorted(entries, key=lambda d: d["id"])
 
 
@@ -184,7 +201,7 @@ def load_atlas():
         unique(rows, k)
     unique([{"cn": d["cn"], "prompt": d[k]} for d in rows for k in ("p", "ex")], "prompt")
     require(len({d["id"] for d in rows + templates}) == len(rows + templates), "Duplicate id")
-    return rows, templates, dates[-1].stem
+    return rows, templates, max(d.get("edition", d.get("date", "")) for d in rows)
 
 
 def handbook(rows, day):
