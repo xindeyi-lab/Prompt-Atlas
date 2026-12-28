@@ -1,0 +1,2202 @@
+[
+  {
+    "cn": "吸收光谱",
+    "en": "Absorption Spectrum",
+    "path": [
+      "光谱基础"
+    ],
+    "alias": "吸收线谱 暗线光谱",
+    "label": "OpenStax · Astronomy 2e · 5.5 Formation of Spectral Lines",
+    "url": "https://openstax.org/books/astronomy-2e/pages/5-5-formation-of-spectral-lines",
+    "reviewed": "2026-12-28",
+    "flow": [
+      "查连续背景",
+      "找暗线位置",
+      "联系前景气体"
+    ],
+    "desc": "连续背景光穿过较冷的稀薄气体时，某些波长的光减弱，形成带暗线的吸收光谱。",
+    "why": "先看暗线两侧是否有连续的光。气体中的原子只能吸收符合特定跃迁条件的光子，再发射的光会分散到许多方向。沿原视线收到的这些波长的光减少，因而形成暗线。",
+    "names": [
+      "选示意谱图",
+      "解释暗线仍有亮度"
+    ],
+    "plain": [
+      "暗底几条亮线和彩带几条暗线，哪张像连续光穿过冷气体后的样子？",
+      "气体会把吸收的光再发出来，为什么从正面看仍有几条暗纹？"
+    ],
+    "p": "甲图是暗底上的几条亮线，乙图是连续彩带上有几道暗线。连续光穿过较冷的稀薄原子气体后，从原来的传播方向观察。哪幅是典型的吸收光谱？请分别辨认两幅图，再用原子能级差说明为什么只有特定波长处的透射光会变弱。",
+    "ex": "连续光穿过较冷的稀薄气体后形成吸收光谱。若原子随后又发出相应波长的光，请用发射方向解释为何原视线仍有暗线。",
+    "results": [
+      "甲是亮线发射光谱，乙是暗线吸收光谱。较冷气体中的原子选择性吸收能量与特定能级差相符的光子，只有对应波长的透射光明显减弱，形成暗线。",
+      "气体吸收了原来朝向观察者的部分光，再发射时光散向多个方向。只有一部分重新进入原视线，这些波长仍比邻近波长暗。"
+    ],
+    "intent": "彩虹光带上为什么缺了几道颜色",
+    "key": [
+      "吸收光谱",
+      "吸收光谱"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">前方较冷的气体会吸收特定波长</text><rect x=\"57\" y=\"36\" width=\"280\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#16263b\"/><rect x=\"99.8\" y=\"36\" width=\"4\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#365eeb\"/><rect x=\"130.6\" y=\"36\" width=\"4\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#36b7eb\"/><rect x=\"195.0\" y=\"36\" width=\"4\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#36eb63\"/><rect x=\"209.0\" y=\"36\" width=\"4\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#36eb3a\"/><rect x=\"279.0\" y=\"36\" width=\"4\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#ebd936\"/><rect x=\"57.0\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#9036eb\"/><rect x=\"65.75\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#7636eb\"/><rect x=\"74.5\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#5c36eb\"/><rect x=\"83.25\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#4236eb\"/><rect x=\"92.0\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#3645eb\"/><rect x=\"100.75\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#365feb\"/><rect x=\"109.5\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#3679eb\"/><rect x=\"118.25\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#3693eb\"/><rect x=\"127.0\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#36adeb\"/><rect x=\"135.75\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#36c8eb\"/><rect x=\"144.5\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#36e2eb\"/><rect x=\"153.25\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#36ebd9\"/><rect x=\"162.0\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#36ebbf\"/><rect x=\"170.75\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#36eba5\"/><rect x=\"179.5\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#36eb8a\"/><rect x=\"188.25\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#36eb70\"/><rect x=\"197.0\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#36eb56\"/><rect x=\"205.75\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#36eb3c\"/><rect x=\"214.5\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#4aeb36\"/><rect x=\"223.25\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#65eb36\"/><rect x=\"232.0\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#7feb36\"/><rect x=\"240.75\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#99eb36\"/><rect x=\"249.5\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#b3eb36\"/><rect x=\"258.25\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#cdeb36\"/><rect x=\"267.0\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#e8eb36\"/><rect x=\"275.75\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#ebd336\"/><rect x=\"284.5\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#ebb936\"/><rect x=\"293.25\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#eb9f36\"/><rect x=\"302.0\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#eb8536\"/><rect x=\"310.75\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#eb6a36\"/><rect x=\"319.5\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#eb5036\"/><rect x=\"328.25\" y=\"107\" width=\"9.15\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#eb3636\"/><rect x=\"99.8\" y=\"107\" width=\"4\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#16263b\"/><rect x=\"130.6\" y=\"107\" width=\"4\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#16263b\"/><rect x=\"195.0\" y=\"107\" width=\"4\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#16263b\"/><rect x=\"209.0\" y=\"107\" width=\"4\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#16263b\"/><rect x=\"279.0\" y=\"107\" width=\"4\" height=\"34\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#16263b\"/><text x=\"31\" y=\"58\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">甲</text><text x=\"31\" y=\"129\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">乙</text><text x=\"194\" y=\"94\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#457a9c\">同一组谱线，在乙图变暗</text><text x=\"180\" y=\"171\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#9e4227\">选乙 · 连续的背景上出现暗线</text>",
+    "id": 101701,
+    "ch": 9,
+    "topics": [
+      "光谱判读",
+      "亮暗纹理"
+    ]
+  },
+  {
+    "cn": "连续光谱",
+    "en": "Continuous Spectrum",
+    "path": [
+      "光谱基础"
+    ],
+    "alias": "连续谱 连续辐射谱",
+    "label": "OpenStax · Astronomy 2e · 5.3 Spectroscopy in Astronomy",
+    "url": "https://openstax.org/books/astronomy-2e/pages/5-3-spectroscopy-in-astronomy",
+    "reviewed": "2026-12-28",
+    "flow": [
+      "圈定波段",
+      "检查连续性",
+      "分开宽峰窄线"
+    ],
+    "desc": "在选定波段内，光的强度随波长连续分布，构成一片相连的光谱。",
+    "why": "把光带和强度曲线按波长对齐。连续谱可以有宽阔的峰和缓慢的下降，整个波段不必一样亮。若另外发现窄而突出的亮线或暗线，可将它们作为叠加在背景上的结构标出。",
+    "names": [
+      "识别宽峰",
+      "为灯丝配字幕"
+    ],
+    "plain": [
+      "彩带从蓝到红都有，绿色附近最亮，亮度不同影响它叫连续谱吗？",
+      "白炽灯丝在光谱仪里出现整条彩带，字幕写成几束单色光准确吗？"
+    ],
+    "p": "可见光曲线从短波端平滑升至宽峰，再向长波端缓慢下降，整个区间都有光且看不到窄线。请判断是否符合连续光谱。",
+    "ex": "一幅理想化白炽灯丝光谱图覆盖整个可见波段。请用连续光谱改写“灯丝只发出几种孤立颜色”，并说明图上依据。",
+    "results": [
+      "符合。连续性指波长区间内始终有光，强度可以随波长改变，宽峰只说明这段波长的光较强。",
+      "可写“炽热灯丝发出连续光谱”。图上从短波到长波有相连的光带，许多相邻波长同时存在。"
+    ],
+    "intent": "光谱有些颜色特别亮还能算连续吗",
+    "key": [
+      "连续光谱",
+      "连续光谱"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">连续光谱可以有高低起伏</text><path d=\"M37 42V126H331\" fill=\"none\" stroke=\"#213e3b\" stroke-width=\"1.7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M38 114C80 112 95 38 160 42S244 85 329 104V125H38Z\" fill=\"#cde0d8\" stroke=\"#34776e\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"37.0\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#9036eb\"/><rect x=\"46.16\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#7636eb\"/><rect x=\"55.31\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#5c36eb\"/><rect x=\"64.47\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#4236eb\"/><rect x=\"73.62\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#3645eb\"/><rect x=\"82.78\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#365feb\"/><rect x=\"91.94\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#3679eb\"/><rect x=\"101.09\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#3693eb\"/><rect x=\"110.25\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#36adeb\"/><rect x=\"119.41\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#36c8eb\"/><rect x=\"128.56\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#36e2eb\"/><rect x=\"137.72\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#36ebd9\"/><rect x=\"146.88\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#36ebbf\"/><rect x=\"156.03\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#36eba5\"/><rect x=\"165.19\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#36eb8a\"/><rect x=\"174.34\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#36eb70\"/><rect x=\"183.5\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#36eb56\"/><rect x=\"192.66\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#36eb3c\"/><rect x=\"201.81\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#4aeb36\"/><rect x=\"210.97\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#65eb36\"/><rect x=\"220.12\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#7feb36\"/><rect x=\"229.28\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#99eb36\"/><rect x=\"238.44\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#b3eb36\"/><rect x=\"247.59\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#cdeb36\"/><rect x=\"256.75\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#e8eb36\"/><rect x=\"265.91\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#ebd336\"/><rect x=\"275.06\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#ebb936\"/><rect x=\"284.22\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#eb9f36\"/><rect x=\"293.38\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#eb8536\"/><rect x=\"302.53\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#eb6a36\"/><rect x=\"311.69\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#eb5036\"/><rect x=\"320.84\" y=\"132\" width=\"9.56\" height=\"17\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#eb3636\"/><text x=\"84\" y=\"170\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#457a9c\">短波端</text><text x=\"285\" y=\"170\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#9e4227\">长波端</text><text x=\"188\" y=\"87\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">各处都有光</text>",
+    "id": 101702,
+    "ch": 9,
+    "topics": [
+      "光谱判读",
+      "亮暗纹理"
+    ]
+  },
+  {
+    "cn": "发射线光谱",
+    "en": "Emission Line Spectrum",
+    "path": [
+      "光谱基础"
+    ],
+    "alias": "发射线谱 亮线光谱",
+    "label": "OpenStax · Astronomy 2e · 5.3 Spectroscopy in Astronomy",
+    "url": "https://openstax.org/books/astronomy-2e/pages/5-3-spectroscopy-in-astronomy",
+    "reviewed": "2026-12-28",
+    "flow": [
+      "确认背景",
+      "找亮线",
+      "对齐窄峰"
+    ],
+    "desc": "被激发的稀薄气体在若干特定波长发光，形成以分立亮线为特征的光谱。",
+    "why": "看光谱仪输出时，先区分谱线和背景。稀薄气体的原子从较高能级退到较低能级时发出光子，对应的波长形成亮线。在强度曲线上，亮线通常表现为局部窄峰。",
+    "names": [
+      "匹配亮线和曲线",
+      "换一个观察方向"
+    ],
+    "plain": [
+      "一张暗底谱图有四道细亮线，下面的曲线应画四个峰还是四个谷？",
+      "一团发光的稀薄气体后面没有亮光，这时看见几条彩色细线该怎么命名？"
+    ],
+    "p": "暗背景的发射线光谱中有四条分离亮线。横轴波长一致、纵轴向上为光强增大。请说明下方曲线有几个窄峰，位置如何对齐。",
+    "ex": "视线避开背后连续光源，只记录到受激稀薄气体自身发出的几条分立亮线。请判断能否标注发射线光谱，并解释光来自哪里。",
+    "results": [
+      "应有四个窄峰，分别与四条亮线在波长轴上的位置对齐。峰高可以不同，取决于各线强度。",
+      "可以。气体中的受激原子向较低能级跃迁并发出特定波长的光，在较暗背景上形成亮线。"
+    ],
+    "intent": "黑色背景上怎么只有几条鲜亮的色线",
+    "key": [
+      "发射线光谱",
+      "发射线光谱"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">没有强背景光，稀薄发光气体露出亮线</text><rect x=\"33\" y=\"43\" width=\"297\" height=\"35\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#16263b\"/><rect x=\"57.73\" y=\"43\" width=\"4\" height=\"35\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#4736eb\"/><rect x=\"96.34\" y=\"43\" width=\"4\" height=\"35\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#368eeb\"/><rect x=\"173.56\" y=\"43\" width=\"4\" height=\"35\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#36eb73\"/><rect x=\"274.54\" y=\"43\" width=\"4\" height=\"35\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#ebc836\"/><path d=\"M33 96V147H330\" fill=\"none\" stroke=\"#213e3b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M54.730000000000004 147L59.730000000000004 124L64.73 147\" fill=\"none\" stroke=\"#4736eb\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M93.34 147L98.34 114L103.34 147\" fill=\"none\" stroke=\"#368eeb\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M170.56 147L175.56 103L180.56 147\" fill=\"none\" stroke=\"#36eb73\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M271.53999999999996 147L276.53999999999996 108L281.53999999999996 147\" fill=\"none\" stroke=\"#ebc836\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"180\" y=\"176\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">亮线对准强度曲线中的窄峰</text>",
+    "id": 101703,
+    "ch": 9,
+    "topics": [
+      "光谱判读",
+      "亮暗纹理"
+    ]
+  },
+  {
+    "cn": "光谱指纹",
+    "en": "Spectral Fingerprint",
+    "path": [
+      "光谱基础"
+    ],
+    "alias": "元素特征谱线 谱线指纹",
+    "label": "OpenStax · Astronomy 2e · 5.5 Formation of Spectral Lines",
+    "url": "https://openstax.org/books/astronomy-2e/pages/5-5-formation-of-spectral-lines",
+    "reviewed": "2026-12-28",
+    "flow": [
+      "校准波长轴",
+      "对齐多条线",
+      "检查缺线"
+    ],
+    "desc": "不同原子的允许能级组合不同，由此形成可用于辨认元素的一组特征谱线。",
+    "why": "先校准波长轴并考虑整体位移，再比较一组谱线的位置和间距。某一条线可能碰巧重合，多条谱线共同吻合更有说服力。实际样本还可能混合多个元素。",
+    "names": [
+      "选候选元素",
+      "复查多个成分"
+    ],
+    "plain": [
+      "样本三条线和甲全对齐，乙只对齐一条，哪个候选更可靠？",
+      "样本比甲多了两道明显的线，能直接说样本只含甲吗？"
+    ],
+    "p": "在波长已校准且无整体位移的模拟图上，样本三条亮线与甲全重合，与乙只重合一条。请用光谱指纹比较哪项证据更强。",
+    "ex": "样本光谱指纹包含甲的三条特征线，另有两条可靠亮线不属于甲。请区分目前可支持的结论和下一步还要比对的内容。",
+    "results": [
+      "甲更有依据。三条线的位置和相对间距都一致，比乙的一条巧合更能支持匹配。",
+      "现有结果支持样本含甲，无法证明它只含甲。可将剩余两条线与其他元素的特征谱线组继续比对。"
+    ],
+    "intent": "怎样用几道彩线判断样本最像哪种元素",
+    "key": [
+      "光谱指纹",
+      "光谱指纹"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">把同一波长轴上的整组谱线对齐</text><text x=\"36\" y=\"60\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">样本</text><rect x=\"75\" y=\"42\" width=\"253\" height=\"24\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#16263b\"/><rect x=\"113.48\" y=\"42\" width=\"4\" height=\"24\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#365eeb\"/><rect x=\"176.73\" y=\"42\" width=\"4\" height=\"24\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#36ebac\"/><rect x=\"267.81\" y=\"42\" width=\"4\" height=\"24\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#e4eb36\"/><text x=\"36\" y=\"105\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">甲</text><rect x=\"75\" y=\"87\" width=\"253\" height=\"24\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#16263b\"/><rect x=\"113.48\" y=\"87\" width=\"4\" height=\"24\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#365eeb\"/><rect x=\"176.73\" y=\"87\" width=\"4\" height=\"24\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#36ebac\"/><rect x=\"267.81\" y=\"87\" width=\"4\" height=\"24\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#e4eb36\"/><text x=\"36\" y=\"150\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">乙</text><rect x=\"75\" y=\"132\" width=\"253\" height=\"24\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#16263b\"/><rect x=\"113.48\" y=\"132\" width=\"4\" height=\"24\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#365eeb\"/><rect x=\"217.21\" y=\"132\" width=\"4\" height=\"24\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#42eb36\"/><rect x=\"298.17\" y=\"132\" width=\"4\" height=\"24\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#eb8f36\"/><path d=\"M115.48 69V85\" fill=\"none\" stroke=\"#34776e\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><path d=\"M178.73 69V85\" fill=\"none\" stroke=\"#34776e\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><path d=\"M269.81 69V85\" fill=\"none\" stroke=\"#34776e\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><text x=\"180\" y=\"183\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#34776e\">甲三线吻合，乙只吻合第一条</text>",
+    "id": 101704,
+    "ch": 9,
+    "topics": [
+      "光谱判读",
+      "元素比对"
+    ]
+  },
+  {
+    "cn": "辐射跃迁",
+    "en": "Radiative Transition",
+    "path": [
+      "光谱基础"
+    ],
+    "alias": "能级跃迁 光子跃迁",
+    "label": "OpenStax · Astronomy 2e · 5.5 Formation of Spectral Lines",
+    "url": "https://openstax.org/books/astronomy-2e/pages/5-5-formation-of-spectral-lines",
+    "reviewed": "2026-12-28",
+    "flow": [
+      "辨认纵轴",
+      "核对起终点",
+      "计算能级差"
+    ],
+    "desc": "原子通过吸收或发射光子改变能级，单光子的能量等于这次跃迁的能级差。",
+    "why": "先锁定箭头起点与终点，检查纵轴是否向上表示能量增大。单光子过程中，上行是吸收，下行是发射。计算时取两级能量差的绝对值，中间其他能级不参与这一步。",
+    "names": [
+      "标箭头能量",
+      "分步退激"
+    ],
+    "plain": [
+      "简图中电子从 0 升到 5 电子伏再直接回到 0，两次交换多少能量？",
+      "如果先从 5 降到 3，再从 3 降到 0，会放出几个光子，各多大？"
+    ],
+    "p": "理想原子有 0、3、5 eV 三个能级，假定两次直接的单光子辐射跃迁均允许。请分别标注 0 到 5 和 5 到 0 eV 的光子能量及吸收或发射。",
+    "ex": "允许的两步辐射跃迁从 5 eV 降到 3 eV，再到 0 eV，每步只发一个光子。请列各光子能量并核对总能量。",
+    "results": [
+      "0 到 5 eV 吸收一个 5 eV 光子，5 到 0 eV 发射一个 5 eV 光子。这两次直接跃迁均未经过 3 eV 能级。",
+      "第一次发出 5 − 3 = 2 eV 的光子，第二次发出 3 − 0 = 3 eV 的光子。共两个光子，总能量为 5 eV。"
+    ],
+    "intent": "能级图上箭头朝上朝下分别代表什么",
+    "key": [
+      "辐射跃迁",
+      "辐射跃迁"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">能级差决定光子的能量</text><path d=\"M47 48H280\" fill=\"none\" stroke=\"#34776e\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"314\" y=\"53\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">5 eV</text><path d=\"M47 85H280\" fill=\"none\" stroke=\"#34776e\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"314\" y=\"90\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">3 eV</text><path d=\"M47 141H280\" fill=\"none\" stroke=\"#34776e\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"314\" y=\"146\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">0 eV</text><g transform=\"translate(95 137) rotate(90) scale(1)\"><path d=\"M0 0H-86m7 -5l-7 5l7 5\" fill=\"none\" stroke=\"#457a9c\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(232 51) rotate(90) scale(1)\"><path d=\"M0 0H86m-7 -5l7 5l-7 5\" fill=\"none\" stroke=\"#9e4227\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"143\" y=\"118\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#457a9c\">吸收 5 eV</text><text x=\"280\" y=\"118\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#9e4227\">发射 5 eV</text><text x=\"180\" y=\"179\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">同一对能级，方向不同，能量差相同</text>",
+    "id": 101705,
+    "ch": 9,
+    "topics": [
+      "原子发光",
+      "能级变化"
+    ]
+  },
+  {
+    "cn": "巴耳末系",
+    "en": "Balmer Series",
+    "path": [
+      "光谱基础"
+    ],
+    "alias": "巴尔末系 氢巴耳末线系",
+    "label": "OpenStax · Astronomy 2e · 5.5 Formation of Spectral Lines",
+    "url": "https://openstax.org/books/astronomy-2e/pages/5-5-formation-of-spectral-lines",
+    "reviewed": "2026-12-28",
+    "flow": [
+      "限定氢原子",
+      "圈出第二级",
+      "核对另一端"
+    ],
+    "desc": "氢原子在第二能级与更高能级之间跃迁对应的系列谱线，包含多条可见谱线。",
+    "why": "读氢原子能级图时找每个箭头的两个端点。发射箭头从较高能级落到第二级，吸收箭头从第二级升向更高级。这组谱线按共同能级分类，并非每条都在可见范围内。",
+    "names": [
+      "给两条线分组",
+      "筛选吸收线"
+    ],
+    "plain": [
+      "氢从第 4 级和第 3 级分别降到第 2 级，颜色不同，算不算同一系列？",
+      "氢从第 2 级升到第 3 级，和第 1 级升到第 3 级，哪个属于这组？"
+    ],
+    "p": "氢原子发射时出现 n=4 到 2 的蓝绿色线和 n=3 到 2 的红线。请判定是否都属于巴耳末系，并指出共同依据。",
+    "ex": "氢吸收光时，甲从 n=2 升至 3，乙从 n=1 升至 3。请按巴耳末系的能级条件筛选，并说明为什么不能只看终点。",
+    "results": [
+      "两条线都属于巴耳末系，因为发射跃迁的终点都是 n=2。起点不同，能级差不同，因而颜色也不同。",
+      "甲属于巴耳末系。吸收时要从第二级出发，乙从第一级出发。即使终点相同，也属于不同的谱线系列。"
+    ],
+    "intent": "氢原子几条不同颜色的谱线为什么能归为一组",
+    "key": [
+      "巴耳末系",
+      "巴耳末系"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">氢的可见谱线，对照共同的下能级</text><path d=\"M40 44H218\" fill=\"none\" stroke=\"#34776e\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"252\" y=\"49\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">n = 4</text><path d=\"M40 70H218\" fill=\"none\" stroke=\"#34776e\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"252\" y=\"75\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">n = 3</text><path d=\"M40 145H218\" fill=\"none\" stroke=\"#34776e\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"252\" y=\"150\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">n = 2</text><g transform=\"translate(85 46) rotate(90) scale(1)\"><path d=\"M0 0H95m-7 -5l7 5l-7 5\" fill=\"none\" stroke=\"#457a9c\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(175 73) rotate(90) scale(1)\"><path d=\"M0 0H68m-7 -5l7 5l-7 5\" fill=\"none\" stroke=\"#9e4227\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"85\" y=\"166\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#457a9c\">蓝绿色</text><text x=\"175\" y=\"166\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#9e4227\">红色</text><text x=\"283\" y=\"111\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#34776e\">都落到第二级</text><text x=\"180\" y=\"186\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">巴耳末系的两条发射线</text>",
+    "id": 101706,
+    "ch": 9,
+    "topics": [
+      "原子发光",
+      "氢谱线"
+    ]
+  },
+  {
+    "cn": "光子能量",
+    "en": "Photon Energy",
+    "path": [
+      "光谱基础"
+    ],
+    "alias": "单光子能量 辐射量子",
+    "label": "OpenStax · Astronomy 2e · 5.1 The Behavior of Light",
+    "url": "https://openstax.org/books/astronomy-2e/pages/5-1-the-behavior-of-light",
+    "reviewed": "2026-12-28",
+    "flow": [
+      "限定单个光子",
+      "比较波长",
+      "判断能量高低"
+    ],
+    "desc": "一个光子携带的能量由光的频率决定，频率越高，单个光子的能量越大。",
+    "why": "比较两束光时分清单个光子和整束光。真空中波长较短的光频率较高，单个光子的能量也较高。若要比较一段时间内的总能量，还要知道这段时间内的光子数量。",
+    "names": [
+      "比较两条波形",
+      "核对整束光的说法"
+    ],
+    "plain": [
+      "同样长的一段里，紫光的峰比红光密，哪个光子的能量更高？",
+      "知道一颗紫光光子的能量大，就能说这一整束一定比红光能量大吗？"
+    ],
+    "p": "真空中的同一段距离内，紫光波峰更密、红光波峰更疏。请从波长推到频率，再比较单个光子能量。",
+    "ex": "两束单色光照射相同时间，只知道紫光的光子能量较高。请判断能否据此比较两束光的总能量，并指出还缺什么信息。",
+    "results": [
+      "紫光的波长较短，频率较高，因此单个紫光光子的能量高于单个红光光子。",
+      "不能。总能量还取决于各束光在这段时间内包含多少个光子。需将每个光子的能量乘以各自光子数再比较。"
+    ],
+    "intent": "红光和紫光里哪一种光子带的能量更高",
+    "key": [
+      "光子能量",
+      "光子能量"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">同一段距离内，紫光排列的波峰更密</text><path d=\"M73 61H328\" fill=\"none\" stroke=\"#a7c4b8\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"40\" y=\"66\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#7144ac\">紫光</text><path d=\"M73.0 61.0L74.5 56.6L76.0 52.5L77.5 48.98L79.0 46.28L80.5 44.58L82.0 44.0L83.5 44.58L85.0 46.28L86.5 48.98L88.0 52.5L89.5 56.6L91.0 61.0L92.5 65.4L94.0 69.5L95.5 73.02L97.0 75.72L98.5 77.42L100.0 78.0L101.5 77.42L103.0 75.72L104.5 73.02L106.0 69.5L107.5 65.4L109.0 61.0L110.5 56.6L112.0 52.5L113.5 48.98L115.0 46.28L116.5 44.58L118.0 44.0L119.5 44.58L121.0 46.28L122.5 48.98L124.0 52.5L125.5 56.6L127.0 61.0L128.5 65.4L130.0 69.5L131.5 73.02L133.0 75.72L134.5 77.42L136.0 78.0L137.5 77.42L139.0 75.72L140.5 73.02L142.0 69.5L143.5 65.4L145.0 61.0L146.5 56.6L148.0 52.5L149.5 48.98L151.0 46.28L152.5 44.58L154.0 44.0L155.5 44.58L157.0 46.28L158.5 48.98L160.0 52.5L161.5 56.6L163.0 61.0L164.5 65.4L166.0 69.5L167.5 73.02L169.0 75.72L170.5 77.42L172.0 78.0L173.5 77.42L175.0 75.72L176.5 73.02L178.0 69.5L179.5 65.4L181.0 61.0L182.5 56.6L184.0 52.5L185.5 48.98L187.0 46.28L188.5 44.58L190.0 44.0L191.5 44.58L193.0 46.28L194.5 48.98L196.0 52.5L197.5 56.6L199.0 61.0L200.5 65.4L202.0 69.5L203.5 73.02L205.0 75.72L206.5 77.42L208.0 78.0L209.5 77.42L211.0 75.72L212.5 73.02L214.0 69.5L215.5 65.4L217.0 61.0L218.5 56.6L220.0 52.5L221.5 48.98L223.0 46.28L224.5 44.58L226.0 44.0L227.5 44.58L229.0 46.28L230.5 48.98L232.0 52.5L233.5 56.6L235.0 61.0L236.5 65.4L238.0 69.5L239.5 73.02L241.0 75.72L242.5 77.42L244.0 78.0L245.5 77.42L247.0 75.72L248.5 73.02L250.0 69.5L251.5 65.4L253.0 61.0L254.5 56.6L256.0 52.5L257.5 48.98L259.0 46.28L260.5 44.58L262.0 44.0L263.5 44.58L265.0 46.28L266.5 48.98L268.0 52.5L269.5 56.6L271.0 61.0L272.5 65.4L274.0 69.5L275.5 73.02L277.0 75.72L278.5 77.42L280.0 78.0L281.5 77.42L283.0 75.72L284.5 73.02L286.0 69.5L287.5 65.4L289.0 61.0L290.5 56.6L292.0 52.5L293.5 48.98L295.0 46.28L296.5 44.58L298.0 44.0L299.5 44.58L301.0 46.28L302.5 48.98L304.0 52.5L305.5 56.6L307.0 61.0L308.5 65.4L310.0 69.5L311.5 73.02L313.0 75.72L314.5 77.42L316.0 78.0L317.5 77.42L319.0 75.72L320.5 73.02L322.0 69.5L323.5 65.4L325.0 61.0\" fill=\"none\" stroke=\"#7144ac\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M73 126H328\" fill=\"none\" stroke=\"#a7c4b8\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"40\" y=\"131\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#9e4227\">红光</text><path d=\"M73.0 126.0L74.5 123.47L76.0 120.99L77.5 118.62L79.0 116.42L80.5 114.44L82.0 112.71L83.5 111.28L85.0 110.18L86.5 109.43L88.0 109.05L89.5 109.05L91.0 109.43L92.5 110.18L94.0 111.28L95.5 112.71L97.0 114.44L98.5 116.42L100.0 118.62L101.5 120.99L103.0 123.47L104.5 126.0L106.0 128.53L107.5 131.01L109.0 133.38L110.5 135.58L112.0 137.56L113.5 139.29L115.0 140.72L116.5 141.82L118.0 142.57L119.5 142.95L121.0 142.95L122.5 142.57L124.0 141.82L125.5 140.72L127.0 139.29L128.5 137.56L130.0 135.58L131.5 133.38L133.0 131.01L134.5 128.53L136.0 126.0L137.5 123.47L139.0 120.99L140.5 118.62L142.0 116.42L143.5 114.44L145.0 112.71L146.5 111.28L148.0 110.18L149.5 109.43L151.0 109.05L152.5 109.05L154.0 109.43L155.5 110.18L157.0 111.28L158.5 112.71L160.0 114.44L161.5 116.42L163.0 118.62L164.5 120.99L166.0 123.47L167.5 126.0L169.0 128.53L170.5 131.01L172.0 133.38L173.5 135.58L175.0 137.56L176.5 139.29L178.0 140.72L179.5 141.82L181.0 142.57L182.5 142.95L184.0 142.95L185.5 142.57L187.0 141.82L188.5 140.72L190.0 139.29L191.5 137.56L193.0 135.58L194.5 133.38L196.0 131.01L197.5 128.53L199.0 126.0L200.5 123.47L202.0 120.99L203.5 118.62L205.0 116.42L206.5 114.44L208.0 112.71L209.5 111.28L211.0 110.18L212.5 109.43L214.0 109.05L215.5 109.05L217.0 109.43L218.5 110.18L220.0 111.28L221.5 112.71L223.0 114.44L224.5 116.42L226.0 118.62L227.5 120.99L229.0 123.47L230.5 126.0L232.0 128.53L233.5 131.01L235.0 133.38L236.5 135.58L238.0 137.56L239.5 139.29L241.0 140.72L242.5 141.82L244.0 142.57L245.5 142.95L247.0 142.95L248.5 142.57L250.0 141.82L251.5 140.72L253.0 139.29L254.5 137.56L256.0 135.58L257.5 133.38L259.0 131.01L260.5 128.53L262.0 126.0L263.5 123.47L265.0 120.99L266.5 118.62L268.0 116.42L269.5 114.44L271.0 112.71L272.5 111.28L274.0 110.18L275.5 109.43L277.0 109.05L278.5 109.05L280.0 109.43L281.5 110.18L283.0 111.28L284.5 112.71L286.0 114.44L287.5 116.42L289.0 118.62L290.5 120.99L292.0 123.47L293.5 126.0L295.0 128.53L296.5 131.01L298.0 133.38L299.5 135.58L301.0 137.56L302.5 139.29L304.0 140.72L305.5 141.82L307.0 142.57L308.5 142.95L310.0 142.95L311.5 142.57L313.0 141.82L314.5 140.72L316.0 139.29L317.5 137.56L319.0 135.58L320.5 133.38L322.0 131.01L323.5 128.53L325.0 126.0\" fill=\"none\" stroke=\"#9e4227\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"180\" y=\"177\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">单个紫光光子携带的能量更高</text>",
+    "id": 101707,
+    "ch": 9,
+    "topics": [
+      "原子发光",
+      "光与能量"
+    ]
+  },
+  {
+    "cn": "黑体辐射",
+    "en": "Blackbody Radiation",
+    "path": [
+      "光谱基础"
+    ],
+    "alias": "黑体谱 理想热辐射",
+    "label": "OpenStax · Astronomy 2e · 5.2 The Electromagnetic Spectrum",
+    "url": "https://openstax.org/books/astronomy-2e/pages/5-2-the-electromagnetic-spectrum",
+    "reviewed": "2026-12-28",
+    "flow": [
+      "确认同一标度",
+      "对照峰位",
+      "逐波长比较"
+    ],
+    "desc": "理想黑体能吸收入射的各种波长的光，它发出的热辐射光谱由温度决定。",
+    "why": "比较按波长绘制的黑体曲线时，先确认纵轴采用相同的单位面积辐射强度标度。温度升高后，峰值位置向短波移动，各个固定波长处的辐射也会增强。",
+    "names": [
+      "检查升温动画",
+      "看归一化曲线"
+    ],
+    "plain": [
+      "把黑体加热，动画只把蓝光增强、红光调弱，这样对吗？",
+      "两条光谱都把最高点拉到同样高，还能直接看出谁在每个波长上更亮吗？"
+    ],
+    "p": "在同一纵轴标度下展示黑体辐射随升温的变化。动画把短波端抬高、长波端压低，请指出错误并给出正确曲线变化。",
+    "ex": "两条黑体辐射曲线已分别除以各自峰值。请区分仍可直接比较的峰位，和因归一化而丢失的绝对强度信息。",
+    "results": [
+      "长波端压低有误。升温后，在每个固定波长处辐射都增强，同时按波长画出的谱峰向短波端移动。",
+      "仍能比较峰值对应的波长，进而判断温度高低。两条曲线各用了不同的缩放倍数，纵坐标无法直接比较原始绝对强度。"
+    ],
+    "intent": "温度上升时一个物体只会多发一点蓝光吗",
+    "key": [
+      "黑体辐射",
+      "黑体辐射"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">同一黑体升温后，整条辐射曲线抬高</text><path d=\"M42 149.91L44 149.71L46 149.29L48 148.5L50 147.2L52 145.26L54 142.61L56 139.2L58 135.05L60 130.23L62 124.85L64 119.03L66 112.92L68 106.66L70 100.39L72 94.22L74 88.26L76 82.61L78 77.33L80 72.47L82 68.07L84 64.15L86 60.71L88 57.75L90 55.27L92 53.23L94 51.63L96 50.44L98 49.62L100 49.15L102 49.0L104 49.14L106 49.54L108 50.18L110 51.02L112 52.05L114 53.23L116 54.56L118 56.0L120 57.54L122 59.17L124 60.86L126 62.61L128 64.4L130 66.22L132 68.07L134 69.93L136 71.79L138 73.65L140 75.51L142 77.35L144 79.17L146 80.98L148 82.76L150 84.51L152 86.23L154 87.93L156 89.58L158 91.21L160 92.8L162 94.35L164 95.87L166 97.35L168 98.8L170 100.21L172 101.58L174 102.91L176 104.21L178 105.48L180 106.7L182 107.9L184 109.06L186 110.19L188 111.28L190 112.35L192 113.38L194 114.38L196 115.35L198 116.3L200 117.21L202 118.1L204 118.96L206 119.8L208 120.61L210 121.39L212 122.16L214 122.9L216 123.61L218 124.31L220 124.99L222 125.64L224 126.28L226 126.89L228 127.49L230 128.07L232 128.63L234 129.18L236 129.71L238 130.22L240 130.72L242 131.21L244 131.68L246 132.13L248 132.58L250 133.01L252 133.42L254 133.83L256 134.22L258 134.6L260 134.98L262 135.34L264 135.69L266 136.03L268 136.36L270 136.68L272 136.99L274 137.3L276 137.59L278 137.88L280 138.16L282 138.43L284 138.69L286 138.95L288 139.2L290 139.44L292 139.68L294 139.91L296 140.13L298 140.35L300 140.56L302 140.77L304 140.97L306 141.16L308 141.35L310 141.54L312 141.72L314 141.9L316 142.07L318 142.24L320 142.4L322 142.56L324 142.71L326 142.86L328 143.01L330 143.15L332 143.29L334 143.43\" fill=\"none\" stroke=\"#9e4227\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M42 150.0L44 150.0L46 149.99L48 149.97L50 149.94L52 149.87L54 149.74L56 149.55L58 149.26L60 148.86L62 148.34L64 147.69L66 146.91L68 145.99L70 144.95L72 143.81L74 142.56L76 141.25L78 139.88L80 138.47L82 137.05L84 135.62L86 134.22L88 132.85L90 131.53L92 130.27L94 129.07L96 127.95L98 126.91L100 125.95L102 125.07L104 124.29L106 123.58L108 122.96L110 122.43L112 121.97L114 121.59L116 121.28L118 121.04L120 120.87L122 120.76L124 120.71L126 120.71L128 120.76L130 120.85L132 120.99L134 121.16L136 121.37L138 121.61L140 121.88L142 122.17L144 122.48L146 122.82L148 123.17L150 123.54L152 123.91L154 124.3L156 124.7L158 125.11L160 125.52L162 125.94L164 126.36L166 126.78L168 127.2L170 127.62L172 128.04L174 128.46L176 128.88L178 129.29L180 129.7L182 130.11L184 130.51L186 130.91L188 131.3L190 131.69L192 132.07L194 132.45L196 132.82L198 133.18L200 133.54L202 133.89L204 134.23L206 134.57L208 134.9L210 135.22L212 135.54L214 135.86L216 136.16L218 136.46L220 136.75L222 137.04L224 137.32L226 137.59L228 137.86L230 138.12L232 138.38L234 138.63L236 138.87L238 139.11L240 139.35L242 139.58L244 139.8L246 140.02L248 140.23L250 140.44L252 140.64L254 140.84L256 141.03L258 141.22L260 141.41L262 141.59L264 141.76L266 141.94L268 142.1L270 142.27L272 142.43L274 142.58L276 142.74L278 142.89L280 143.03L282 143.17L284 143.31L286 143.45L288 143.58L290 143.71L292 143.84L294 143.96L296 144.08L298 144.2L300 144.31L302 144.42L304 144.53L306 144.64L308 144.75L310 144.85L312 144.95L314 145.05L316 145.14L318 145.23L320 145.33L322 145.41L324 145.5L326 145.59L328 145.67L330 145.75L332 145.83L334 145.91\" fill=\"none\" stroke=\"#457a9c\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M20 36V150H337\" fill=\"none\" stroke=\"#213e3b\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"310\" y=\"168\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">波长</text><text x=\"49\" y=\"48\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">光强</text><text x=\"179\" y=\"51\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#9e4227\">高温</text><text x=\"147\" y=\"143\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#457a9c\">低温</text><text x=\"167\" y=\"185\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">同一波长处，较热的黑体辐射更强</text>",
+    "id": 101708,
+    "ch": 9,
+    "topics": [
+      "热辐射",
+      "谱形"
+    ]
+  },
+  {
+    "cn": "维恩位移定律",
+    "en": "Wien’s Displacement Law",
+    "path": [
+      "光谱基础"
+    ],
+    "alias": "维恩定律 黑体峰值波长",
+    "label": "OpenStax · Astronomy 2e · 5.2 The Electromagnetic Spectrum",
+    "url": "https://openstax.org/books/astronomy-2e/pages/5-2-the-electromagnetic-spectrum",
+    "reviewed": "2026-12-28",
+    "flow": [
+      "核对波长轴",
+      "读峰值位置",
+      "取倒数比"
+    ],
+    "desc": "按波长绘制的黑体辐射谱中，峰值波长与开尔文温度成反比。",
+    "why": "找到两条曲线最高点对应的横坐标，确认横轴是波长。绝对温度之比等于峰值波长之比的倒数。即使两条曲线分别归一化到相同峰高，仍可比较峰的位置。",
+    "names": [
+      "比较峰位",
+      "预测升温后峰位"
+    ],
+    "plain": [
+      "两个峰一样高，甲在 500 纳米，乙在 1000 纳米，谁温度更高？",
+      "黑体原来峰在 900 纳米，开尔文温度变成原来的 1.5 倍，峰会去哪？"
+    ],
+    "p": "两条按波长绘制的黑体谱峰高均已归一化，甲峰在 500 nm，乙峰在 1000 nm。请用维恩位移定律比较两者的绝对温度。",
+    "ex": "黑体按波长绘制的谱峰在 900 nm，绝对温度升至原先的 1.5 倍。请按维恩位移定律给出新峰值波长和移动方向。",
+    "results": [
+      "甲更热，甲与乙的温度比为 1000 ÷ 500 = 2。曲线经过归一化，峰高相同不代表温度相同。",
+      "新峰位为 900 ÷ 1.5 = 600 nm，向短波端移动了 300 nm。"
+    ],
+    "intent": "一条曲线的峰在 500 纳米另一条在 1000 纳米哪个更热",
+    "key": [
+      "维恩位移定律",
+      "维恩位移定律"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">按波长绘图，峰位越靠左，温度越高</text><path d=\"M20 36V150H337\" fill=\"none\" stroke=\"#213e3b\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"310\" y=\"168\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">波长</text><text x=\"49\" y=\"48\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">光强</text><path d=\"M42 149.99L44 149.96L46 149.89L48 149.72L50 149.4L52 148.84L54 147.96L56 146.69L58 144.97L60 142.76L62 140.05L64 136.87L66 133.24L68 129.23L70 124.91L72 120.36L74 115.65L76 110.88L78 106.11L80 101.41L82 96.85L84 92.47L86 88.32L88 84.43L90 80.83L92 77.54L94 74.55L96 71.89L98 69.54L100 67.51L102 65.78L104 64.34L106 63.18L108 62.28L110 61.64L112 61.22L114 61.02L116 61.02L118 61.21L120 61.55L122 62.05L124 62.69L126 63.44L128 64.31L130 65.27L132 66.31L134 67.43L136 68.61L138 69.85L140 71.13L142 72.45L144 73.8L146 75.18L148 76.57L150 77.98L152 79.39L154 80.81L156 82.22L158 83.64L160 85.04L162 86.44L164 87.82L166 89.2L168 90.55L170 91.89L172 93.21L174 94.5L176 95.78L178 97.04L180 98.27L182 99.48L184 100.67L186 101.83L188 102.97L190 104.08L192 105.17L194 106.24L196 107.28L198 108.3L200 109.29L202 110.27L204 111.21L206 112.14L208 113.04L210 113.92L212 114.78L214 115.62L216 116.44L218 117.23L220 118.01L222 118.77L224 119.5L226 120.22L228 120.92L230 121.6L232 122.27L234 122.92L236 123.55L238 124.16L240 124.76L242 125.34L244 125.91L246 126.46L248 127.0L250 127.52L252 128.03L254 128.53L256 129.01L258 129.49L260 129.95L262 130.39L264 130.83L266 131.25L268 131.67L270 132.07L272 132.46L274 132.85L276 133.22L278 133.58L280 133.94L282 134.28L284 134.62L286 134.95L288 135.27L290 135.58L292 135.89L294 136.18L296 136.47L298 136.75L300 137.03L302 137.3L304 137.56L306 137.81L308 138.06L310 138.31L312 138.54L314 138.77L316 139.0L318 139.22L320 139.44L322 139.65L324 139.85L326 140.05L328 140.25L330 140.44L332 140.62L334 140.8\" fill=\"none\" stroke=\"#9e4227\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M42 150.0L44 150.0L46 150.0L48 150.0L50 150.0L52 150.0L54 150.0L56 150.0L58 150.0L60 150.0L62 150.0L64 149.99L66 149.98L68 149.96L70 149.94L72 149.89L74 149.82L76 149.72L78 149.59L80 149.4L82 149.16L84 148.84L86 148.45L88 147.96L90 147.38L92 146.69L94 145.89L96 144.97L98 143.93L100 142.76L102 141.47L104 140.05L106 138.52L108 136.87L110 135.1L112 133.24L114 131.28L116 129.23L118 127.1L120 124.91L122 122.66L124 120.36L126 118.02L128 115.65L130 113.27L132 110.88L134 108.49L136 106.11L138 103.74L140 101.41L142 99.11L144 96.85L146 94.63L148 92.47L150 90.36L152 88.32L154 86.34L156 84.43L158 82.6L160 80.83L162 79.15L164 77.54L166 76.01L168 74.55L170 73.18L172 71.89L174 70.68L176 69.54L178 68.49L180 67.51L182 66.61L184 65.78L186 65.02L188 64.34L190 63.72L192 63.18L194 62.7L196 62.28L198 61.93L200 61.64L202 61.4L204 61.22L206 61.1L208 61.02L210 61.0L212 61.02L214 61.09L216 61.21L218 61.36L220 61.55L222 61.78L224 62.05L226 62.35L228 62.69L230 63.05L232 63.44L234 63.86L236 64.31L238 64.78L240 65.27L242 65.78L244 66.31L246 66.86L248 67.43L250 68.02L252 68.61L254 69.23L256 69.85L258 70.49L260 71.13L262 71.79L264 72.45L266 73.12L268 73.8L270 74.49L272 75.18L274 75.87L276 76.57L278 77.27L280 77.98L282 78.68L284 79.39L286 80.1L288 80.81L290 81.52L292 82.22L294 82.93L296 83.64L298 84.34L300 85.04L302 85.74L304 86.44L306 87.13L308 87.82L310 88.51L312 89.2L314 89.87L316 90.55L318 91.22L320 91.89L322 92.55L324 93.21L326 93.86L328 94.5L330 95.15L332 95.78L334 96.41\" fill=\"none\" stroke=\"#457a9c\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M115 61V150\" fill=\"none\" stroke=\"#9e4227\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"3 4\"/><text x=\"115\" y=\"47\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#9e4227\">甲 500 nm</text><path d=\"M210 61V150\" fill=\"none\" stroke=\"#457a9c\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"3 4\"/><text x=\"210\" y=\"47\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#457a9c\">乙 1000 nm</text><text x=\"167\" y=\"184\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">峰高已归一化 · 甲的绝对温度为乙的两倍</text>",
+    "id": 101709,
+    "ch": 9,
+    "topics": [
+      "热辐射",
+      "谱形"
+    ]
+  },
+  {
+    "cn": "斯特藩–玻尔兹曼定律",
+    "en": "Stefan–Boltzmann Law",
+    "path": [
+      "光谱基础"
+    ],
+    "alias": "斯特藩定律 斯蒂芬玻尔兹曼定律",
+    "label": "OpenStax · Astronomy 2e · 5.2 The Electromagnetic Spectrum",
+    "url": "https://openstax.org/books/astronomy-2e/pages/5-2-the-electromagnetic-spectrum",
+    "reviewed": "2026-12-28",
+    "flow": [
+      "换算绝对温度",
+      "取四次方",
+      "核对面积"
+    ],
+    "desc": "黑体单位面积向外发出的全波段辐射功率，与其绝对温度的四次方成正比。",
+    "why": "先用开尔文比较温度，再把温度比取四次方，得到单位面积发射功率比。比较整个表面的总发射功率时，还要乘上面积比。这里要计入所有波长，不能只看可见光。",
+    "names": [
+      "填功率对照图",
+      "核对面积改变"
+    ],
+    "plain": [
+      "面积相同，温度从 T 变到 2T，原来辐射功率画一格，后来要画几格？",
+      "温度是原来的两倍，面积只剩四分之一，发出去的总功率变几倍？"
+    ],
+    "p": "两个等面积理想黑体的绝对温度分别为 T 和 2T。请用斯特藩–玻尔兹曼定律比较全波段发射功率，并用整数格表示。",
+    "ex": "一个理想黑体的开尔文温度变为原来的两倍，发射面积变为原来的四分之一。请按斯特藩–玻尔兹曼定律分别比较单位面积与总发射功率。",
+    "results": [
+      "温度比为 2，功率比为 2 的四次方，即 16。若较冷的黑体画一格，较热的应画十六格。",
+      "单位面积发射功率变为原来的 16 倍。总发射功率还要乘以面积比，即 16 × 1/4 = 4 倍。"
+    ],
+    "intent": "黑体的温度翻一倍为什么总辐射不是只翻一倍",
+    "key": [
+      "斯特藩–玻尔兹曼定律",
+      "斯特藩–玻尔兹曼定律"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">同样面积，绝对温度翻倍</text><rect x=\"75\" y=\"81\" width=\"23\" height=\"23\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#457a9c\"/><text x=\"87\" y=\"57\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"600\" fill=\"#457a9c\">T</text><text x=\"87\" y=\"155\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#457a9c\">1 份</text><rect x=\"206\" y=\"47\" width=\"23\" height=\"21\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#d65e35\"/><rect x=\"231\" y=\"47\" width=\"23\" height=\"21\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#d65e35\"/><rect x=\"256\" y=\"47\" width=\"23\" height=\"21\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#d65e35\"/><rect x=\"281\" y=\"47\" width=\"23\" height=\"21\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#d65e35\"/><rect x=\"206\" y=\"70\" width=\"23\" height=\"21\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#d65e35\"/><rect x=\"231\" y=\"70\" width=\"23\" height=\"21\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#d65e35\"/><rect x=\"256\" y=\"70\" width=\"23\" height=\"21\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#d65e35\"/><rect x=\"281\" y=\"70\" width=\"23\" height=\"21\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#d65e35\"/><rect x=\"206\" y=\"93\" width=\"23\" height=\"21\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#d65e35\"/><rect x=\"231\" y=\"93\" width=\"23\" height=\"21\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#d65e35\"/><rect x=\"256\" y=\"93\" width=\"23\" height=\"21\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#d65e35\"/><rect x=\"281\" y=\"93\" width=\"23\" height=\"21\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#d65e35\"/><rect x=\"206\" y=\"116\" width=\"23\" height=\"21\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#d65e35\"/><rect x=\"231\" y=\"116\" width=\"23\" height=\"21\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#d65e35\"/><rect x=\"256\" y=\"116\" width=\"23\" height=\"21\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#d65e35\"/><rect x=\"281\" y=\"116\" width=\"23\" height=\"21\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#d65e35\"/><text x=\"252\" y=\"40\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#9e4227\">2T</text><text x=\"252\" y=\"155\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#9e4227\">16 份</text><path d=\"M122 93H176m-7 -5l7 5l-7 5\" fill=\"none\" stroke=\"#34776e\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"180\" y=\"182\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">每格表示相同的辐射功率</text>",
+    "id": 101710,
+    "ch": 9,
+    "topics": [
+      "热辐射",
+      "总辐射功率"
+    ]
+  },
+  {
+    "cn": "发球框轮换",
+    "en": "Alternating Service Boxes",
+    "path": [
+      "壁球"
+    ],
+    "alias": "壁球左右换框 发球格轮换",
+    "intent": "从右边发球赢了，下一球又要重打，到底该站哪一边？",
+    "desc": "同一名壁球发球员赢得回合后交换左右发球框，遇到重打则在刚使用的框再次发球。",
+    "why": "从球员面向前墙的方向分左右。每局开始或重新取得发球权时可以自选起始框。接下来只在该发球员赢得回合后调整左右框。判重打没有人赢得该回合，所以保持原框。",
+    "flow": [
+      "标初始框",
+      "看回合结果",
+      "决定换边"
+    ],
+    "names": [
+      "连发遇重打",
+      "重新拿到发球权"
+    ],
+    "plain": [
+      "甲第一次在右边发球赢了，第二球判重打，三次分别从哪发？",
+      "刚才对方从左边发球，我接发得分后必须去右边吗？"
+    ],
+    "p": "单打壁球的发球框轮换规则是，发球员赢下回合后下一次要换到另一侧发球，回合判重打则在刚才的框重发。甲第一次从右框发球，赢下这一回合。甲第二次发球所在的回合被判重打。请逐次列出甲第一、第二和第三次发球的位置，分别说明什么时候换边、什么时候不换边。",
+    "ex": "单打壁球中，甲从左框发球后乙赢了这一分。按发球框轮换，乙第一次能否选左框？若又赢一球，下一次站哪边？",
+    "results": [
+      "第一次右框。赢得回合后换到左框发第二次。第二个回合判重打，不换边，第三次仍从左框发。",
+      "乙新取得发球权，可自选左框。若乙从左框发球又赢下回合，下一次就改到右框。"
+    ],
+    "key": [
+      "发球框轮换",
+      "发球框轮换"
+    ],
+    "label": "World Squash 单打规则 2025 · 5.2–5.3",
+    "url": "https://worldsquashofficiating.com/rules-of-squash/",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"18\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">面向前墙 · 甲连发三次</text><g transform=\"translate(20 31) scale(0.8 0.8)\"><rect x=\"0\" y=\"0\" width=\"100\" height=\"152\" rx=\"0\" fill=\"#e7f1ea\"/><rect x=\"75\" y=\"85\" width=\"25\" height=\"25\" rx=\"0\" fill=\"#e99a5a\"/><path d=\"M0 0H100V152H0Z\" stroke=\"#213e3b\" stroke-width=\"2.1\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 85H100M50 85V152M0 110H25V85M75 85V110H100\" stroke=\"#c24c26\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0H100\" stroke=\"#213e3b\" stroke-width=\"4.1\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"90\" cy=\"109\" r=\"5\" fill=\"#202a32\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"88.4\" cy=\"107.2\" r=\"0.9\" fill=\"#fffef6\" stroke=\"none\" stroke-width=\"1\"/><text x=\"60\" y=\"179\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">右框</text><g transform=\"translate(139 31) scale(0.8 0.8)\"><rect x=\"0\" y=\"0\" width=\"100\" height=\"152\" rx=\"0\" fill=\"#e7f1ea\"/><rect x=\"0\" y=\"85\" width=\"25\" height=\"25\" rx=\"0\" fill=\"#e99a5a\"/><path d=\"M0 0H100V152H0Z\" stroke=\"#213e3b\" stroke-width=\"2.1\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 85H100M50 85V152M0 110H25V85M75 85V110H100\" stroke=\"#c24c26\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0H100\" stroke=\"#213e3b\" stroke-width=\"4.1\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"149\" cy=\"109\" r=\"5\" fill=\"#202a32\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"147.4\" cy=\"107.2\" r=\"0.9\" fill=\"#fffef6\" stroke=\"none\" stroke-width=\"1\"/><text x=\"179\" y=\"179\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">左框</text><g transform=\"translate(258 31) scale(0.8 0.8)\"><rect x=\"0\" y=\"0\" width=\"100\" height=\"152\" rx=\"0\" fill=\"#e7f1ea\"/><rect x=\"0\" y=\"85\" width=\"25\" height=\"25\" rx=\"0\" fill=\"#e99a5a\"/><path d=\"M0 0H100V152H0Z\" stroke=\"#213e3b\" stroke-width=\"2.1\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 85H100M50 85V152M0 110H25V85M75 85V110H100\" stroke=\"#c24c26\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0H100\" stroke=\"#213e3b\" stroke-width=\"4.1\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"268\" cy=\"109\" r=\"5\" fill=\"#202a32\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"266.4\" cy=\"107.2\" r=\"0.9\" fill=\"#fffef6\" stroke=\"none\" stroke-width=\"1\"/><text x=\"298\" y=\"179\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">左框</text><path d=\"M105 88L132 88\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(132 88) rotate(0.0)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"119\" y=\"76\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#c24c26\">赢球</text><path d=\"M224 88L251 88\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(251 88) rotate(0.0)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"238\" y=\"76\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#c24c26\">重打</text>",
+    "id": 101711,
+    "ch": 2,
+    "topics": [
+      "发球",
+      "起始位置"
+    ]
+  },
+  {
+    "cn": "发球框落脚",
+    "en": "Foot Placement in the Service Box",
+    "path": [
+      "壁球"
+    ],
+    "alias": "壁球发球站位 框内着地",
+    "intent": "发球时有一只脚在框外，算不算失误？",
+    "desc": "在球拍击到球的瞬间，至少要有一只脚接触发球框内的地面，且这只脚不碰任何框线。",
+    "why": "用击球瞬间的画面作判断。先找出哪只脚在框内着地，再看它有没有擦到边线。只要有一只脚满足要求，另一只脚在框外也不影响这一项。准备姿势和随挥后的落脚不能替代这帧。",
+    "flow": [
+      "定格击球",
+      "查着地脚",
+      "核对框线"
+    ],
+    "names": [
+      "两种发球站位",
+      "抬脚时刻"
+    ],
+    "plain": [
+      "两人右脚都在框外，左脚一个在线内，一个压线，谁合格？",
+      "原本框内的脚发球时完全抬起来了，挥完才踩回去。"
+    ],
+    "p": "单打壁球只判断发球框落脚。击球时甲左脚完整着地在框内，乙左脚鞋底压住框线，两人右脚都在框外。分别判定。",
+    "ex": "按壁球发球框落脚判断，击球瞬间左脚在框内悬空，右脚在框外着地。击完左脚落回框内，能否补正？",
+    "results": [
+      "甲符合要求，有一只脚在框内着地且不触线。乙没有一只脚满足要求，发球失误。",
+      "不能。球拍触球时没有脚接触框内地面，之后落回框内不改变判定。"
+    ],
+    "key": [
+      "发球框落脚",
+      "发球框落脚"
+    ],
+    "label": "World Squash 单打规则 2025 · 5.7.2、5.8",
+    "url": "https://worldsquashofficiating.com/rules-of-squash/",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">击球瞬间 · 另一脚在框外</text><rect x=\"18\" y=\"43\" width=\"144\" height=\"101\" rx=\"1\" fill=\"#e7f1ea\"/><rect x=\"18\" y=\"43\" width=\"90\" height=\"90\" rx=\"0\" fill=\"#d2e5d6\"/><path d=\"M18 141V43H162M108 43v90h-90\" stroke=\"#c24c26\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(73 60) scale(1 1)\"><path d=\"M0 0Q-11 0 -10 16L-6 41Q-5 49 3 48Q10 46 9 37L12 13Q10 0 0 0Z\" stroke=\"#213e3b\" stroke-width=\"1.8\" fill=\"#307667\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-6 18h15M-6 24h14M-4 30h10\" stroke=\"#fffef6\" stroke-width=\"1.4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(142 83) scale(1 1)\"><path d=\"M0 0Q-11 0 -10 16L-6 41Q-5 49 3 48Q10 46 9 37L12 13Q10 0 0 0Z\" stroke=\"#213e3b\" stroke-width=\"1.8\" fill=\"#307667\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-6 18h15M-6 24h14M-4 30h10\" stroke=\"#fffef6\" stroke-width=\"1.4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M25 169l5 5 10 -11\" stroke=\"#307667\" stroke-width=\"3.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"105\" y=\"174\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#213e3b\">甲 · 一脚框内</text><rect x=\"198\" y=\"43\" width=\"144\" height=\"101\" rx=\"1\" fill=\"#e7f1ea\"/><rect x=\"198\" y=\"43\" width=\"90\" height=\"90\" rx=\"0\" fill=\"#d2e5d6\"/><path d=\"M198 141V43H342M288 43v90h-90\" stroke=\"#c24c26\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(287 60) scale(1 1)\"><path d=\"M0 0Q-11 0 -10 16L-6 41Q-5 49 3 48Q10 46 9 37L12 13Q10 0 0 0Z\" stroke=\"#213e3b\" stroke-width=\"1.8\" fill=\"#307667\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-6 18h15M-6 24h14M-4 30h10\" stroke=\"#fffef6\" stroke-width=\"1.4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(322 83) scale(1 1)\"><path d=\"M0 0Q-11 0 -10 16L-6 41Q-5 49 3 48Q10 46 9 37L12 13Q10 0 0 0Z\" stroke=\"#213e3b\" stroke-width=\"1.8\" fill=\"#307667\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-6 18h15M-6 24h14M-4 30h10\" stroke=\"#fffef6\" stroke-width=\"1.4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M207 164l10 10m-10 0l10 -10\" stroke=\"#c24c26\" stroke-width=\"3.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"285\" y=\"174\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#213e3b\">乙 · 左脚踩线</text>",
+    "id": 101712,
+    "ch": 2,
+    "topics": [
+      "发球",
+      "起始位置"
+    ]
+  },
+  {
+    "cn": "前墙发球线",
+    "en": "Front Wall Service Line",
+    "path": [
+      "壁球"
+    ],
+    "alias": "壁球发球高度 前墙中线",
+    "intent": "发球撞在前墙横线上，能算有效吗？",
+    "desc": "发球必须直接打向前墙，接触点在发球线上方、出界线下方，两条线本身都不能碰。",
+    "why": "先认出前墙中部的发球线和靠顶的出界线，再看发球第一次触墙的地方。发球和普通回球的高度要求不同。进入对拉后，低于发球线仍可能有效，还要看是否高过底部下界板。",
+    "flow": [
+      "识别两线",
+      "查首触位置",
+      "排除碰线"
+    ],
+    "names": [
+      "前墙三处落点",
+      "对拉低球"
+    ],
+    "plain": [
+      "甲在线间，乙碰中线，丙碰顶线，哪一球过关？",
+      "两球打在同一点，都低于发球用的中间横线。"
+    ],
+    "p": "单打壁球发球直接击前墙。甲在前墙发球线和出界线之间，乙击中发球线，丙触到出界线。只判高度。",
+    "ex": "第一球是发球，第二球是对拉回球。两球都只触前墙，位于前墙发球线下方、下界板上方，其他条件合规。分别判定。",
+    "results": [
+      "甲符合。乙、丙都碰到了不允许触及的边界，均为发球失误。",
+      "发球过低，失误。普通回球只需高于下界板且低于出界线，这一高度可以继续比赛。"
+    ],
+    "key": [
+      "前墙发球线",
+      "前墙发球线"
+    ],
+    "label": "World Squash 单打规则 2025 · 5.7.3、5.8、6.2.2",
+    "url": "https://worldsquashofficiating.com/rules-of-squash/",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">前墙正面 · 首次击墙点</text><rect x=\"27\" y=\"33\" width=\"306\" height=\"118\" rx=\"0\" fill=\"#e7f1ea\"/><rect x=\"27\" y=\"136\" width=\"306\" height=\"15\" rx=\"0\" fill=\"#a8c5ba\"/><path d=\"M27 151V33H333V151H27\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M27 45H333M27 97H333M27 136H333\" stroke=\"#c24c26\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"29\" y=\"47\" width=\"302\" height=\"48\" rx=\"0\" fill=\"#d2e5d6\"/><text x=\"285\" y=\"66\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#307667\">有效带</text><text x=\"278\" y=\"116\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#c24c26\">发球线</text><circle cx=\"113\" cy=\"71\" r=\"6\" fill=\"#202a32\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"111.1\" cy=\"68.8\" r=\"1.1\" fill=\"#fffef6\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"195\" cy=\"97\" r=\"6\" fill=\"#202a32\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"193.1\" cy=\"94.8\" r=\"1.1\" fill=\"#fffef6\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"57\" cy=\"45\" r=\"6\" fill=\"#202a32\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"55.1\" cy=\"42.8\" r=\"1.1\" fill=\"#fffef6\" stroke=\"none\" stroke-width=\"1\"/><text x=\"91\" y=\"76\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#307667\">甲</text><text x=\"196\" y=\"84\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#213e3b\">乙</text><text x=\"57\" y=\"67\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#213e3b\">丙</text><path d=\"M67 175l5 5 10 -11\" stroke=\"#307667\" stroke-width=\"3.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"103\" y=\"180\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">甲</text><path d=\"M167 170l10 10m-10 0l10 -10\" stroke=\"#c24c26\" stroke-width=\"3.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"222\" y=\"180\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">乙和丙</text>",
+    "id": 101713,
+    "ch": 2,
+    "topics": [
+      "发球",
+      "击墙高度"
+    ]
+  },
+  {
+    "cn": "对角后场落区",
+    "en": "Opposite Quarter-Court",
+    "path": [
+      "壁球"
+    ],
+    "alias": "壁球接发区 对角后四分之一区",
+    "intent": "从右边发球，碰完前墙后应该落在哪一块地面？",
+    "desc": "接发方未截击时，发球第一次落地须在对角的后场四分之一区内，落点不能触线。",
+    "why": "把短线后方沿中线分成左右两块。站右框就瞄准左后区，站左框则反过来。判断的是第一次落地，球在空中越过哪条线不算落地。若接发方提前截击，就没有首落点可查。",
+    "flow": [
+      "找发球框",
+      "标对角后区",
+      "查第一跳"
+    ],
+    "names": [
+      "右框发球",
+      "中线争议"
+    ],
+    "plain": [
+      "从右边发球碰了前墙，弹到左后方就对了吗？",
+      "左发球框的来球第一次刚好压住后场中线，第二跳进右后区。"
+    ],
+    "p": "壁球面向前墙从右框发球，其他条件合规，对方未截击。球先落在短线后、半场线左侧，远离所有地线。按对角后场落区判定。",
+    "ex": "接发方未截击，左框发出的球首次落地压半场线，随后弹向右后区。用对角后场落区判断能否算好发球。",
+    "results": [
+      "合格。面向前墙时，右框的目标是左后四分之一区。首跳在区内且不压线。",
+      "发球失误。第一次落地已触线，后续弹进右后区不能改判。"
+    ],
+    "key": [
+      "对角后场落区",
+      "对角后场落区"
+    ],
+    "label": "World Squash 单打规则 2025 · 5.7.4、5.8 与附录 1",
+    "url": "https://worldsquashofficiating.com/rules-of-squash/",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"18\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">从右框发球 · 接发方未截击</text><g transform=\"translate(129 27) scale(1.0 1.0)\"><rect x=\"0\" y=\"0\" width=\"100\" height=\"152\" rx=\"0\" fill=\"#e7f1ea\"/><rect x=\"0\" y=\"85\" width=\"50\" height=\"67\" rx=\"0\" fill=\"#d2e5d6\"/><rect x=\"75\" y=\"85\" width=\"25\" height=\"25\" rx=\"0\" fill=\"#e99a5a\"/><path d=\"M0 0H100V152H0Z\" stroke=\"#213e3b\" stroke-width=\"2.1\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 85H100M50 85V152M0 110H25V85M75 85V110H100\" stroke=\"#c24c26\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0H100\" stroke=\"#213e3b\" stroke-width=\"4.1\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M216 124L186 27L150 164\" stroke=\"#307667\" stroke-width=\"2.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M194 54L186 27\" stroke=\"#307667\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(186 27) rotate(-106.5)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#307667\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M157 137L150 164\" stroke=\"#307667\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(150 164) rotate(104.53)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#307667\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"216\" cy=\"124\" r=\"5\" fill=\"#c24c26\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"214.4\" cy=\"122.2\" r=\"0.9\" fill=\"#fffef6\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"150\" cy=\"164\" r=\"5\" fill=\"#202a32\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"148.4\" cy=\"162.2\" r=\"0.9\" fill=\"#fffef6\" stroke=\"none\" stroke-width=\"1\"/><text x=\"64\" y=\"125\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#307667\">左后区</text><path d=\"M78 131L136 151\" stroke=\"#307667\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(136 151) rotate(19.03)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#307667\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"286\" y=\"113\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#c24c26\">右发球框</text><path d=\"M278 121L226 125\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(226 125) rotate(175.6)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"284\" y=\"162\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#213e3b\">前墙在上</text>",
+    "id": 101714,
+    "ch": 2,
+    "topics": [
+      "发球",
+      "落地区域"
+    ]
+  },
+  {
+    "cn": "侧墙借击",
+    "en": "Boast in Squash",
+    "path": [
+      "壁球"
+    ],
+    "alias": "壁球借墙 先侧墙后前墙",
+    "intent": "先碰侧墙再弹到前墙，这一拍算不算好球？",
+    "desc": "在对拉中借助侧墙把球送到前墙，球在到达前墙前不能先落地，也不能出界。",
+    "why": "回放时先分清是发球还是回球。发球要直接触及前墙，普通回球则允许先碰其他墙。顺着球路逐个标记侧墙、前墙、地面，才能确定是不是在第一次落地前已打到前墙有效区。",
+    "flow": [
+      "区分发回球",
+      "顺数触点",
+      "核验前墙"
+    ],
+    "names": [
+      "相同球路不同阶段",
+      "先碰地的借墙"
+    ],
+    "plain": [
+      "一模一样先碰侧墙再到前墙，为什么开球和对拉判得不同？",
+      "球借侧墙转向，却先撞了地面才到前墙。"
+    ],
+    "p": "单打壁球球路均为侧墙、前墙有效带、地面，其余条件合规。分别作为对拉回球和发球，判断侧墙借击是否合法。",
+    "ex": "单打壁球对拉时，侧墙借击依次碰到侧墙、地面、前墙。即使前墙触点足够高，这拍有效吗？",
+    "results": [
+      "普通回球允许先碰侧墙再触前墙。发球要求直接到前墙，这条路径用于发球会失误。",
+      "无效。球必须先到前墙再落地，这次在触前墙前已经碰地，应判低球失误。"
+    ],
+    "key": [
+      "侧墙借击",
+      "侧墙借击"
+    ],
+    "label": "World Squash 单打规则 2025 · 5.7.3、6.2.2",
+    "url": "https://worldsquashofficiating.com/rules-of-squash/",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"18\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">同一路径 · 先侧墙再前墙</text><g transform=\"translate(43 28) scale(0.82 0.82)\"><rect x=\"0\" y=\"0\" width=\"100\" height=\"152\" rx=\"0\" fill=\"#e7f1ea\"/><path d=\"M0 0H100V152H0Z\" stroke=\"#213e3b\" stroke-width=\"2.1\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 85H100M50 85V152M0 110H25V85M75 85V110H100\" stroke=\"#c24c26\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0H100\" stroke=\"#213e3b\" stroke-width=\"4.1\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M59 116L125 59L89 28\" stroke=\"#307667\" stroke-width=\"2.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"59\" cy=\"116\" r=\"5\" fill=\"#202a32\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"57.4\" cy=\"114.2\" r=\"0.9\" fill=\"#fffef6\" stroke=\"none\" stroke-width=\"1\"/><path d=\"M104 77L124 60\" stroke=\"#307667\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(124 60) rotate(-40.36)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#307667\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M102 40L89 28\" stroke=\"#307667\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(89 28) rotate(-137.29)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#307667\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M38 174l5 5 10 -11\" stroke=\"#307667\" stroke-width=\"3.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"97\" y=\"179\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">对拉回球</text><g transform=\"translate(214 28) scale(0.82 0.82)\"><rect x=\"0\" y=\"0\" width=\"100\" height=\"152\" rx=\"0\" fill=\"#e7f1ea\"/><path d=\"M0 0H100V152H0Z\" stroke=\"#213e3b\" stroke-width=\"2.1\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 85H100M50 85V152M0 110H25V85M75 85V110H100\" stroke=\"#c24c26\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0H100\" stroke=\"#213e3b\" stroke-width=\"4.1\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M230 116L296 59L260 28\" stroke=\"#c24c26\" stroke-width=\"2.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"230\" cy=\"116\" r=\"5\" fill=\"#202a32\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"228.4\" cy=\"114.2\" r=\"0.9\" fill=\"#fffef6\" stroke=\"none\" stroke-width=\"1\"/><path d=\"M275 77L295 60\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(295 60) rotate(-40.36)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M273 40L260 28\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(260 28) rotate(-137.29)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M211 169l10 10m-10 0l10 -10\" stroke=\"#c24c26\" stroke-width=\"3.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"268\" y=\"179\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">首拍发球</text>",
+    "id": 101715,
+    "ch": 2,
+    "topics": [
+      "回球",
+      "击墙顺序"
+    ]
+  },
+  {
+    "cn": "下界板",
+    "en": "Tin",
+    "path": [
+      "壁球"
+    ],
+    "alias": "壁球铁板 前墙底板",
+    "intent": "前墙靠地的板子上沿算墙面，还是算低球？",
+    "desc": "前墙从地面到最低横线的整条区域，包括那条横线，都是壁球的下界板。",
+    "why": "看完整的前墙触碰过程。球落在最低横线上就已经碰板。即使先打到有效墙面，只要这次回球随后又碰下界板，也要判低球。板材是否真的由金属制成不影响边界判断。",
+    "flow": [
+      "认最低线",
+      "看触点",
+      "查反弹"
+    ],
+    "names": [
+      "最低线归属",
+      "二次擦板"
+    ],
+    "plain": [
+      "甲在线上方、乙压线、丙打在板上，哪个高度有效？",
+      "球先打中好位置，马上又擦到前墙底板，算好球吗？"
+    ],
+    "p": "单打壁球对拉，三球都未出界。甲只击中下界板上方的前墙，乙触到最低横线，丙直接击中板面。分别判定。",
+    "ex": "对拉中球先触前墙有效区域，反弹时又碰下界板。依照壁球规则说明判罚和关键触点。",
+    "results": [
+      "甲在有效高度。乙和丙均碰到下界板，判低球，回球无效。",
+      "判低球，回球无效。关键是反弹后还碰到了下界板，首个前墙触点合规也不能抵消。"
+    ],
+    "key": [
+      "下界板",
+      "下界板"
+    ],
+    "label": "World Squash 单打规则 2025 · 6.2.2–6.2.3 与附录 1",
+    "url": "https://worldsquashofficiating.com/rules-of-squash/",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">前墙下缘放大 · 看最低横线</text><rect x=\"20\" y=\"34\" width=\"320\" height=\"119\" rx=\"1\" fill=\"#e7f1ea\"/><rect x=\"20\" y=\"104\" width=\"320\" height=\"49\" rx=\"1\" fill=\"#a8c5ba\"/><path d=\"M20 104H340\" stroke=\"#c24c26\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M20 153H340\" stroke=\"#213e3b\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"68\" cy=\"64\" r=\"8\" fill=\"#202a32\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"65.4\" cy=\"61.1\" r=\"1.5\" fill=\"#fffef6\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"174\" cy=\"104\" r=\"8\" fill=\"#202a32\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"171.4\" cy=\"101.1\" r=\"1.5\" fill=\"#fffef6\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"283\" cy=\"127\" r=\"8\" fill=\"#202a32\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"280.4\" cy=\"124.1\" r=\"1.5\" fill=\"#fffef6\" stroke=\"none\" stroke-width=\"1\"/><path d=\"M59 174l5 5 10 -11\" stroke=\"#307667\" stroke-width=\"3.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M169 169l10 10m-10 0l10 -10\" stroke=\"#c24c26\" stroke-width=\"3.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M278 169l10 10m-10 0l10 -10\" stroke=\"#c24c26\" stroke-width=\"3.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"66\" y=\"46\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">甲</text><text x=\"174\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">乙</text><text x=\"283\" y=\"87\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">丙</text><text x=\"95\" y=\"135\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">下界板</text>",
+    "id": 101716,
+    "ch": 2,
+    "topics": [
+      "回球",
+      "前墙下界"
+    ]
+  },
+  {
+    "cn": "墙面出界线",
+    "en": "Squash Out-Line",
+    "path": [
+      "壁球"
+    ],
+    "alias": "壁球上界线 侧墙斜线",
+    "intent": "球碰到侧墙那条斜线算不算出界？",
+    "desc": "区分壁球墙面有效区域与上方界外的边线，回球触到线本身或线上方都算出界。",
+    "why": "侧墙的上线从前墙向后墙降低。看靠近球的那一段线，用当地高度判断。一次回球只要在任一面墙触及出界线，随后弹回场地内部也不会重新变成有效球。",
+    "flow": [
+      "找到触墙点",
+      "对照当地线",
+      "判是否越界"
+    ],
+    "names": [
+      "侧墙三个触点",
+      "同高不同判"
+    ],
+    "plain": [
+      "甲在线下、乙压线、丙在线上，哪两个出界？",
+      "两次击侧墙离地一样高，靠后墙那次却出了界。"
+    ],
+    "p": "单打壁球回球，甲打在侧墙出界线下方，乙触到墙面出界线，丙击中线上方。只判断这次碰墙是否出界。",
+    "ex": "侧墙的墙面出界线从前向后降低。相同高度的触点在前段低于线、后段高于线，分别给出判断和理由。",
+    "results": [
+      "乙和丙出界。甲低于该处出界线，这次侧墙接触本身没有出界。",
+      "前段触点在线下，后段触点在线上方而出界。判断参照是各触点所在位置的线高。"
+    ],
+    "key": [
+      "墙面出界线",
+      "墙面出界线"
+    ],
+    "label": "World Squash 单打规则 2025 · 附录 1 · Out",
+    "url": "https://worldsquashofficiating.com/rules-of-squash/",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">侧墙立面 · 斜线也属于界外</text><path d=\"M27 36L327 89V157H27Z\" stroke=\"#213e3b\" stroke-width=\"1.6\" fill=\"#e7f1ea\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M27 36L327 89\" stroke=\"#c24c26\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M27 36V157H327V89\" stroke=\"#213e3b\" stroke-width=\"2.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"83\" cy=\"81\" r=\"7\" fill=\"#202a32\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"80.8\" cy=\"78.5\" r=\"1.3\" fill=\"#fffef6\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"180\" cy=\"63\" r=\"7\" fill=\"#202a32\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"177.8\" cy=\"60.5\" r=\"1.3\" fill=\"#fffef6\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"276\" cy=\"53\" r=\"7\" fill=\"#202a32\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"273.8\" cy=\"50.5\" r=\"1.3\" fill=\"#fffef6\" stroke=\"none\" stroke-width=\"1\"/><text x=\"83\" y=\"105\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">甲</text><text x=\"180\" y=\"88\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">乙</text><text x=\"276\" y=\"37\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">丙</text><path d=\"M76 127l5 5 10 -11\" stroke=\"#307667\" stroke-width=\"3.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M175 106l10 10m-10 0l10 -10\" stroke=\"#c24c26\" stroke-width=\"3.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M271 99l10 10m-10 0l10 -10\" stroke=\"#c24c26\" stroke-width=\"3.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"45\" y=\"179\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">前墙端</text><text x=\"306\" y=\"179\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">后墙端</text>",
+    "id": 101717,
+    "ch": 2,
+    "topics": [
+      "回球",
+      "墙面上界"
+    ]
+  },
+  {
+    "cn": "二跳未起",
+    "en": "Not Up",
+    "path": [
+      "壁球"
+    ],
+    "alias": "壁球二次落地 两跳未回",
+    "intent": "球已经弹起来第二次，这时再打还来得及吗？",
+    "desc": "球第二次触地后才被回击，属于壁球裁判可判为 Not Up 的一种情形。",
+    "why": "从对手的来球开始，顺序数地面接触。碰侧墙或后墙不增加地面次数。只要还没第二次触地，就仍有机会完成合规回击。Not Up 也可用于其他击球失误，复盘要注明具体原因。",
+    "flow": [
+      "只数地面",
+      "标第二跳",
+      "对照击球"
+    ],
+    "names": [
+      "慢放判先后",
+      "球又碰后墙"
+    ],
+    "plain": [
+      "甲在第一跳之后接球，乙等第二跳弹起才接，谁晚了？",
+      "球先碰地，再撞后墙弹回来，我马上打回去，会算两跳吗？"
+    ],
+    "p": "按壁球二跳未起判例，甲在第一次落地后、第二次之前击中球，乙在第二次落地后才击中。只判断触地次数。",
+    "ex": "来球离开前墙后依次碰地面、后墙、球拍。用二跳未起的判据说明该不该把后墙算第二跳。",
+    "results": [
+      "甲只经历一次触地，这一项合规。乙击球前已触地两次，判 Not Up。",
+      "后墙接触不计入地面反弹。击球前只有一次触地，不能据此判二跳未起。"
+    ],
+    "key": [
+      "二跳未起",
+      "二跳未起"
+    ],
+    "label": "World Squash 单打规则 2025 · 6.2.1 与附录 1 · Not Up",
+    "url": "https://worldsquashofficiating.com/rules-of-squash/",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"19\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">侧视回放 · 数接球前触地次数</text><path d=\"M20 79H312\" stroke=\"#213e3b\" stroke-width=\"2.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 40Q70 22 102 79Q156 4 208 79\" stroke=\"#a8c5ba\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"102\" cy=\"79\" r=\"4\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><text x=\"102\" y=\"96\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#213e3b\">1</text><path d=\"M22 40Q70 22 102 79Q129 41.5 155.5 41.5\" stroke=\"#307667\" stroke-width=\"2.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"155\" cy=\"42\" r=\"6\" fill=\"#202a32\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"153.1\" cy=\"39.8\" r=\"1.1\" fill=\"#fffef6\" stroke=\"none\" stroke-width=\"1\"/><path d=\"M163 34l5 18 11 11\" stroke=\"#213e3b\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M320 54l5 5 10 -11\" stroke=\"#307667\" stroke-width=\"3.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"259\" y=\"65\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#213e3b\">第一跳后</text><path d=\"M20 152H312\" stroke=\"#213e3b\" stroke-width=\"2.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 113Q70 95 102 152Q156 77 208 152\" stroke=\"#307667\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"102\" cy=\"152\" r=\"4\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><text x=\"102\" y=\"169\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#213e3b\">1</text><circle cx=\"208\" cy=\"152\" r=\"4\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1\"/><text x=\"208\" y=\"169\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#213e3b\">2</text><path d=\"M208 152q25 -30 50 -21\" stroke=\"#c24c26\" stroke-width=\"2.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"258\" cy=\"131\" r=\"6\" fill=\"#202a32\" stroke=\"#213e3b\" stroke-width=\"1.4\"/><circle cx=\"256.1\" cy=\"128.8\" r=\"1.1\" fill=\"#fffef6\" stroke=\"none\" stroke-width=\"1\"/><path d=\"M266 123l5 18 11 11\" stroke=\"#213e3b\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M322 122l10 10m-10 0l10 -10\" stroke=\"#c24c26\" stroke-width=\"3.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"149\" y=\"138\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#213e3b\">第二跳后</text>",
+    "id": 101718,
+    "ch": 2,
+    "topics": [
+      "回球",
+      "触地次数"
+    ]
+  },
+  {
+    "cn": "换发球报分",
+    "en": "Hand Out",
+    "path": [
+      "壁球"
+    ],
+    "alias": "壁球报分 先报发球员",
+    "intent": "乙刚得一分，为什么计分员把两个数字的顺序调过来了？",
+    "desc": "接发者赢得回合时加一分并取得发球权，记分员提示换发球，再先报新发球员的分数。",
+    "why": "先用姓名记住每个人实际得分，再决定谁发下一球。报分时把发球员放在前面，换发前后听见的第一项可能属于不同的人。记分表上的固定姓名顺序则无需跟着变动。",
+    "flow": [
+      "更新得分",
+      "查发球员",
+      "调整报序"
+    ],
+    "names": [
+      "记分席复核",
+      "同分后继续发"
+    ],
+    "plain": [
+      "甲 7 比 5 在发球，乙接发得分，下一句为什么是 6 比 7？",
+      "乙已经追平，下一球又由乙拿下，报比分还需要提示换发吗？"
+    ],
+    "p": "单打壁球甲发球，甲 7 分、乙 5 分。乙赢下这一回合。按换发球报分写出两人实际分数、下一位发球员和读分顺序。",
+    "ex": "单打壁球甲乙各 8 分，乙发球又赢一分。依据换发球报分规则说明是否换发和比分次序。",
+    "results": [
+      "甲仍 7 分，乙升到 6 分。改由乙发球，提示换发后先报乙的 6，再报甲的 7。",
+      "乙继续发球，无须提示换发。先报乙 9 分，再报甲 8 分。"
+    ],
+    "key": [
+      "换发球报分",
+      "换发球报分"
+    ],
+    "label": "World Squash 单打规则 2025 · 2.1、3.5.4 与附录 2",
+    "url": "https://worldsquashofficiating.com/rules-of-squash/",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">记分员先报新发球员的分数</text><rect x=\"11\" y=\"35\" width=\"147\" height=\"117\" rx=\"6\" fill=\"#e7f1ea\"/><text x=\"35\" y=\"61\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#307667\">甲</text><circle cx=\"54\" cy=\"56\" r=\"4\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"66\" cy=\"56\" r=\"4\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"78\" cy=\"56\" r=\"4\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"90\" cy=\"56\" r=\"4\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"102\" cy=\"56\" r=\"4\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"114\" cy=\"56\" r=\"4\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"126\" cy=\"56\" r=\"4\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><text x=\"142\" y=\"61\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"600\" fill=\"#307667\">7</text><rect x=\"20\" y=\"66\" width=\"39\" height=\"16\" rx=\"3\" fill=\"#307667\"/><text x=\"40\" y=\"79\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#fffef6\">发球</text><text x=\"35\" y=\"108\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#c24c26\">乙</text><circle cx=\"54\" cy=\"103\" r=\"4\" fill=\"#c24c26\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"66\" cy=\"103\" r=\"4\" fill=\"#c24c26\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"78\" cy=\"103\" r=\"4\" fill=\"#c24c26\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"90\" cy=\"103\" r=\"4\" fill=\"#c24c26\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"102\" cy=\"103\" r=\"4\" fill=\"#c24c26\" stroke=\"none\" stroke-width=\"1\"/><text x=\"142\" y=\"108\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"600\" fill=\"#c24c26\">5</text><rect x=\"202\" y=\"35\" width=\"147\" height=\"117\" rx=\"6\" fill=\"#e7f1ea\"/><text x=\"226\" y=\"61\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#c24c26\">乙</text><circle cx=\"245\" cy=\"56\" r=\"4\" fill=\"#c24c26\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"257\" cy=\"56\" r=\"4\" fill=\"#c24c26\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"269\" cy=\"56\" r=\"4\" fill=\"#c24c26\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"281\" cy=\"56\" r=\"4\" fill=\"#c24c26\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"293\" cy=\"56\" r=\"4\" fill=\"#c24c26\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"305\" cy=\"56\" r=\"4\" fill=\"#c24c26\" stroke=\"none\" stroke-width=\"1\"/><text x=\"333\" y=\"61\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"600\" fill=\"#c24c26\">6</text><rect x=\"211\" y=\"66\" width=\"39\" height=\"16\" rx=\"3\" fill=\"#c24c26\"/><text x=\"231\" y=\"79\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#fffef6\">发球</text><text x=\"226\" y=\"108\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#307667\">甲</text><circle cx=\"245\" cy=\"103\" r=\"4\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"257\" cy=\"103\" r=\"4\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"269\" cy=\"103\" r=\"4\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"281\" cy=\"103\" r=\"4\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"293\" cy=\"103\" r=\"4\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"305\" cy=\"103\" r=\"4\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"317\" cy=\"103\" r=\"4\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><text x=\"333\" y=\"108\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"600\" fill=\"#307667\">7</text><path d=\"M162 89L196 89\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(196 89) rotate(0.0)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"178\" y=\"73\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#c24c26\">乙赢</text><text x=\"84\" y=\"178\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">原来 7 比 5</text><text x=\"275\" y=\"178\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#c24c26\">换发球 6 比 7</text>",
+    "id": 101719,
+    "ch": 2,
+    "topics": [
+      "记分",
+      "发球顺序"
+    ]
+  },
+  {
+    "cn": "十平后两分制胜",
+    "en": "Ten-All in Squash",
+    "path": [
+      "壁球"
+    ],
+    "alias": "壁球十平加分 壁球净胜两分",
+    "intent": "打到 11 分还没结束，什么时候才算拿下这一局？",
+    "desc": "单打壁球通常先到 11 分获胜，若双方打到 10 平，则继续比赛直到有人领先两分。",
+    "why": "从十平以后就盯双方的分差。领先一分时，领先者再赢下一分才能结束这一局。若落后者追平，就从新的平分继续判断，不要把某个固定分数当作加分上限。",
+    "flow": [
+      "找十平",
+      "计算分差",
+      "判断胜局"
+    ],
+    "names": [
+      "连得两分",
+      "交替得分"
+    ],
+    "plain": [
+      "10 比 10 后甲赢下一分又赢一分，在哪一球结束？",
+      "十平之后双方轮流拿分，12 比 11 还打不打？"
+    ],
+    "p": "单打壁球按十平后两分制胜。甲乙 10 比 10，甲接着连得两分。逐球写出比分，并标明何时为局点、何时赢局。",
+    "ex": "壁球 10 平后甲、乙、甲依次各赢一球。用十平后两分制胜说明当前比分、是否结束以及甲最早怎样赢。",
+    "results": [
+      "11 比 10 时甲只领先 1 分，拥有局点。下一球到 12 比 10，甲领先 2 分并赢下本局。",
+      "依次为 11 比 10、11 比 11、12 比 11。还差一分优势，甲若下一球再赢，就以 13 比 11 胜局。"
+    ],
+    "key": [
+      "十平后两分制胜",
+      "十平后两分制胜"
+    ],
+    "label": "World Squash 单打规则 2025 · 2.2 与附录 2 · Game Ball",
+    "url": "https://worldsquashofficiating.com/rules-of-squash/",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"19\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">从 10 平开始 · 需领先两分</text><text x=\"46\" y=\"55\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">10 比 10</text><rect x=\"87\" y=\"38\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"101\" y=\"38\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"115\" y=\"38\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"129\" y=\"38\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"143\" y=\"38\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"157\" y=\"38\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"171\" y=\"38\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"185\" y=\"38\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"199\" y=\"38\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"213\" y=\"38\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"87\" y=\"52\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"101\" y=\"52\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"115\" y=\"52\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"129\" y=\"52\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"143\" y=\"52\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"157\" y=\"52\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"171\" y=\"52\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"185\" y=\"52\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"199\" y=\"52\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"213\" y=\"52\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><text x=\"306\" y=\"56\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">平分</text><text x=\"46\" y=\"100\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">11 比 10</text><rect x=\"87\" y=\"83\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"101\" y=\"83\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"115\" y=\"83\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"129\" y=\"83\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"143\" y=\"83\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"157\" y=\"83\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"171\" y=\"83\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"185\" y=\"83\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"199\" y=\"83\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"213\" y=\"83\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"227\" y=\"83\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#c24c26\"/><rect x=\"87\" y=\"97\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"101\" y=\"97\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"115\" y=\"97\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"129\" y=\"97\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"143\" y=\"97\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"157\" y=\"97\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"171\" y=\"97\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"185\" y=\"97\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"199\" y=\"97\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"213\" y=\"97\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><text x=\"306\" y=\"101\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#c24c26\">局点</text><text x=\"46\" y=\"145\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">12 比 10</text><rect x=\"87\" y=\"128\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"101\" y=\"128\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"115\" y=\"128\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"129\" y=\"128\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"143\" y=\"128\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"157\" y=\"128\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"171\" y=\"128\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"185\" y=\"128\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"199\" y=\"128\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"213\" y=\"128\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#307667\"/><rect x=\"227\" y=\"128\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#c24c26\"/><rect x=\"241\" y=\"128\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#c24c26\"/><rect x=\"87\" y=\"142\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"101\" y=\"142\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"115\" y=\"142\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"129\" y=\"142\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"143\" y=\"142\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"157\" y=\"142\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"171\" y=\"142\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"185\" y=\"142\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"199\" y=\"142\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><rect x=\"213\" y=\"142\" width=\"11\" height=\"10\" rx=\"1\" fill=\"#a8c5ba\"/><text x=\"306\" y=\"146\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#c24c26\">胜局</text><path d=\"M227 119v-6h26v6\" stroke=\"#c24c26\" stroke-width=\"1.9\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"180\" y=\"180\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">加橙格是甲领先的分数</text>",
+    "id": 101720,
+    "ch": 2,
+    "topics": [
+      "记分",
+      "胜局条件"
+    ]
+  },
+  {
+    "cn": "没骨法",
+    "en": "Boneless Flower Painting",
+    "alias": "没骨画 没骨花卉",
+    "path": [
+      "中国画笔法"
+    ],
+    "desc": "花卉画中，省去墨线勾成的骨架，直接以色彩点染出物象的形体。",
+    "why": "把花瓣与纸面交接的边缘放大看。墨线可以圈出一瓣花，色块的边缘也能做到。用没骨法时，花瓣的开合与相互遮挡由用色和落笔的位置交代。",
+    "intent": "花朵不要黑色描边，想直接用深浅不同的红色把每一瓣画出来",
+    "flow": [
+      "找花瓣边缘",
+      "辨墨线",
+      "看色块成形"
+    ],
+    "names": [
+      "两种画花法",
+      "水仙长叶"
+    ],
+    "plain": [
+      "甲只用墨线勾花，乙直接用红色点出花瓣，分别叫什么画法？",
+      "水仙绿叶外面围着一圈粗黑线，想改成用颜色画出长叶，让前后两片还分得清。"
+    ],
+    "p": "两幅花卉练习里，甲用墨线勾出每片花瓣，完全不着色。乙直接用红色点染出花瓣形状，没有墨线轮廓。请从白描和没骨法中为甲乙各选一种，分别根据用线和用色说明依据。",
+    "ex": "把两片交叠的水仙叶改用没骨法表现。去掉墨线外框，分别说明叶尖、叶身和前后叶相交处怎样用绿色深浅交代形状。",
+    "results": [
+      "甲是白描，用墨线勾瓣，花瓣内不着色。乙是没骨法，直接用红色点染成形，没有额外的墨线轮廓。",
+      "取浅绿铺后叶，笔尾渐提收出尖端。前叶用稍深的绿色直接成形，保持自身边缘连续，让后叶在交叠处隐入其后。"
+    ],
+    "key": [
+      "没骨法",
+      "没骨法"
+    ],
+    "label": "故宫博物院 · 吴昌硕牡丹水仙图轴",
+    "url": "https://www.dpm.org.cn/collection/paint/232116.html",
+    "reviewed": "2026-12-28",
+    "visual": "<rect x=\"12\" y=\"11\" width=\"336\" height=\"145\" fill=\"#fef8e9\" stroke=\"none\" stroke-width=\"1.2\"/><g transform=\"translate(93 82) rotate(0)\"><g transform=\"translate(0 0) rotate(0)\"><path d=\"M0 0C-18 -16 -31 -71 -2 -58C23 -73 23 -23 0 0\" stroke=\"#213e3b\" stroke-width=\"1.8\" fill=\"#fef8e9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0Q-2 -18 4 -34\" stroke=\"#213e3b\" stroke-width=\"1.25\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(0 0) rotate(60)\"><path d=\"M0 0C-18 -16 -31 -71 -2 -58C23 -73 23 -23 0 0\" stroke=\"#213e3b\" stroke-width=\"1.8\" fill=\"#fef8e9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0Q-2 -18 4 -34\" stroke=\"#213e3b\" stroke-width=\"1.25\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(0 0) rotate(120)\"><path d=\"M0 0C-18 -16 -31 -71 -2 -58C23 -73 23 -23 0 0\" stroke=\"#213e3b\" stroke-width=\"1.8\" fill=\"#fef8e9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0Q-2 -18 4 -34\" stroke=\"#213e3b\" stroke-width=\"1.25\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(0 0) rotate(180)\"><path d=\"M0 0C-18 -16 -31 -71 -2 -58C23 -73 23 -23 0 0\" stroke=\"#213e3b\" stroke-width=\"1.8\" fill=\"#fef8e9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0Q-2 -18 4 -34\" stroke=\"#213e3b\" stroke-width=\"1.25\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(0 0) rotate(240)\"><path d=\"M0 0C-18 -16 -31 -71 -2 -58C23 -73 23 -23 0 0\" stroke=\"#213e3b\" stroke-width=\"1.8\" fill=\"#fef8e9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0Q-2 -18 4 -34\" stroke=\"#213e3b\" stroke-width=\"1.25\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(0 0) rotate(300)\"><path d=\"M0 0C-18 -16 -31 -71 -2 -58C23 -73 23 -23 0 0\" stroke=\"#213e3b\" stroke-width=\"1.8\" fill=\"#fef8e9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0Q-2 -18 4 -34\" stroke=\"#213e3b\" stroke-width=\"1.25\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"0\" cy=\"0\" r=\"8\" fill=\"#fef8e9\" stroke=\"#213e3b\" stroke-width=\"1.2\"/></g><g transform=\"translate(266 82) rotate(0)\"><g transform=\"translate(0 0) rotate(0)\"><path d=\"M0 0C-18 -16 -31 -71 -2 -58C23 -73 23 -23 0 0\" stroke=\"none\" stroke-width=\"1.8\" fill=\"#dd836c\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0Q-2 -18 4 -34\" stroke=\"none\" stroke-width=\"1.25\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(0 0) rotate(60)\"><path d=\"M0 0C-18 -16 -31 -71 -2 -58C23 -73 23 -23 0 0\" stroke=\"none\" stroke-width=\"1.8\" fill=\"#c25235\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0Q-2 -18 4 -34\" stroke=\"none\" stroke-width=\"1.25\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(0 0) rotate(120)\"><path d=\"M0 0C-18 -16 -31 -71 -2 -58C23 -73 23 -23 0 0\" stroke=\"none\" stroke-width=\"1.8\" fill=\"#dd836c\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0Q-2 -18 4 -34\" stroke=\"none\" stroke-width=\"1.25\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(0 0) rotate(180)\"><path d=\"M0 0C-18 -16 -31 -71 -2 -58C23 -73 23 -23 0 0\" stroke=\"none\" stroke-width=\"1.8\" fill=\"#c25235\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0Q-2 -18 4 -34\" stroke=\"none\" stroke-width=\"1.25\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(0 0) rotate(240)\"><path d=\"M0 0C-18 -16 -31 -71 -2 -58C23 -73 23 -23 0 0\" stroke=\"none\" stroke-width=\"1.8\" fill=\"#dd836c\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0Q-2 -18 4 -34\" stroke=\"none\" stroke-width=\"1.25\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(0 0) rotate(300)\"><path d=\"M0 0C-18 -16 -31 -71 -2 -58C23 -73 23 -23 0 0\" stroke=\"none\" stroke-width=\"1.8\" fill=\"#c25235\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0Q-2 -18 4 -34\" stroke=\"none\" stroke-width=\"1.25\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"0\" cy=\"0\" r=\"8\" fill=\"#993f2c\" stroke=\"none\" stroke-width=\"1.2\"/></g><text x=\"93\" y=\"179\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">甲 · 墨线白描</text><text x=\"266\" y=\"179\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">乙 · 直接点染</text>",
+    "id": 101721,
+    "ch": 0,
+    "topics": [
+      "花鸟勾染",
+      "线与色"
+    ]
+  },
+  {
+    "cn": "花卉白描",
+    "en": "Baimiao Flower Drawing",
+    "alias": "白描 国画白描",
+    "path": [
+      "中国画笔法"
+    ],
+    "desc": "以墨线勾画花叶形态，全幅不用彩色，靠轮廓、叶脉和转折区分结构。",
+    "why": "先找完整通过交叠处的前叶边线。后叶的轮廓碰到这条边就停，露出后再续画。即使两片叶内都是白纸，也能分清谁挡住了谁。",
+    "intent": "两片叶子只用墨线，怎样看出哪片压在上面",
+    "flow": [
+      "画前叶",
+      "断开后叶",
+      "补叶脉"
+    ],
+    "names": [
+      "交叉叶片",
+      "重瓣花"
+    ],
+    "plain": [
+      "从左下伸出的叶在后，从右下伸出的叶在前，只用黑线能分出层次吗？",
+      "只用细线画重瓣花，所有层都画满了像一张网，怎么删掉多余的线？"
+    ],
+    "p": "用花卉白描画两片交叉长叶。右下起笔的一片在前，左下一片在后。标明交叉处哪些外缘和叶脉连续，哪些线应停笔。",
+    "ex": "检查花卉白描的重瓣花稿。花心外有三层相压的花瓣，前瓣遮住后瓣根部。说明从哪一层开始整理，哪些线应留下。",
+    "results": [
+      "右叶轮廓和主脉一路通过交叉处，左叶边缘与叶脉只画露出的部分。两叶内部保留纸白，用线条的断续说明遮挡。",
+      "先保留最前面一层花瓣的边线。逐层擦去穿过前瓣的后瓣根部线，只在露出的瓣面添少量纹理，花瓣之间保留白地。"
+    ],
+    "key": [
+      "花卉白描",
+      "花卉白描"
+    ],
+    "label": "故宫博物院 · 白描",
+    "url": "https://www.dpm.org.cn/lemmas/240113.html",
+    "reviewed": "2026-12-28",
+    "visual": "<rect x=\"12\" y=\"11\" width=\"336\" height=\"145\" fill=\"#fef8e9\" stroke=\"none\" stroke-width=\"1.2\"/><path d=\"M50 145Q127 40 231 32Q208 122 50 145M50 145Q125 116 231 32M91 131Q109 98 110 86M91 131Q139 131 152 117M150 98L162 56M150 98L198 85\" stroke=\"#213e3b\" stroke-width=\"1.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M309 143Q255 74 175 24Q192 136 309 143M175 24Q227 95 309 143\" stroke=\"#213e3b\" stroke-width=\"1.8\" fill=\"#fef8e9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M219 72L247 79M248 96L274 105M219 72L224 102M248 96L250 114\" stroke=\"#213e3b\" stroke-width=\"1.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"180\" y=\"178\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">以线写叶脉，后叶在交叠处停笔</text>",
+    "id": 101722,
+    "ch": 0,
+    "topics": [
+      "花鸟勾染",
+      "线与色"
+    ]
+  },
+  {
+    "cn": "双钩竹叶",
+    "en": "Double Outline Bamboo Leaves",
+    "alias": "双勾竹叶 双钩竹",
+    "path": [
+      "中国画笔法"
+    ],
+    "desc": "从竹叶两侧分别用线勾出边缘，让两线间的宽窄变化表现叶片展开和收尖。",
+    "why": "先找叶根和叶尖，再用两道不同弧度的线连起来。叶身最宽处由两线的间距决定，沿线检查就能发现画成等宽长条的地方。",
+    "intent": "竹叶怎样只勾两边，让中间宽一点、末端细尖",
+    "flow": [
+      "定叶根叶尖",
+      "分画两边",
+      "合拢尖端"
+    ],
+    "names": [
+      "一枝四叶",
+      "修正带状叶"
+    ],
+    "plain": [
+      "在细竹枝上画四片空心叶子，有些朝上有些朝下，叶尖要利落。",
+      "一片竹叶两边等宽，画得像丝带，怎样只改一条边让它看着像叶子？"
+    ],
+    "p": "给一段斜向右上的竹枝画四片双钩竹叶。两片向上，两片向下，交代两条边线在哪里分开、在哪里收拢，叶内保留纸白。",
+    "ex": "诊断双钩竹叶练习中的等宽问题。保留叶根、叶尖和上边线，说明如何重画下边线，使叶片中段有宽度、末端渐收。",
+    "results": [
+      "在枝上交错选四处叶根。每片从根部分出两道弧线，叶腹放宽，至尖端合拢。上下各两片，避免把叶身涂实。",
+      "从原叶根起笔，让下边线在叶腹略向外鼓，过了最宽处逐渐靠近上边线，最后共用原叶尖。检查两端闭合、中部舒展。"
+    ],
+    "key": [
+      "双钩竹叶",
+      "双钩竹叶"
+    ],
+    "label": "故宫博物院 · 张逊双钩竹图卷",
+    "url": "https://www.dpm.org.cn/Uploads/File/2019/10/22/u5daeda6c88e61.pdf#page=17",
+    "reviewed": "2026-12-28",
+    "visual": "<rect x=\"12\" y=\"11\" width=\"336\" height=\"145\" fill=\"#fef8e9\" stroke=\"none\" stroke-width=\"1.2\"/><path d=\"M28 139Q96 94 226 69M29 145Q102 98 226 73\" stroke=\"#213e3b\" stroke-width=\"1.9\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(97 107) rotate(-53)\"><path d=\"M0 0Q36 -32 101 -14Q70 -14 0 0Z\" stroke=\"#213e3b\" stroke-width=\"1.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(118 100) rotate(35)\"><path d=\"M0 0Q36 -32 101 -14Q70 -14 0 0Z\" stroke=\"#213e3b\" stroke-width=\"1.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(178 82) rotate(-23)\"><path d=\"M0 0Q36 -32 101 -14Q70 -14 0 0Z\" stroke=\"#213e3b\" stroke-width=\"1.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(220 71) rotate(25)\"><path d=\"M0 0Q36 -32 101 -14Q70 -14 0 0Z\" stroke=\"#213e3b\" stroke-width=\"1.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"180\" y=\"178\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">两侧墨线在叶尖相遇，叶心留空</text>",
+    "id": 101723,
+    "ch": 0,
+    "topics": [
+      "花鸟勾染",
+      "线与色"
+    ]
+  },
+  {
+    "cn": "山石皴法",
+    "en": "Cun Texture Strokes",
+    "alias": "皴法 皴擦山石",
+    "path": [
+      "中国画笔法"
+    ],
+    "desc": "以不同干湿、轻重和形状的笔触刻画山石表面，表现粗细纹理和体面变化。",
+    "why": "外轮廓交代石头的大小，内部转折把它分成几个面。先让每组笔触追随所在石面的走向，再用疏密表现不同部位，能减少平铺花纹的感觉。",
+    "intent": "山石画好轮廓后像空盒子，里面添什么线才像岩石",
+    "flow": [
+      "勾石形",
+      "分转折面",
+      "顺势加皴"
+    ],
+    "names": [
+      "石块前后",
+      "石与树干"
+    ],
+    "plain": [
+      "一块石头已经画出顶面和两个侧面，想给两个侧面加点裂纹，顶面保留干净。",
+      "同一小景里石块和树干都画成直排短线，想让两种质地一眼能分开。"
+    ],
+    "p": "用山石皴法做同一石块的前后对照。左边留轮廓和面转折，右边在两个侧面加走向不同的断续纹理，顶面留白。说明哪些笔触应停在折面处。",
+    "ex": "参照山石皴法设计树旁岩块的练习。树干直立且有纵裂，岩块有斜向层理。用两组笔触区分纹理，指出在哪里改变方向。",
+    "results": [
+      "右边正面用斜折短笔，侧面用略向下的长笔。接近石棱就停，换一个面另起一组。顶面和外轮廓保持原样。",
+      "树干沿生长方向画断续的纵裂，在分杈处转向。岩块用斜向成组的皴笔，越过石棱后换向，让两种表面各有走势。"
+    ],
+    "key": [
+      "山石皴法",
+      "山石皴法"
+    ],
+    "label": "故宫博物院 · 皴",
+    "url": "https://www.dpm.org.cn/lemmas/242610.html",
+    "reviewed": "2026-12-28",
+    "visual": "<rect x=\"12\" y=\"11\" width=\"336\" height=\"145\" fill=\"#fef8e9\" stroke=\"none\" stroke-width=\"1.2\"/><g transform=\"translate(90 0) rotate(0)\"><path d=\"M-68 136L-57 66L-14 33L45 47L62 115L44 137Z\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-57 66L5 78L45 47M5 78L18 136\" stroke=\"#768782\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(267 0) rotate(0)\"><path d=\"M-68 136L-57 66L-14 33L45 47L62 115L44 137Z\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-57 66L5 78L45 47M5 78L18 136\" stroke=\"#768782\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M162 86h28m-7 -5 7 5 -7 5\" stroke=\"#c25235\" stroke-width=\"2.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(218 86) rotate(0)\"><path d=\"M0 0l7 15 -2 9 9 16M4 8l6 2 3 14\" stroke=\"#3e5350\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(291 67) rotate(0)\"><path d=\"M0 0l6 20 -3 7 8 31\" stroke=\"#768782\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(228 90) rotate(0)\"><path d=\"M0 0l7 15 -2 9 9 16M4 8l6 2 3 14\" stroke=\"#3e5350\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(296 64) rotate(0)\"><path d=\"M0 0l6 20 -3 7 8 31\" stroke=\"#768782\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(238 94) rotate(0)\"><path d=\"M0 0l7 15 -2 9 9 16M4 8l6 2 3 14\" stroke=\"#3e5350\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(301 61) rotate(0)\"><path d=\"M0 0l6 20 -3 7 8 31\" stroke=\"#768782\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(248 86) rotate(0)\"><path d=\"M0 0l7 15 -2 9 9 16M4 8l6 2 3 14\" stroke=\"#3e5350\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(306 58) rotate(0)\"><path d=\"M0 0l6 20 -3 7 8 31\" stroke=\"#768782\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(258 90) rotate(0)\"><path d=\"M0 0l7 15 -2 9 9 16M4 8l6 2 3 14\" stroke=\"#3e5350\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(311 55) rotate(0)\"><path d=\"M0 0l6 20 -3 7 8 31\" stroke=\"#768782\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"90\" y=\"179\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">先勾转折</text><text x=\"267\" y=\"179\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">顺石面加纹理</text>",
+    "id": 101724,
+    "ch": 0,
+    "topics": [
+      "山石纹理",
+      "骨架与笔触"
+    ]
+  },
+  {
+    "cn": "披麻皴",
+    "en": "Hemp Fiber Texture Strokes",
+    "alias": "麻皮皴 长披麻皴 短披麻皴",
+    "path": [
+      "中国画笔法"
+    ],
+    "desc": "用一束束如麻丝舒展的长短线条，顺着山体起伏表现和缓细密的土坡纹理。",
+    "why": "把视线从山脊移到坡脚，观察哪一段转得缓、哪一段变陡。线条可以时长时短，整体沿坡向下，几组线之间留出透气的浅处。",
+    "intent": "江南土坡想画得绵长柔和，线条从哪里起、往哪里落",
+    "flow": [
+      "找坡脊",
+      "顺坡铺线",
+      "错开收笔"
+    ],
+    "names": [
+      "缓坡线束",
+      "远近两坡"
+    ],
+    "plain": [
+      "山顶圆缓，两侧坡脚慢慢摊开，怎么用长线表现山坡起伏？",
+      "近坡看得到长长的纹路，远坡很小，怎样用同一类线画出差别？"
+    ],
+    "p": "用披麻皴画一座圆顶土坡。线束从脊部向两侧坡脚舒展，坡中夹几根短线。说明收笔位置如何变化，避免把山脚画成一道齐边。",
+    "ex": "给前后两座缓坡设计披麻皴小稿。近坡有较长坡面，远坡只露一截山脊。比较两处线长、墨色和密度的选择。",
+    "results": [
+      "把长线略带弯曲地引向两侧，转折随坡度变化。短线停在半坡，长线错落收在坡脚，间隙留下浅色。",
+      "近坡用较长的线束和几组深浅变化交代坡面。远坡用较淡较疏的短线提示起伏，把空白留给两坡之间的距离。"
+    ],
+    "key": [
+      "披麻皴",
+      "披麻皴"
+    ],
+    "label": "故宫博物院 · 披麻皴",
+    "url": "https://www.dpm.org.cn/lemmas/240232.html",
+    "reviewed": "2026-12-28",
+    "visual": "<rect x=\"12\" y=\"11\" width=\"336\" height=\"145\" fill=\"#fef8e9\" stroke=\"none\" stroke-width=\"1.2\"/><path d=\"M19 132Q75 98 102 52T201 43Q272 69 340 137\" stroke=\"#213e3b\" stroke-width=\"2.1\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M119 42C105 72 48 114 25 140\" stroke=\"#768782\" stroke-width=\"1.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M123 45C109 72 65 114 42 136\" stroke=\"#bbc3b7\" stroke-width=\"1.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M127 48C113 72 82 114 59 132\" stroke=\"#3e5350\" stroke-width=\"1.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M131 51C117 72 99 114 76 128\" stroke=\"#768782\" stroke-width=\"1.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M135 42C121 72 116 114 93 124\" stroke=\"#bbc3b7\" stroke-width=\"1.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M139 45C125 72 133 114 110 140\" stroke=\"#3e5350\" stroke-width=\"1.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M143 48C129 72 150 114 127 136\" stroke=\"#768782\" stroke-width=\"1.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M147 51C133 72 167 114 144 132\" stroke=\"#bbc3b7\" stroke-width=\"1.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M151 42C137 72 184 114 161 128\" stroke=\"#3e5350\" stroke-width=\"1.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M155 45C141 72 201 114 178 124\" stroke=\"#768782\" stroke-width=\"1.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M159 48C145 72 218 114 195 140\" stroke=\"#bbc3b7\" stroke-width=\"1.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M163 51C149 72 235 114 212 136\" stroke=\"#3e5350\" stroke-width=\"1.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M167 42C153 72 252 114 229 132\" stroke=\"#768782\" stroke-width=\"1.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M171 45C157 72 269 114 246 128\" stroke=\"#bbc3b7\" stroke-width=\"1.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M175 48C161 72 286 114 263 124\" stroke=\"#3e5350\" stroke-width=\"1.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M179 51C165 72 303 114 280 140\" stroke=\"#768782\" stroke-width=\"1.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M183 42C169 72 320 114 297 136\" stroke=\"#bbc3b7\" stroke-width=\"1.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"180\" y=\"179\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">长短线随土坡舒展开来</text>",
+    "id": 101725,
+    "ch": 0,
+    "topics": [
+      "山石纹理",
+      "骨架与笔触"
+    ]
+  },
+  {
+    "cn": "斧劈皴",
+    "en": "Axe-cut Texture Strokes",
+    "alias": "大斧劈皴 小斧劈皴",
+    "path": [
+      "中国画笔法"
+    ],
+    "desc": "以有力度的横扫笔触刻画坚硬石面，形成像斧头劈出一样的棱角与断面。",
+    "why": "先确定石棱把坡面切成几块。落笔时让宽笔触有明显的起止，顺每块石面横向扫出，笔与笔之间留些亮缝，容易显出硬石的分量。",
+    "intent": "岩壁怎么画出一刀一刀劈开的硬感",
+    "flow": [
+      "定石棱",
+      "横向扫笔",
+      "保留亮缝"
+    ],
+    "names": [
+      "硬石断面",
+      "崖壁与土坡"
+    ],
+    "plain": [
+      "石头上面浅，下面有两个硬边断面，怎样用宽笔横着画出石质？",
+      "一边是硬崖，另一边是绵软的土坡，怎样让笔触也有硬软区别？"
+    ],
+    "p": "用斧劈皴画一块顶面浅亮的岩石。前方两个断面有一道突出的石棱，分别用有力度的横扫笔触处理。说明笔触如何起收和换面。",
+    "ex": "为山水练习在斧劈皴和披麻皴中选笔法。左侧为坚硬峭壁，右侧为圆缓土坡，分别描述起笔方向、笔触形状和整体质感。",
+    "results": [
+      "两面各自落下较宽的笔头，再横扫收成窄边。扫到石棱就换面，留出几道浅缝，顶面保持清亮。",
+      "左侧用斧劈皴，以有力度的横扫形成宽窄分明的断面。右侧用披麻皴，长短线顺坡向下舒展，保留平缓的土山质感。"
+    ],
+    "key": [
+      "斧劈皴",
+      "斧劈皴"
+    ],
+    "label": "故宫博物院 · 斧劈皴",
+    "url": "https://www.dpm.org.cn/lemmas/243376.html",
+    "reviewed": "2026-12-28",
+    "visual": "<rect x=\"12\" y=\"11\" width=\"336\" height=\"145\" fill=\"#fef8e9\" stroke=\"none\" stroke-width=\"1.2\"/><path d=\"M28 144L71 61L148 21L271 48L333 145M71 61L202 80L271 48M202 80L178 145\" stroke=\"#3e5350\" stroke-width=\"2.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(76 70) rotate(-4)\"><path d=\"M0 -4L62 0L18 4L38 8L0 11Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#3e5350\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M6 14L30 11\" stroke=\"#768782\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(67 86) rotate(-4)\"><path d=\"M0 -4L124 0L18 4L100 8L0 11Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#3e5350\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M6 14L92 11\" stroke=\"#768782\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(53 106) rotate(-4)\"><path d=\"M0 -4L102 0L18 4L78 8L0 11Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#3e5350\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M6 14L70 11\" stroke=\"#768782\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(46 125) rotate(-4)\"><path d=\"M0 -4L115 0L18 4L91 8L0 11Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#3e5350\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M6 14L83 11\" stroke=\"#768782\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(215 86) rotate(-4)\"><path d=\"M0 -4L64 0L18 4L40 8L0 11Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#3e5350\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M6 14L32 11\" stroke=\"#768782\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(207 103) rotate(-4)\"><path d=\"M0 -4L84 0L18 4L60 8L0 11Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#3e5350\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M6 14L52 11\" stroke=\"#768782\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(200 127) rotate(-4)\"><path d=\"M0 -4L115 0L18 4L91 8L0 11Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#3e5350\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M6 14L83 11\" stroke=\"#768782\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"180\" y=\"178\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">硬折勾石，横扫出宽窄错落的石面</text>",
+    "id": 101726,
+    "ch": 0,
+    "topics": [
+      "山石纹理",
+      "骨架与笔触"
+    ]
+  },
+  {
+    "cn": "山石点苔",
+    "en": "Moss Dotting",
+    "alias": "苔点 点苔法",
+    "path": [
+      "中国画笔法"
+    ],
+    "desc": "在山石等部位点上大小聚散有别的小墨点或色点，表现苔草，也能强调石面转折。",
+    "why": "先找石顶、边角和裂隙，把苔点聚在少数位置。每簇中一两个主要点带出散点，簇与簇之间留出石面，纹理就不会变成一层均匀的斑点。",
+    "intent": "石头上想添几丛苔藓，黑点怎样排才不像撒芝麻",
+    "flow": [
+      "找边角",
+      "点出主簇",
+      "留空隔开"
+    ],
+    "names": [
+      "石角苔点",
+      "改掉点阵"
+    ],
+    "plain": [
+      "有一块光秃秃的石头，只想在几个边角添四小簇苔，点多大合适？",
+      "山坡上的苔点像一排等大的纽扣，想保留这条坡的走势又让点子活起来。"
+    ],
+    "p": "对照演示山石点苔。左图留原石形，右图在顶脊、两侧转角和前侧折面交点各点一簇，共四簇。说明簇内大小和簇间留白。",
+    "ex": "修改一条等距墨点组成的坡脚线。用山石点苔处理，保留坡脚弯曲走向，展示怎样删点、改变大小、在转折处加强。",
+    "results": [
+      "四簇分别落在给定转折处。每簇先放一两个较大墨点，外围散几枚小绿点。两簇之间露出干净石面，原有棱线仍可辨认。",
+      "保留几处转折附近的点，删去平直段里过密的中间点。每处选一个主点加深，向两侧添小点呼应，让坡脚线在空隙中继续。"
+    ],
+    "key": [
+      "山石点苔",
+      "山石点苔"
+    ],
+    "label": "故宫博物院 · 王原祁山水图扇页",
+    "url": "https://www.dpm.org.cn/collection/paint/234118.html",
+    "reviewed": "2026-12-28",
+    "visual": "<rect x=\"12\" y=\"11\" width=\"336\" height=\"145\" fill=\"#fef8e9\" stroke=\"none\" stroke-width=\"1.2\"/><g transform=\"translate(88 0) rotate(0)\"><path d=\"M-68 136L-57 66L-14 33L45 47L62 115L44 137Z\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-57 66L5 78L45 47M5 78L18 136\" stroke=\"#768782\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(269 0) rotate(0)\"><path d=\"M-68 136L-57 66L-14 33L45 47L62 115L44 137Z\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-57 66L5 78L45 47M5 78L18 136\" stroke=\"#768782\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M164 86h29m-7 -5 7 5 -7 5\" stroke=\"#c25235\" stroke-width=\"2.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"206\" cy=\"69\" rx=\"2\" ry=\"1.48\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1.2\"/><ellipse cx=\"215\" cy=\"67\" rx=\"5\" ry=\"3.7\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1.2\"/><ellipse cx=\"225\" cy=\"64\" rx=\"3.5\" ry=\"2.59\" fill=\"#448477\" stroke=\"none\" stroke-width=\"1.2\"/><ellipse cx=\"232\" cy=\"67\" rx=\"2\" ry=\"1.48\" fill=\"#448477\" stroke=\"none\" stroke-width=\"1.2\"/><ellipse cx=\"217\" cy=\"74\" rx=\"2.5\" ry=\"1.85\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1.2\"/><ellipse cx=\"243\" cy=\"33\" rx=\"2\" ry=\"1.48\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1.2\"/><ellipse cx=\"252\" cy=\"31\" rx=\"5\" ry=\"3.7\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1.2\"/><ellipse cx=\"262\" cy=\"28\" rx=\"3.5\" ry=\"2.59\" fill=\"#448477\" stroke=\"none\" stroke-width=\"1.2\"/><ellipse cx=\"269\" cy=\"31\" rx=\"2\" ry=\"1.48\" fill=\"#448477\" stroke=\"none\" stroke-width=\"1.2\"/><ellipse cx=\"254\" cy=\"38\" rx=\"2.5\" ry=\"1.85\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1.2\"/><ellipse cx=\"296\" cy=\"50\" rx=\"2\" ry=\"1.48\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1.2\"/><ellipse cx=\"305\" cy=\"48\" rx=\"5\" ry=\"3.7\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1.2\"/><ellipse cx=\"315\" cy=\"45\" rx=\"3.5\" ry=\"2.59\" fill=\"#448477\" stroke=\"none\" stroke-width=\"1.2\"/><ellipse cx=\"322\" cy=\"48\" rx=\"2\" ry=\"1.48\" fill=\"#448477\" stroke=\"none\" stroke-width=\"1.2\"/><ellipse cx=\"307\" cy=\"55\" rx=\"2.5\" ry=\"1.85\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1.2\"/><ellipse cx=\"264\" cy=\"79\" rx=\"2\" ry=\"1.48\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1.2\"/><ellipse cx=\"273\" cy=\"77\" rx=\"5\" ry=\"3.7\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1.2\"/><ellipse cx=\"283\" cy=\"74\" rx=\"3.5\" ry=\"2.59\" fill=\"#448477\" stroke=\"none\" stroke-width=\"1.2\"/><ellipse cx=\"290\" cy=\"77\" rx=\"2\" ry=\"1.48\" fill=\"#448477\" stroke=\"none\" stroke-width=\"1.2\"/><ellipse cx=\"275\" cy=\"84\" rx=\"2.5\" ry=\"1.85\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1.2\"/><text x=\"86\" y=\"179\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">先看转折</text><text x=\"268\" y=\"179\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">聚点处有疏有密</text>",
+    "id": 101727,
+    "ch": 0,
+    "topics": [
+      "山石纹理",
+      "点簇变化"
+    ]
+  },
+  {
+    "cn": "破墨法",
+    "en": "Broken Ink Technique",
+    "alias": "破墨 浓破淡 淡破浓",
+    "path": [
+      "中国画笔法"
+    ],
+    "desc": "在先落的墨色未干时加入另一种浓淡的墨，让墨迹相互渗化，打破原先的边界。",
+    "why": "想让第二笔自然晕入第一笔，就要留意纸面的湿润状态。先淡后浓便于保留外缘亮处，先浓后淡则能把深色局部冲开，观察两墨交接处的变化。",
+    "intent": "画荷叶时怎样让中间的浓墨慢慢化进周围浅墨里",
+    "flow": [
+      "铺第一层",
+      "趁湿加墨",
+      "看交界"
+    ],
+    "names": [
+      "荷叶浓破淡",
+      "湿岩淡破浓"
+    ],
+    "plain": [
+      "叶子边缘想留浅，中间要深又不能出现硬圈，第二笔什么时候加？",
+      "岩石上有一块很深的湿墨，想让其中一道转折透一点光，怎么用淡墨来破？"
+    ],
+    "p": "用破墨法画一片荷叶的两步示意。先用淡墨铺叶，再在叶心添浓墨，要求边缘浅、过渡柔和。说明第二笔的时机和范围。",
+    "ex": "用破墨法示范淡破浓。岩石暗面刚落浓墨，想在靠近转折线的位置出现一小块较浅的过渡。说明用哪种墨、在哪里添、何时停。",
+    "results": [
+      "第一次铺出叶形，趁淡墨尚润时在叶心局部添浓墨。让深墨自行向外晕入浅层，四周保留一圈浅墨。",
+      "趁浓墨还湿，在转折线附近用淡墨轻触一小段。观察深色边缘被推开，浅处出现后停笔，旁边保留原有深色。"
+    ],
+    "key": [
+      "破墨法",
+      "破墨法"
+    ],
+    "label": "故宫博物院 · 破墨法",
+    "url": "https://www.dpm.org.cn/lemmas/242650.html",
+    "reviewed": "2026-12-28",
+    "visual": "<rect x=\"12\" y=\"11\" width=\"336\" height=\"145\" fill=\"#fef8e9\" stroke=\"none\" stroke-width=\"1.2\"/><g transform=\"translate(87 82) rotate(0)\"><path d=\"M0 47Q-91 18 -43 -40Q-18 -57 0 -27Q37 -71 57 -16Q69 27 0 47Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#bbc3b7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 43Q-2 56 -8 66\" stroke=\"#3e5350\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(269 82) rotate(0)\"><path d=\"M0 47Q-91 18 -43 -40Q-18 -57 0 -27Q37 -71 57 -16Q69 27 0 47Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#bbc3b7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 43Q-2 56 -8 66\" stroke=\"#3e5350\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 78) rotate(0)\"><path d=\"M0 40.0Q-47.0 6 -27.0 -27.0Q0 -5 30.0 -39.0Q49.0 13 0 40.0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#bbc3b7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 78) rotate(0)\"><path d=\"M0 39.0Q-45.8 6 -26.4 -25.6Q0 -5 29.2 -37.8Q48.0 13 0 39.0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#b4bdb2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 78) rotate(0)\"><path d=\"M0 38.0Q-44.6 6 -25.8 -24.2Q0 -5 28.4 -36.6Q47.0 13 0 38.0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#aeb8ad\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 78) rotate(0)\"><path d=\"M0 37.0Q-43.4 6 -25.2 -22.8Q0 -5 27.6 -35.4Q46.0 13 0 37.0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#a8b3a8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 78) rotate(0)\"><path d=\"M0 36.0Q-42.2 6 -24.6 -21.4Q0 -5 26.8 -34.2Q45.0 13 0 36.0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#a2ada3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 78) rotate(0)\"><path d=\"M0 35.0Q-41.0 6 -24.0 -20.0Q0 -5 26.0 -33.0Q44.0 13 0 35.0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#9ca89e\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 78) rotate(0)\"><path d=\"M0 34.0Q-39.8 6 -23.4 -18.6Q0 -5 25.2 -31.8Q43.0 13 0 34.0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#96a399\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 78) rotate(0)\"><path d=\"M0 33.0Q-38.6 6 -22.8 -17.200000000000003Q0 -5 24.4 -30.6Q42.0 13 0 33.0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#8f9d94\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 78) rotate(0)\"><path d=\"M0 32.0Q-37.4 6 -22.2 -15.799999999999999Q0 -5 23.6 -29.4Q41.0 13 0 32.0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#89988f\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 78) rotate(0)\"><path d=\"M0 31.0Q-36.2 6 -21.6 -14.4Q0 -5 22.8 -28.2Q40.0 13 0 31.0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#83938a\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 78) rotate(0)\"><path d=\"M0 30.0Q-35.0 6 -21.0 -13.0Q0 -5 22.0 -27.0Q39.0 13 0 30.0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#7d8d85\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 78) rotate(0)\"><path d=\"M0 29.0Q-33.8 6 -20.4 -11.599999999999998Q0 -5 21.2 -25.799999999999997Q38.0 13 0 29.0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#778880\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 78) rotate(0)\"><path d=\"M0 28.0Q-32.6 6 -19.8 -10.2Q0 -5 20.4 -24.6Q37.0 13 0 28.0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#71837b\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 78) rotate(0)\"><path d=\"M0 27.0Q-31.4 6 -19.2 -8.8Q0 -5 19.6 -23.4Q36.0 13 0 27.0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#6a7d76\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 78) rotate(0)\"><path d=\"M0 26.0Q-30.200000000000003 6 -18.6 -7.400000000000002Q0 -5 18.8 -22.200000000000003Q35.0 13 0 26.0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#647871\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 78) rotate(0)\"><path d=\"M0 25.0Q-29.0 6 -18.0 -6.0Q0 -5 18.0 -21.0Q34.0 13 0 25.0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#5e736c\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 78) rotate(0)\"><path d=\"M0 24.0Q-27.799999999999997 6 -17.4 -4.599999999999998Q0 -5 17.2 -19.799999999999997Q33.0 13 0 24.0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#586d67\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 78) rotate(0)\"><path d=\"M0 23.0Q-26.6 6 -16.8 -3.1999999999999993Q0 -5 16.4 -18.6Q32.0 13 0 23.0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#526862\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 78) rotate(0)\"><path d=\"M0 22.0Q-25.4 6 -16.2 -1.8000000000000007Q0 -5 15.6 -17.4Q31.0 13 0 22.0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#4c635d\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 78) rotate(0)\"><path d=\"M0 21.0Q-24.200000000000003 6 -15.600000000000001 -0.40000000000000213Q0 -5 14.8 -16.200000000000003Q30.0 13 0 21.0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#455d58\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 78) rotate(0)\"><path d=\"M0 20.0Q-23.0 6 -15.0 1.0Q0 -5 14.0 -15.0Q29.0 13 0 20.0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#3f5853\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 78) rotate(0)\"><path d=\"M0 19.0Q-21.799999999999997 6 -14.399999999999999 2.400000000000002Q0 -5 13.2 -13.799999999999997Q28.0 13 0 19.0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#39534e\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 78) rotate(0)\"><path d=\"M0 18.0Q-20.599999999999998 6 -13.799999999999999 3.8000000000000043Q0 -5 12.399999999999999 -12.599999999999998Q27.0 13 0 18.0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#334d49\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 78) rotate(0)\"><path d=\"M0 17.0Q-19.400000000000002 6 -13.200000000000001 5.199999999999996Q0 -5 11.600000000000001 -11.400000000000002Q26.0 13 0 17.0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#2d4844\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 78) rotate(0)\"><path d=\"M0 16.0Q-18.200000000000003 6 -12.600000000000001 6.600000000000001Q0 -5 10.8 -10.200000000000003Q25.0 13 0 16.0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#27433f\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 78) rotate(0)\"><path d=\"M0 15.0Q-17.0 6 -12.0 8.0Q0 -5 10.0 -9.0Q24.0 13 0 15.0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#213e3b\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M159 80h42m-7 -5 7 5 -7 5\" stroke=\"#c25235\" stroke-width=\"2.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"88\" y=\"179\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">淡墨尚润</text><text x=\"271\" y=\"179\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">趁湿添浓，向外晕开</text>",
+    "id": 101728,
+    "ch": 0,
+    "topics": [
+      "水墨变化",
+      "浓淡相接"
+    ]
+  },
+  {
+    "cn": "积墨法",
+    "en": "Accumulated Ink",
+    "alias": "积墨 层层积染",
+    "path": [
+      "中国画笔法"
+    ],
+    "desc": "用墨由淡到浓逐步重复渍染，让不同层次的墨迹叠成厚实的山体或树丛。",
+    "why": "可以先画出最宽的浅层，再选较小的范围加深。每层都保留一部分旧墨，观者才看得见由远及近的山势，逐次叠染也更容易控制深浅。",
+    "intent": "一座山想分三次画深，后一次要盖掉前一次多少",
+    "flow": [
+      "浅墨定形",
+      "缩小范围",
+      "保留旧层"
+    ],
+    "names": [
+      "三层坡面",
+      "树丛发闷"
+    ],
+    "plain": [
+      "同一座山画三遍，想让山顶浅、山腰稍深、山脚最重，怎么安排三遍？",
+      "树冠每次都整片涂深，画完只有一团黑，怎样保留树叶间透出的亮处？"
+    ],
+    "p": "用积墨法画同一山坡的三步图。由淡到浓，第一层定整山，第二层加强山腰以下，第三层只收坡脚。列出每步仍要看得见的浅层。",
+    "ex": "调整松林练习的积墨法顺序。第一层是一片淡树冠，第二层要区分树丛，第三层要压深内侧。说明后两遍哪些地方要绕开。",
+    "results": [
+      "先铺整座山的浅形。中墨从山腰叠到山脚，留出浅山顶。最后把浓墨收在坡脚，让山腰仍显中间色，三层由上到下逐渐加深。",
+      "第二遍分别在树丛内部叠中墨，绕开外侧受光的树梢和树冠空隙。第三遍只压暗枝叶交叠的几处，让周围仍露出前两层。"
+    ],
+    "key": [
+      "积墨法",
+      "积墨法"
+    ],
+    "label": "故宫博物院 · 积墨法",
+    "url": "https://www.dpm.org.cn/lemmas/240580.html",
+    "reviewed": "2026-12-28",
+    "visual": "<rect x=\"12\" y=\"11\" width=\"336\" height=\"145\" fill=\"#fef8e9\" stroke=\"none\" stroke-width=\"1.2\"/><g transform=\"translate(20 130) rotate(0)\"><path d=\"M0 0Q4 -49 30 -102Q77 -69 94 0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#bbc3b7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M114 80h15m-7 -5 7 5 -7 5\" stroke=\"#c25235\" stroke-width=\"2.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"67\" y=\"178\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">淡墨定形</text><g transform=\"translate(133 130) rotate(0)\"><path d=\"M0 0Q4 -49 30 -102Q77 -69 94 0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#bbc3b7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(133 130) rotate(0)\"><path d=\"M0 0Q4 -42 44 -77Q77 -54 94 0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#768782\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M227 80h15m-7 -5 7 5 -7 5\" stroke=\"#c25235\" stroke-width=\"2.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"180\" y=\"178\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">中墨叠山腰</text><g transform=\"translate(246 130) rotate(0)\"><path d=\"M0 0Q4 -49 30 -102Q77 -69 94 0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#bbc3b7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(246 130) rotate(0)\"><path d=\"M0 0Q4 -42 44 -77Q77 -54 94 0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#768782\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(246 130) rotate(0)\"><path d=\"M0 0Q4 -35 58 -52Q77 -39 94 0Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#3e5350\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"293\" y=\"178\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">浓墨收坡脚</text>",
+    "id": 101729,
+    "ch": 0,
+    "topics": [
+      "水墨变化",
+      "浓淡相接"
+    ]
+  },
+  {
+    "cn": "泼墨法",
+    "en": "Splashed Ink Technique",
+    "alias": "泼墨 泼墨山水",
+    "path": [
+      "中国画笔法"
+    ],
+    "desc": "以奔放笔势和水墨自然晕渗形成大块墨迹，再借其形状发展出山石、云水等景物。",
+    "why": "先退后看墨块的整体轮廓，找高低、凹口和空隙。选择其中最像景物的部分，只在需要交代形体的地方补几笔，保留水墨原有的自然边缘。",
+    "intent": "纸上一片自然晕开的墨块，怎么顺着形状添几笔变成山水",
+    "flow": [
+      "看墨块",
+      "找山势",
+      "添少量细节"
+    ],
+    "names": [
+      "墨块成崖",
+      "云谷留空"
+    ],
+    "plain": [
+      "现成的墨块右高左低，下缘有空白，想把它看成山崖和水面，怎么添笔？",
+      "两团墨之间有一道弯弯的白缝，想把它画成山谷里的云气，哪些地方应该停笔？"
+    ],
+    "p": "用泼墨法的随形取势思路完善一片水墨练习。墨块右侧高、左侧低，下方留白。保留主要外轮廓，只补崖线、一株树和水纹，说明三者位置。",
+    "ex": "用泼墨法完成双峰云谷小稿。现有两块深浅不一的墨迹，中间有一条曲折白带。说明怎样取山峰、补近景、保留云气。",
+    "results": [
+      "沿右侧高处添短折线作崖顶，左侧低坡接一株斜树，在下缘空白处加几道水平水纹。保留大块晕开的浅灰和深墨。",
+      "把两块墨迹的上缘分别看作峰顶，在较深的一侧补短石纹和疏树。曲折白带保持贯通，靠近雾边时停笔，让山形在云中消隐。"
+    ],
+    "key": [
+      "泼墨法",
+      "泼墨法"
+    ],
+    "label": "故宫博物院 · 泼墨法",
+    "url": "https://www.dpm.org.cn/lemmas/242649.html",
+    "reviewed": "2026-12-28",
+    "visual": "<rect x=\"12\" y=\"11\" width=\"336\" height=\"145\" fill=\"#fef8e9\" stroke=\"none\" stroke-width=\"1.2\"/><path d=\"M155 83h45m-7 -5 7 5 -7 5\" stroke=\"#c25235\" stroke-width=\"2.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(23 21) rotate(0)\"><path d=\"M0 116Q22 87 14 68Q4 44 42 37Q46 21 54 35Q88 41 78 9Q119 -6 108 56Q103 88 125 113Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#bbc3b7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 116Q42 74 30 64Q57 32 55 68Q89 38 86 12Q114 24 98 63L122 111Q44 94 0 116\" stroke=\"none\" stroke-width=\"0\" fill=\"#3e5350\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"17\" r=\"3\" fill=\"#3e5350\" stroke=\"none\" stroke-width=\"1.2\"/><circle cx=\"32\" cy=\"27\" r=\"5\" fill=\"#768782\" stroke=\"none\" stroke-width=\"1.2\"/></g><g transform=\"translate(206 21) rotate(0)\"><path d=\"M0 116Q22 87 14 68Q4 44 42 37Q46 21 54 35Q88 41 78 9Q119 -6 108 56Q103 88 125 113Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#bbc3b7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 116Q42 74 30 64Q57 32 55 68Q89 38 86 12Q114 24 98 63L122 111Q44 94 0 116\" stroke=\"none\" stroke-width=\"0\" fill=\"#3e5350\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"17\" r=\"3\" fill=\"#3e5350\" stroke=\"none\" stroke-width=\"1.2\"/><circle cx=\"32\" cy=\"27\" r=\"5\" fill=\"#768782\" stroke=\"none\" stroke-width=\"1.2\"/></g><path d=\"M210 137Q263 110 315 137M243 103Q240 62 225 42M236 80L253 53M243 81L216 68M277 66L292 21L304 38\" stroke=\"#213e3b\" stroke-width=\"2.4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M207 144H313M245 150H332\" stroke=\"#768782\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"218\" cy=\"51\" rx=\"10\" ry=\"6\" fill=\"#3e5350\" stroke=\"none\" stroke-width=\"1.2\"/><ellipse cx=\"225\" cy=\"41\" rx=\"10\" ry=\"6\" fill=\"#3e5350\" stroke=\"none\" stroke-width=\"1.2\"/><ellipse cx=\"250\" cy=\"52\" rx=\"10\" ry=\"6\" fill=\"#3e5350\" stroke=\"none\" stroke-width=\"1.2\"/><ellipse cx=\"252\" cy=\"41\" rx=\"10\" ry=\"6\" fill=\"#3e5350\" stroke=\"none\" stroke-width=\"1.2\"/><ellipse cx=\"218\" cy=\"65\" rx=\"10\" ry=\"6\" fill=\"#3e5350\" stroke=\"none\" stroke-width=\"1.2\"/><text x=\"86\" y=\"178\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">先见自然墨块</text><text x=\"268\" y=\"178\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">顺势添崖线与树</text>",
+    "id": 101730,
+    "ch": 0,
+    "topics": [
+      "水墨变化",
+      "墨块成形"
+    ]
+  },
+  {
+    "cn": "二次贝塞尔曲线",
+    "en": "Quadratic Bézier Curve",
+    "path": [
+      "矢量路径绘制",
+      "曲线控制"
+    ],
+    "alias": "二阶贝塞尔 SVG二次曲线 Q曲线命令",
+    "intent": "想用一个点把直线拉成弧形，弧顶会正好碰到那个点吗",
+    "desc": "从当前点出发，由一个控制点牵引曲线到达终点。SVG 的 Q 命令先写控制点，再写终点。通常只有起点和终点必在曲线上。",
+    "why": "把起点、控制点、终点连成虚线三角形，再把弧线画在内部。要让弧顶达到指定高度，先算曲线中点能到哪里，不能直接把控制点当作弧顶。",
+    "flow": [
+      "定位两端",
+      "摆控制点",
+      "核算曲线中点"
+    ],
+    "names": [
+      "拱形图标",
+      "调整拱高"
+    ],
+    "plain": [
+      "控制点在最上面，弧顶会碰到它吗？",
+      "想把弧顶往上提十个单位，控制点也上提十个吗？"
+    ],
+    "p": "一条 SVG 二次贝塞尔曲线从（0，40）出发，控制点为（40，0），终点为（80，40）。用绝对坐标写出 M 和 Q 路径命令。再用参数 t＝0.5 时的权重 1/4、1/2、1/4 算出曲线中点，判断曲线是否经过控制点。",
+    "ex": "二次贝塞尔曲线两端是（0，80）与（100，80），控制点为（50，40）。只移动控制点的 y，使参数中点由 y＝60 上升到 y＝50。求新控制点和 Q 命令。",
+    "results": [
+      "命令为 M 0 40 Q 40 0 80 40。参数中点是（40，20）。曲线在 x＝40 时离控制点还有 20 个单位。",
+      "中点的控制点权重为 1/2，要上提 10，控制点需上提 20。改为（50，20），写 Q 50 20 100 80。"
+    ],
+    "key": [
+      "二次贝塞尔曲线",
+      "二次贝塞尔曲线"
+    ],
+    "label": "W3C · SVG 2 · Paths",
+    "url": "https://www.w3.org/TR/SVG2/paths.html",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"21\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">一个控制点，曲线被拉向它</text><path d=\"M60 155L180 35 300 155M180 35V95\" stroke=\"#417394\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 4\"/><path d=\"M60 155Q180 35 300 155\" stroke=\"#498277\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"175\" y=\"30\" width=\"10\" height=\"10\" fill=\"#d55d36\" rx=\"2\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><circle cx=\"60\" cy=\"155\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><circle cx=\"300\" cy=\"155\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><circle cx=\"180\" cy=\"95\" r=\"5\" fill=\"#9a4428\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"245\" y=\"43\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">控制点</text><text x=\"180\" y=\"122\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">中点</text><text x=\"180\" y=\"182\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">Q 40 0 80 40</text>",
+    "id": 101731,
+    "ch": 6,
+    "topics": [
+      "单控制点"
+    ]
+  },
+  {
+    "cn": "三次贝塞尔曲线",
+    "en": "Cubic Bézier Curve",
+    "path": [
+      "矢量路径绘制",
+      "曲线控制"
+    ],
+    "alias": "三阶贝塞尔 SVG三次曲线 C曲线命令",
+    "intent": "如何让线条离开起点时很陡，到达终点时也沿指定方向",
+    "desc": "一段三次贝塞尔曲线有两个控制点。起点指向第一控制点的方向影响出发切线，第二控制点指向终点的方向影响到达切线。",
+    "why": "从终点往回拖手柄时，手柄朝向与沿路径到达终点的方向相反。写 C 命令时按第一控制点、第二控制点、终点依次给出三组坐标。",
+    "flow": [
+      "定出发方向",
+      "定到达方向",
+      "依序写三组点"
+    ],
+    "names": [
+      "柔和连接",
+      "检查入点"
+    ],
+    "plain": [
+      "连两个按钮，希望开头和收尾都竖直向上。",
+      "终点的手柄指向左边，曲线最后是向左走还是向右走？"
+    ],
+    "p": "绘制三次贝塞尔曲线。起点（0，80），两控制点（0，0）与（100，80），终点（100，0）。写 SVG 的 M 和 C 命令，并说明两端切线方向。",
+    "ex": "三次贝塞尔曲线的第二控制点为（70，40），终点为（100，40）。按路径行进方向计算末段切线方向，并解释控制点与终点的先后关系。",
+    "results": [
+      "写 M 0 80 C 0 0 100 80 100 0。开头指向（0，0），收尾从（100，80）指向（100，0），两端均竖直向上。",
+      "由第二控制点指向终点的向量是（30，0）。曲线到达时向右，终点回看手柄则朝左。"
+    ],
+    "key": [
+      "三次贝塞尔曲线",
+      "三次贝塞尔曲线"
+    ],
+    "label": "W3C · SVG 2 · Paths",
+    "url": "https://www.w3.org/TR/SVG2/paths.html",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"21\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">两个控制点分别决定出发与到达方向</text><path d=\"M45 149L45 49M315 149V49\" stroke=\"#417394\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 4\"/><path d=\"M45 149C45 49 315 149 315 49\" stroke=\"#498277\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"45\" cy=\"149\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><circle cx=\"315\" cy=\"49\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><rect x=\"40\" y=\"44\" width=\"10\" height=\"10\" fill=\"#d55d36\" rx=\"2\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><rect x=\"310\" y=\"144\" width=\"10\" height=\"10\" fill=\"#d55d36\" rx=\"2\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><g transform=\"translate(45 129) rotate(-90.0) scale(1)\"><path d=\"M0 0H43.0m-6 -4.199999999999999 6 4.199999999999999 -6 4.199999999999999\" stroke=\"#9a4428\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(315 111) rotate(-90.0) scale(1)\"><path d=\"M0 0H39.0m-6 -4.199999999999999 6 4.199999999999999 -6 4.199999999999999\" stroke=\"#9a4428\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"86\" y=\"52\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">控 1</text><text x=\"269\" y=\"153\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">控 2</text><text x=\"180\" y=\"182\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">C 先列两个控制点，再写终点</text>",
+    "id": 101732,
+    "ch": 6,
+    "topics": [
+      "双控制点"
+    ]
+  },
+  {
+    "cn": "平滑二次曲线",
+    "en": "Smooth Quadratic Bézier",
+    "path": [
+      "矢量路径绘制",
+      "曲线控制"
+    ],
+    "alias": "平滑二次贝塞尔 T曲线简写 二次镜像控制点",
+    "intent": "两个弧形要平顺地接在一起，第二个控制点怎样自动得到",
+    "desc": "在 Q 或 T 曲线后使用 T，软件会将前一段的控制点绕当前接点作中心对称，得到下一段的控制点。命令中只需要写下一个终点。",
+    "why": "新控制点的每个坐标都等于接点对应坐标的两倍减去旧值。若前一段不是二次曲线，T 使用当前点作隐含控制点，不会继承三次曲线的手柄。",
+    "flow": [
+      "取前段控制点",
+      "绕接点对称",
+      "补下个终点"
+    ],
+    "names": [
+      "波浪边",
+      "直线之后"
+    ],
+    "plain": [
+      "前面已经画了半个波浪，后半段怎么省去一对坐标？",
+      "上一段是直线，T 会把直线的起点当作控制点吗？"
+    ],
+    "p": "路径 M 0 40 Q 20 0 40 40 T 80 40 使用平滑二次曲线。求 T 隐含的控制点，再用显式 Q 改写最后一段。",
+    "ex": "在路径 M 0 0 L 40 20 T 90 60 中解释平滑二次曲线的隐含控制点，写出最后一段对应的 Q 命令。",
+    "results": [
+      "接点为（40，40），旧控制点为（20，0）。新控制点为（60，80）。最后一段等价于 Q 60 80 80 40。",
+      "直线没有可继承的二次控制点。T 把当前点（40，20）当作控制点，改写为 Q 40 20 90 60。"
+    ],
+    "key": [
+      "平滑二次曲线",
+      "平滑二次曲线"
+    ],
+    "label": "W3C · SVG 2 · Paths",
+    "url": "https://www.w3.org/TR/SVG2/paths.html",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"21\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">T 让控制点绕接点中心对称</text><path d=\"M109 41L251 153\" stroke=\"#417394\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 4\"/><path d=\"M38 97Q109 41 180 97T322 97\" stroke=\"#498277\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"104\" y=\"36\" width=\"10\" height=\"10\" fill=\"#d55d36\" rx=\"2\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><rect x=\"246\" y=\"148\" width=\"10\" height=\"10\" fill=\"#d55d36\" rx=\"2\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><circle cx=\"38\" cy=\"97\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><circle cx=\"180\" cy=\"97\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><circle cx=\"322\" cy=\"97\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><text x=\"62\" y=\"47\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">原控制点</text><text x=\"295\" y=\"158\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">镜像点</text><text x=\"180\" y=\"182\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">接点在两个控制点的正中间</text>",
+    "id": 101733,
+    "ch": 6,
+    "topics": [
+      "二次延续"
+    ]
+  },
+  {
+    "cn": "平滑三次曲线",
+    "en": "Smooth Cubic Bézier",
+    "path": [
+      "矢量路径绘制",
+      "曲线控制"
+    ],
+    "alias": "平滑三次贝塞尔 S曲线简写 三次控制点反射",
+    "intent": "接着前一段三次曲线画，怎么让连接处不突然折一下",
+    "desc": "在 C 或 S 之后写 S，首个控制点由上段的末控制点关于接点对称得到。自己填写第二控制点与终点。",
+    "why": "先找上一段离接点最近的那一个控制点。对它做中心对称，得到新段的出发方向。不能把上一段的第一个控制点拿来反射。",
+    "flow": [
+      "找末控制点",
+      "反射首控制点",
+      "写余下两点"
+    ],
+    "names": [
+      "平滑飘带",
+      "控制点读法"
+    ],
+    "plain": [
+      "接点两边的手柄应该摆在什么位置？",
+      "S 后只有两对数字，第一对代表哪个点？"
+    ],
+    "p": "上一段 C 命令的第二控制点为（30，10），终点为（50，30）。下一段用平滑三次曲线 S 90 50 110 30。求隐含点与完整的 C 命令。",
+    "ex": "在 SVG 路径 M 0 0 L 10 10 S 30 40 50 50 中解释平滑三次曲线的两个控制点和终点。指出直线之后自动补的是哪一对。",
+    "results": [
+      "首控制点为（70，50），它与（30，10）关于（50，30）对称。等价命令 C 70 50 90 50 110 30。",
+      "首控制点自动取当前点（10，10）。手写的（30，40）是第二控制点，（50，50）是终点。"
+    ],
+    "key": [
+      "平滑三次曲线",
+      "平滑三次曲线"
+    ],
+    "label": "W3C · SVG 2 · Paths",
+    "url": "https://www.w3.org/TR/SVG2/paths.html",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"21\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">S 延续上段最后一个控制点</text><path d=\"M45 101V47M128 47L232 155M315 155V101\" stroke=\"#417394\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 4\"/><path d=\"M45 101C45 47 128 47 180 101S315 155 315 101\" stroke=\"#498277\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"40\" y=\"42\" width=\"10\" height=\"10\" fill=\"#d55d36\" rx=\"2\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><rect x=\"123\" y=\"42\" width=\"10\" height=\"10\" fill=\"#d55d36\" rx=\"2\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><rect x=\"227\" y=\"150\" width=\"10\" height=\"10\" fill=\"#d55d36\" rx=\"2\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><rect x=\"310\" y=\"150\" width=\"10\" height=\"10\" fill=\"#d55d36\" rx=\"2\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><circle cx=\"45\" cy=\"101\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><circle cx=\"180\" cy=\"101\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><circle cx=\"315\" cy=\"101\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><text x=\"180\" y=\"183\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">橙色方点中，虚线两端互为镜像</text>",
+    "id": 101734,
+    "ch": 6,
+    "topics": [
+      "三次延续"
+    ]
+  },
+  {
+    "cn": "大弧标志",
+    "en": "Large-Arc Flag",
+    "path": [
+      "矢量路径绘制",
+      "椭圆弧线"
+    ],
+    "alias": "大圆弧标记 largeArcFlag 长短弧选择",
+    "intent": "同样两个端点，为什么有时绕很远，有时只画一小截",
+    "desc": "在 SVG 的椭圆弧命令 A 中，两个标志位里的第一位选大弧或小弧。一般用 0 选小弧，用 1 选大弧。",
+    "why": "固定两端、半径、轴旋转和扫掠方向，只改第一个标志，就能看到跨度的差别。如果两端恰好构成直径，两种选择的跨度都是半圈。",
+    "flow": [
+      "固定端点半径",
+      "改第一个标志",
+      "比较跨度"
+    ],
+    "names": [
+      "圆环缺口",
+      "半圆例外"
+    ],
+    "plain": [
+      "我想绕大半圈，不想只连一段短弧。",
+      "弦长刚好是两倍半径，为什么切换标志看不出长短差别？"
+    ],
+    "p": "从（0，0）出发，比较 A 50 50 0 0 1 60 0 与 A 50 50 0 1 1 60 0。按大弧标志选出超过半圈的那条，指出哪个数字不同。",
+    "ex": "圆弧半径为 40，起点（0，0）、终点（80，0）。保持扫掠方向，解释切换大弧标志后两段弧的圆心角为何相同。",
+    "results": [
+      "选第二条。半径与轴旋转之后的首个标志从 0 改成 1，两端不变，选择的弧跨度超过半圈。",
+      "两端正好是直径两端。两种跨度都为 180°，同向扫掠时不能再靠这个标志区分长短。"
+    ],
+    "key": [
+      "大弧标志",
+      "大弧标志"
+    ],
+    "label": "W3C · SVG 2 · Paths",
+    "url": "https://www.w3.org/TR/SVG2/paths.html",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"22\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">同样的两端，选小弧还是大弧</text><g transform=\"translate(94 125) rotate(0) scale(1)\"><path d=\"M-39 0H39\" stroke=\"#417394\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 4\"/><path d=\"M-39 0A48 48 0 0 1 39 0\" stroke=\"#498277\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-39\" cy=\"0\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><circle cx=\"39\" cy=\"0\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><text x=\"0\" y=\"25\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">标志 0  ·  小弧</text></g><g transform=\"translate(264 125) rotate(0) scale(1)\"><path d=\"M-39 0H39\" stroke=\"#417394\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 4\"/><path d=\"M-39 0A48 48 0 1 1 39 0\" stroke=\"#498277\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-39\" cy=\"0\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><circle cx=\"39\" cy=\"0\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><text x=\"0\" y=\"25\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">标志 1  ·  大弧</text></g><text x=\"180\" y=\"182\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">半径与扫掠方向相同</text>",
+    "id": 101735,
+    "ch": 6,
+    "topics": [
+      "弧长选择"
+    ]
+  },
+  {
+    "cn": "扫掠标志",
+    "en": "Sweep Flag",
+    "path": [
+      "矢量路径绘制",
+      "椭圆弧线"
+    ],
+    "alias": "弧线方向标记 sweepFlag 圆弧扫向",
+    "intent": "只想把弧从连线下方改到上方，应该动哪一位",
+    "desc": "椭圆弧命令中的第二个标志控制随角度增大或减小的方向。默认 SVG 横轴向右、纵轴向下时，1 表示正角度方向，视觉上顺时针。",
+    "why": "先画一条有方向的弦，固定起终点与大弧标志。起点在左且两端等高的短圆弧，扫掠标志为 1 时经过上方。交换起终点后要重新判断。",
+    "flow": [
+      "确认坐标方向",
+      "固定大小弧",
+      "改第二个标志"
+    ],
+    "names": [
+      "桥形拱线",
+      "倒着画"
+    ],
+    "plain": [
+      "从左向右画一条上拱的短圆弧，最后一个开关写几？",
+      "原来的上拱线改从右往左画，怎样保留原来的弧？"
+    ],
+    "p": "默认 SVG 坐标，无镜像变换。从（0，40）到（80，40），半径 50，取小弧。用扫掠标志选上方拱形，写完整路径命令。",
+    "ex": "将 M 0 40 A 50 50 0 0 1 80 40 的起点与终点对调，要求沿同一圆弧反向走。写出新扫掠标志和完整路径。",
+    "results": [
+      "写 M 0 40 A 50 50 0 0 1 80 40。第二个标志为 1，在这对端点之间向上拱。",
+      "将扫掠标志改为 0，保留小弧。新路径为 M 80 40 A 50 50 0 0 0 0 40。"
+    ],
+    "key": [
+      "扫掠标志",
+      "扫掠标志"
+    ],
+    "label": "W3C · SVG 2 · Paths",
+    "url": "https://www.w3.org/TR/SVG2/paths.html",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"22\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">保持小弧，换到连线的另一侧</text><g transform=\"translate(95 91) rotate(0) scale(1)\"><path d=\"M-57 0H57\" stroke=\"#417394\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 4\"/><path d=\"M-57 0A59 59 0 0 0 57 0\" stroke=\"#498277\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-57\" cy=\"0\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><circle cx=\"57\" cy=\"0\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><g transform=\"translate(-13 44) rotate(0.0) scale(1)\"><path d=\"M0 0H26.0m-5 -3.5 5 3.5 -5 3.5\" stroke=\"#9a4428\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><text x=\"95\" y=\"159\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">标志 0</text><g transform=\"translate(265 91) rotate(0) scale(1)\"><path d=\"M-57 0H57\" stroke=\"#417394\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 4\"/><path d=\"M-57 0A59 59 0 0 1 57 0\" stroke=\"#498277\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-57\" cy=\"0\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><circle cx=\"57\" cy=\"0\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><g transform=\"translate(-13 -44) rotate(0.0) scale(1)\"><path d=\"M0 0H26.0m-5 -3.5 5 3.5 -5 3.5\" stroke=\"#9a4428\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><text x=\"265\" y=\"159\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">标志 1</text><text x=\"180\" y=\"182\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">默认坐标里从左到右，0 下弯，1 上拱</text>",
+    "id": 101736,
+    "ch": 6,
+    "topics": [
+      "绕行方向"
+    ]
+  },
+  {
+    "cn": "椭圆弧轴旋转",
+    "en": "Elliptical Arc Axis Rotation",
+    "path": [
+      "矢量路径绘制",
+      "椭圆弧线"
+    ],
+    "alias": "椭圆轴倾角 x轴旋转参数 弧线轴旋转角",
+    "intent": "想让椭圆弧沿一条斜轴展开，角度应该写在哪个位置",
+    "desc": "A 后的两个半径之后是椭圆局部横轴相对当前横轴的旋转角，单位是度。它影响椭圆的轴向，后面的两个标志另外控制弧段选择。",
+    "why": "先用虚线画出局部横轴。两个半径不等时，旋转这条轴会改变椭圆姿态。若两个半径相等就是圆，单改轴角不会改变圆的轮廓。",
+    "flow": [
+      "读取两半径",
+      "填写轴角",
+      "再选弧段"
+    ],
+    "names": [
+      "倾斜椭圆",
+      "圆弧旋转"
+    ],
+    "plain": [
+      "我想让椭圆长轴朝右上倾斜 35°，A 命令里哪一项写负数？",
+      "两个半径都等于 30，把轴角从 0 改成 45 会发生什么？"
+    ],
+    "p": "在默认 SVG 坐标中，局部横向半径 60、纵向半径 20。长轴朝右上倾斜 35°。按椭圆弧轴旋转写出 A 后前三个参数，并说明角度的符号。",
+    "ex": "保持圆弧两端、半径和标志不变，只调椭圆弧轴旋转。两半径都是 30。解释为什么图上看不出轮廓方向的变化。",
+    "results": [
+      "写 A 60 20 -35 作为开头。默认屏幕纵轴向下，逆时针转向右上用负角度。",
+      "半径相等得到圆。圆对自身的轴向旋转没有可见区别，因此这个改动不会改变同一组端点和标志确定的弧。"
+    ],
+    "key": [
+      "椭圆弧轴旋转",
+      "椭圆弧轴旋转"
+    ],
+    "label": "W3C · SVG 2 · Paths",
+    "url": "https://www.w3.org/TR/SVG2/paths.html",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"21\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">旋转椭圆的轴，改变弧线方向</text><g transform=\"translate(95 95) rotate(0) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"67\" ry=\"31\" fill=\"none\" stroke=\"#98baae\" stroke-width=\"1.4\"/><path d=\"M-67 0H67\" stroke=\"#417394\" stroke-width=\"1.7\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 3\"/><path d=\"M-67 0A67 31 0 0 1 67 0\" stroke=\"#498277\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-67\" cy=\"0\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><circle cx=\"67\" cy=\"0\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/></g><text x=\"95\" y=\"167\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">0°</text><g transform=\"translate(266 95) rotate(-35) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"67\" ry=\"31\" fill=\"none\" stroke=\"#98baae\" stroke-width=\"1.4\"/><path d=\"M-67 0H67\" stroke=\"#417394\" stroke-width=\"1.7\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 3\"/><path d=\"M-67 0A67 31 0 0 1 67 0\" stroke=\"#498277\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-67\" cy=\"0\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><circle cx=\"67\" cy=\"0\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/></g><text x=\"266\" y=\"167\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">-35°</text>",
+    "id": 101737,
+    "ch": 6,
+    "topics": [
+      "轴线角度"
+    ]
+  },
+  {
+    "cn": "子路径起点",
+    "en": "Subpath Moveto",
+    "path": [
+      "矢量路径绘制",
+      "路径连接"
+    ],
+    "alias": "移动到命令 moveto 抬笔移动",
+    "intent": "想在一条路径里画两段互不相连的图形，中间怎么断开",
+    "desc": "M 把当前点移动到新的绝对坐标，从那里开始一个新的子路径。移动本身不会绘制连接线。",
+    "why": "一条路径可以有多个子路径。若只在同一个 M 后面连续写多对坐标，后面的坐标对会被当作画线。需要抬笔断开时应明确写出新的 M。",
+    "flow": [
+      "画完第一段",
+      "移动到新起点",
+      "继续画线"
+    ],
+    "names": [
+      "双折角",
+      "多出来的横线"
+    ],
+    "plain": [
+      "画两个分开的山尖，用一个路径数据怎么写？",
+      "为什么 M 后连续给两对数就多了一条线？"
+    ],
+    "p": "用 SVG 子路径起点命令画两段折角。左段依次经过（0，20）、（10，0）、（20，20），右段从（40，20）经（50，0）到（60，20）。两段之间不能画线。",
+    "ex": "检查 SVG 子路径起点的写法 M 0 0 30 0 L 30 20。列出实际出现的两条线，说明只想在（30，0）起笔应怎样改。",
+    "results": [
+      "写 M 0 20 L 10 0 20 20 M 40 20 L 50 0 60 20。第二个 M 抬笔移到右段。",
+      "第二对坐标隐含 L，画出 0 到 30 的横线，随后画竖线。只要竖线可写 M 30 0 L 30 20。"
+    ],
+    "key": [
+      "子路径起点",
+      "子路径起点"
+    ],
+    "label": "W3C · SVG 2 · Paths",
+    "url": "https://www.w3.org/TR/SVG2/paths.html",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"21\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">同一条路径里抬笔，再另起一段</text><path d=\"M36 120L90 49 142 120M218 120L272 49 324 120\" stroke=\"#498277\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M142 120H218\" stroke=\"#417394\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 4\"/><g transform=\"translate(160 110) rotate(0.0) scale(1)\"><path d=\"M0 0H40.0m-6 -4.199999999999999 6 4.199999999999999 -6 4.199999999999999\" stroke=\"#9a4428\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><circle cx=\"36\" cy=\"120\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><text x=\"36\" y=\"145\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">M</text><circle cx=\"218\" cy=\"120\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><text x=\"218\" y=\"145\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">M</text><text x=\"180\" y=\"180\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">中间只有移动，没有可见的连线</text>",
+    "id": 101738,
+    "ch": 6,
+    "topics": [
+      "断开重启"
+    ]
+  },
+  {
+    "cn": "相对路径坐标",
+    "en": "Relative Path Coordinates",
+    "path": [
+      "矢量路径绘制",
+      "路径连接"
+    ],
+    "alias": "路径相对位移 小写路径坐标 相对线段指令",
+    "intent": "相同的折角要在不同位置重复，怎样让后面的数字不用全部重算",
+    "desc": "在 SVG 路径里，常用小写画线命令以当前点为参照，参数表示相对位移。绝对命令则直接给出目标坐标。",
+    "why": "每画完一段，下一段的当前点也随之更新。先把位移逐段累加，再用最终点减最初点核对合计位移，能查出漏掉的负号。",
+    "flow": [
+      "找到当前点",
+      "加上位移",
+      "更新当前点"
+    ],
+    "names": [
+      "坐标换算",
+      "连续移动"
+    ],
+    "plain": [
+      "从（20，20）走到（80，50）时，写小写字母该填多少？",
+      "第一段右移十格，第二段再往上五格，最后在哪里？"
+    ],
+    "p": "起点是（20，20），终点是（80，50）。把绝对命令 L 80 50 改写成相对路径坐标，并说明两个差值各来自哪一轴。",
+    "ex": "给定路径 M 8 20 l 10 0 l 0 -5，按相对路径坐标规则列出两个线段终点。再把起点改成（18，20），计算新终点。",
+    "results": [
+      "横向差 80−20＝60，纵向差 50−20＝30，写 l 60 30。默认坐标中这一步向右下。",
+      "原先到（18，20），再到（18，15）。新起点右移十格，终点相应变为（28，15）。"
+    ],
+    "key": [
+      "相对路径坐标",
+      "相对路径坐标"
+    ],
+    "label": "W3C · SVG 2 · Paths",
+    "url": "https://www.w3.org/TR/SVG2/paths.html",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"21\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">大写给终点，小写给位移</text><g transform=\"translate(32 60) rotate(0) scale(1)\"><path d=\"M0 -16V80M-8 0H123\" stroke=\"#98baae\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M26 26H104V65\" stroke=\"#417394\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 4\"/><path d=\"M26 26L104 65\" stroke=\"#498277\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"26\" cy=\"26\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><circle cx=\"104\" cy=\"65\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><text x=\"65\" y=\"105\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">L 80 50</text></g><g transform=\"translate(211 60) rotate(0) scale(1)\"><path d=\"M0 -16V80M-8 0H123\" stroke=\"#98baae\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M26 26H104V65\" stroke=\"#417394\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 4\"/><path d=\"M26 26L104 65\" stroke=\"#498277\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"26\" cy=\"26\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><circle cx=\"104\" cy=\"65\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><text x=\"65\" y=\"105\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">l 60 30</text></g><text x=\"180\" y=\"185\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">两段都从（20，20）画到（80，50）</text>",
+    "id": 101739,
+    "ch": 6,
+    "topics": [
+      "位移绘制"
+    ]
+  },
+  {
+    "cn": "闭合子路径",
+    "en": "Closepath Command",
+    "path": [
+      "矢量路径绘制",
+      "路径连接"
+    ],
+    "alias": "路径闭合命令 closepath Z命令",
+    "intent": "三角形只描出了两条边，怎么让最后一笔回到起点",
+    "desc": "在子路径末尾使用 Z，会连回该子路径最近一次移动命令所建立的起点，并按闭合轮廓处理接缝。",
+    "why": "观察描边更容易区分开放和闭合。即使开放路径已经显示填充，边线仍可能缺一段。用直线手动返回起点与真正闭合在接缝样式上也可能不同。",
+    "flow": [
+      "找到本段起点",
+      "追加闭合指令",
+      "查看接缝"
+    ],
+    "names": [
+      "封闭轮廓",
+      "多个起点"
+    ],
+    "plain": [
+      "只画出两条斜线，底边怎么自动补上？",
+      "一条路径里有两个 M，最后加 Z 会回到最早那个点吗？"
+    ],
+    "p": "路径 M 0 40 L 30 0 60 40 只有描边。用闭合子路径命令补上底边，说明新增线段从哪里到哪里。",
+    "ex": "检查 M 0 0 L 5 5 M 20 10 L 40 10 40 30 Z。解释闭合子路径命令 Z 的终点，以及前一条线是否也会闭合。",
+    "results": [
+      "改为 M 0 40 L 30 0 60 40 Z。新线从（60，40）回到（0，40）。",
+      "末尾 Z 从（40，30）回到最近的子路径起点（20，10），第一段仍保持开放。"
+    ],
+    "key": [
+      "闭合子路径",
+      "闭合子路径"
+    ],
+    "label": "W3C · SVG 2 · Paths",
+    "url": "https://www.w3.org/TR/SVG2/paths.html",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"21\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">Z 连回本段起点</text><path d=\"M31 135L89 44 147 135M212 135L270 44 328 135Z\" stroke=\"#498277\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M31 135H147\" stroke=\"#417394\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 4\"/><path d=\"M328 135H212\" stroke=\"#d55d36\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(288 146) rotate(180.0) scale(1)\"><path d=\"M0 0H38.0m-6 -4.199999999999999 6 4.199999999999999 -6 4.199999999999999\" stroke=\"#9a4428\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><circle cx=\"31\" cy=\"135\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><circle cx=\"147\" cy=\"135\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><circle cx=\"212\" cy=\"135\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><circle cx=\"328\" cy=\"135\" r=\"5\" fill=\"#213e3b\" stroke=\"#ffffff\" stroke-width=\"1.3\"/><text x=\"89\" y=\"173\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">开放轮廓</text><text x=\"270\" y=\"173\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">闭合子路径</text>",
+    "id": 101740,
+    "ch": 6,
+    "topics": [
+      "收尾闭合"
+    ]
+  },
+  {
+    "cn": "单选按钮",
+    "en": "Radio Button",
+    "path": [
+      "网页表单",
+      "选项控件"
+    ],
+    "alias": "单选框 同组互斥 radio按钮",
+    "intent": "只能参加一个场次，用户改选时怎样把旧选项自动取消",
+    "desc": "表示一组选项中至多选择一项的控件。在同一张普通 HTML 表单内，让属于同一问题的 radio 共享一个 name 就能形成一组。",
+    "why": "按问题分组。不同问题不要共用同一个组名，否则修改第二题时可能取消第一题。若用户必须选择，还要为该组选项设置必填要求。",
+    "flow": [
+      "确定互斥问题",
+      "共用组名",
+      "点选替换"
+    ],
+    "names": [
+      "场次改选",
+      "两个问题"
+    ],
+    "plain": [
+      "点了上午再点晚上，会不会算报了两场？",
+      "选了座位后，刚才选的场次怎么消失了？"
+    ],
+    "p": "报名表用同一组单选按钮选择参加场次，只有上午、下午、晚上三项，起初都未选。用户先点上午，再点晚上。请列出最后选中的场次、上午按钮的状态，以及这组三项最多同时选几项。",
+    "ex": "同一报名表里，两个场次和两个座位区域都用单选按钮，却共用了同一个 name。解释现象，并给出每题独立的组名安排。",
+    "results": [
+      "最终只有晚上被选中。上午自动取消，这组三个按钮最多同时选中一个。",
+      "四个按钮互斥。两项场次共用 slot，两项座位共用 zone，这样每题可以各保留一个答案。"
+    ],
+    "key": [
+      "单选按钮",
+      "单选按钮"
+    ],
+    "label": "MDN · HTML · radio",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/radio",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"21\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">先选上午，再点晚上</text><g transform=\"translate(21 38) rotate(0) scale(1)\"><rect x=\"0\" y=\"0\" width=\"132\" height=\"114\" fill=\"#ffffff\" rx=\"8\" stroke=\"#98baae\" stroke-width=\"1.5\"/><circle cx=\"25\" cy=\"24\" r=\"9\" fill=\"#ffffff\" stroke=\"#498277\" stroke-width=\"1.8\"/><circle cx=\"25\" cy=\"24\" r=\"5\" fill=\"#498277\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"77\" y=\"29\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">上午</text><circle cx=\"25\" cy=\"57\" r=\"9\" fill=\"#ffffff\" stroke=\"#498277\" stroke-width=\"1.8\"/><text x=\"77\" y=\"62\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">下午</text><circle cx=\"25\" cy=\"90\" r=\"9\" fill=\"#ffffff\" stroke=\"#498277\" stroke-width=\"1.8\"/><text x=\"77\" y=\"95\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">晚上</text></g><g transform=\"translate(161 94) rotate(0.0) scale(1)\"><path d=\"M0 0H38.0m-6 -4.199999999999999 6 4.199999999999999 -6 4.199999999999999\" stroke=\"#9a4428\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(207 38) rotate(0) scale(1)\"><rect x=\"0\" y=\"0\" width=\"132\" height=\"114\" fill=\"#ffffff\" rx=\"8\" stroke=\"#98baae\" stroke-width=\"1.5\"/><circle cx=\"25\" cy=\"24\" r=\"9\" fill=\"#ffffff\" stroke=\"#498277\" stroke-width=\"1.8\"/><text x=\"77\" y=\"29\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">上午</text><circle cx=\"25\" cy=\"57\" r=\"9\" fill=\"#ffffff\" stroke=\"#498277\" stroke-width=\"1.8\"/><text x=\"77\" y=\"62\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">下午</text><circle cx=\"25\" cy=\"90\" r=\"9\" fill=\"#ffffff\" stroke=\"#498277\" stroke-width=\"1.8\"/><circle cx=\"25\" cy=\"90\" r=\"5\" fill=\"#498277\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"77\" y=\"95\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">晚上</text></g><text x=\"180\" y=\"181\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">同一组只能保留一个选择</text>",
+    "id": 101741,
+    "ch": 5,
+    "topics": [
+      "互斥选择"
+    ]
+  },
+  {
+    "cn": "复选框",
+    "en": "Checkbox",
+    "path": [
+      "网页表单",
+      "选项控件"
+    ],
+    "alias": "多选勾选框 checkbox选项 勾选控件",
+    "intent": "同一张表里能勾多种资料，怎样保留先前选中的项",
+    "desc": "每个复选框独立表示选中或未选中。多个同名控件可以携带不同的值，提交时每个选中的框都能贡献一个条目。",
+    "why": "先明确用户可不可以同时勾几项。给每个选项清楚的文字和独立的值。没勾中的框默认不会在表单数据里自动补一个假值。",
+    "flow": [
+      "列可选项目",
+      "分别设值",
+      "汇总已勾项"
+    ],
+    "names": [
+      "资料申领",
+      "独立开关"
+    ],
+    "plain": [
+      "要讲义和录音，但不拿练习，表单里最后有哪些？",
+      "把已经选中的第一项再点一下，第二项会跟着关掉吗？"
+    ],
+    "p": "讲义、录音、练习三个复选框共用 name 为 files，值依次为 pdf、zip、task。前两项勾选，第三项未勾。按页面顺序列出表单提交的 files 值。",
+    "ex": "字幕与旁白各用一个复选框，初始两项都打开。用户只点击一次字幕的标签，标签已正确关联。请列出结束时两个开关的状态。",
+    "results": [
+      "得到两个同名条目，值依次为 pdf、zip。未勾选的 task 没有提交。",
+      "字幕从勾选切换到未勾选。旁白保持勾选，两个复选框独立变化。"
+    ],
+    "key": [
+      "复选框",
+      "复选框"
+    ],
+    "label": "MDN · HTML · checkbox",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/checkbox",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"21\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">先勾讲义，再勾录音</text><g transform=\"translate(21 38) rotate(0) scale(1)\"><rect x=\"0\" y=\"0\" width=\"132\" height=\"114\" fill=\"#ffffff\" rx=\"8\" stroke=\"#98baae\" stroke-width=\"1.5\"/><rect x=\"16\" y=\"15\" width=\"18\" height=\"18\" fill=\"#498277\" rx=\"3\" stroke=\"#498277\" stroke-width=\"1.8\"/><g transform=\"translate(25 24) rotate(0) scale(1)\"><path d=\"M-5 0L-1 4 6 -4\" stroke=\"#ffffff\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"77\" y=\"29\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">讲义</text><rect x=\"16\" y=\"48\" width=\"18\" height=\"18\" fill=\"#ffffff\" rx=\"3\" stroke=\"#498277\" stroke-width=\"1.8\"/><text x=\"77\" y=\"62\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">录音</text><rect x=\"16\" y=\"81\" width=\"18\" height=\"18\" fill=\"#ffffff\" rx=\"3\" stroke=\"#498277\" stroke-width=\"1.8\"/><text x=\"77\" y=\"95\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">练习</text></g><g transform=\"translate(161 94) rotate(0.0) scale(1)\"><path d=\"M0 0H38.0m-6 -4.199999999999999 6 4.199999999999999 -6 4.199999999999999\" stroke=\"#9a4428\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(207 38) rotate(0) scale(1)\"><rect x=\"0\" y=\"0\" width=\"132\" height=\"114\" fill=\"#ffffff\" rx=\"8\" stroke=\"#98baae\" stroke-width=\"1.5\"/><rect x=\"16\" y=\"15\" width=\"18\" height=\"18\" fill=\"#498277\" rx=\"3\" stroke=\"#498277\" stroke-width=\"1.8\"/><g transform=\"translate(25 24) rotate(0) scale(1)\"><path d=\"M-5 0L-1 4 6 -4\" stroke=\"#ffffff\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"77\" y=\"29\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">讲义</text><rect x=\"16\" y=\"48\" width=\"18\" height=\"18\" fill=\"#498277\" rx=\"3\" stroke=\"#498277\" stroke-width=\"1.8\"/><g transform=\"translate(25 57) rotate(0) scale(1)\"><path d=\"M-5 0L-1 4 6 -4\" stroke=\"#ffffff\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"77\" y=\"62\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">录音</text><rect x=\"16\" y=\"81\" width=\"18\" height=\"18\" fill=\"#ffffff\" rx=\"3\" stroke=\"#498277\" stroke-width=\"1.8\"/><text x=\"77\" y=\"95\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">练习</text></g><text x=\"180\" y=\"181\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">每个方框独立切换，原来的选择保留</text>",
+    "id": 101742,
+    "ch": 5,
+    "topics": [
+      "独立选择"
+    ]
+  },
+  {
+    "cn": "下拉选择框",
+    "en": "Select Menu",
+    "path": [
+      "网页表单",
+      "选项控件"
+    ],
+    "alias": "select元素 下拉选单 选项列表",
+    "intent": "让用户在几个现成的章节中选一个，显示标题但提交编号",
+    "desc": "HTML 的 select 包含多个 option。单选模式下通常呈现为一个折叠列表，用户从给定选项里选一项。显示文字可以与提交值不同。",
+    "why": "先把人读的名称和程序使用的值成对列出。若要允许用户输入列表之外的内容，应重新考虑控件类型。",
+    "flow": [
+      "整理选项",
+      "配对名称和值",
+      "核对选中项"
+    ],
+    "names": [
+      "章节编号",
+      "限定选项"
+    ],
+    "plain": [
+      "看见“复习”，交到系统里的也一定是这两个字吗？",
+      "语言仅支持三种，不希望用户另外填写，应该用哪个控件？"
+    ],
+    "p": "下拉选择框的 name 为 section。预习的 value 为 1，复习的 value 为 2。用户从预习改选复习。分别说明界面显示文字、字段名和提交值。",
+    "ex": "在下拉选择框和可自由录入的候选建议中，为只允许中文、英文、日文三种语言的单选表单选一个。给出中文和日文对应的示例值。",
+    "results": [
+      "界面显示复习，字段名是 section，提交值为 2。程序接收的是显式设置的 value。",
+      "使用单选的下拉选择框。可将中文设为 zh、日文设为 ja，界面只提供列出的三种语言。"
+    ],
+    "key": [
+      "下拉选择框",
+      "下拉选择框"
+    ],
+    "label": "MDN · HTML · select",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/select",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"21\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">从已有章节中选择一个</text><g transform=\"translate(21 38) rotate(0) scale(1)\"><rect x=\"0\" y=\"0\" width=\"132\" height=\"33\" fill=\"#ffffff\" rx=\"5\" stroke=\"#498277\" stroke-width=\"1.6\"/><text x=\"57\" y=\"22\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">预习</text><path d=\"M109 13L116 20 123 13\" stroke=\"#213e3b\" stroke-width=\"1.9\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"1\" y=\"36\" width=\"130\" height=\"25\" fill=\"#ffffff\" rx=\"2\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"64\" y=\"54\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">预习</text><rect x=\"1\" y=\"62\" width=\"130\" height=\"25\" fill=\"#b6d6df\" rx=\"2\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"64\" y=\"80\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">复习</text><rect x=\"1\" y=\"88\" width=\"130\" height=\"25\" fill=\"#ffffff\" rx=\"2\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"64\" y=\"106\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">练习</text></g><g transform=\"translate(161 94) rotate(0.0) scale(1)\"><path d=\"M0 0H38.0m-6 -4.199999999999999 6 4.199999999999999 -6 4.199999999999999\" stroke=\"#9a4428\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(207 38) rotate(0) scale(1)\"><rect x=\"0\" y=\"0\" width=\"132\" height=\"33\" fill=\"#ffffff\" rx=\"5\" stroke=\"#498277\" stroke-width=\"1.6\"/><text x=\"57\" y=\"22\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">复习</text><path d=\"M109 13L116 20 123 13\" stroke=\"#213e3b\" stroke-width=\"1.9\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"66\" y=\"80\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">提交值 2</text></g><text x=\"180\" y=\"181\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">看到的是文字，提交的是选项的值</text>",
+    "id": 101743,
+    "ch": 5,
+    "topics": [
+      "固定列表"
+    ]
+  },
+  {
+    "cn": "输入候选列表",
+    "en": "Datalist Suggestions",
+    "path": [
+      "网页表单",
+      "选项控件"
+    ],
+    "alias": "datalist元素 输入建议 列表联想选项",
+    "intent": "常用场地能提前给几个选项，临时场地也允许自己写吗",
+    "desc": "用 datalist 给输入框提供候选值。普通文本输入框可以接收列表之外的内容，候选清单本身不限制最终输入。",
+    "why": "把输入框的 list 指向候选列表的 id。候选用于减少重复输入，若业务要求只能在清单中选，则要另用固定选项或设置校验。",
+    "flow": [
+      "准备候选",
+      "关联输入框",
+      "允许直接填写"
+    ],
+    "names": [
+      "临时场地",
+      "常用标签"
+    ],
+    "plain": [
+      "常用场地是 A 和 B，临时改成 C 还能提交吗？",
+      "常用的三个标签想一键选择，但遇到新标签也得能填。"
+    ],
+    "p": "普通文本框设置输入候选列表，候选为 A 和 B，用户填 C。表单没有其他限制。判断 C 能否作为该文本字段的值，并说明原因。",
+    "ex": "请用输入候选列表设计标签输入。已有候选是展览、课程、活动。列表 id 是 topics，说明输入框如何指向它，以及新词“讲座”会不会被候选清单阻止。",
+    "results": [
+      "可以。候选值用于提供建议，文字 C 仍能保留在输入框并作为字段值提交。",
+      "把文本框的 list 设为 topics。原三项可供选择，新词讲座也能输入，候选列表本身不会阻止。"
+    ],
+    "key": [
+      "输入候选列表",
+      "输入候选列表"
+    ],
+    "label": "MDN · HTML · datalist",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/datalist",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"21\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">候选里只有 A 和 B，也可以填 C</text><g transform=\"translate(21 38) rotate(0) scale(1)\"><rect x=\"0\" y=\"0\" width=\"132\" height=\"33\" fill=\"#ffffff\" rx=\"5\" stroke=\"#498277\" stroke-width=\"1.6\"/><text x=\"57\" y=\"22\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">输入场地</text><path d=\"M109 13L116 20 123 13\" stroke=\"#213e3b\" stroke-width=\"1.9\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"1\" y=\"36\" width=\"130\" height=\"25\" fill=\"#ffffff\" rx=\"2\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"64\" y=\"54\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">A</text><rect x=\"1\" y=\"62\" width=\"130\" height=\"25\" fill=\"#ffffff\" rx=\"2\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"64\" y=\"80\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">B</text></g><g transform=\"translate(161 94) rotate(0.0) scale(1)\"><path d=\"M0 0H38.0m-6 -4.199999999999999 6 4.199999999999999 -6 4.199999999999999\" stroke=\"#9a4428\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(207 38) rotate(0) scale(1)\"><rect x=\"0\" y=\"0\" width=\"132\" height=\"33\" fill=\"#ffffff\" rx=\"5\" stroke=\"#498277\" stroke-width=\"1.6\"/><text x=\"23\" y=\"22\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">C</text><path d=\"M31 7V25\" stroke=\"#498277\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M47 73L59 86 85 57\" stroke=\"#498277\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"180\" y=\"181\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">默认只是建议，列表外的文字也可填写</text>",
+    "id": 101744,
+    "ch": 5,
+    "topics": [
+      "自由补充"
+    ]
+  },
+  {
+    "cn": "多行文本框",
+    "en": "Text Area",
+    "path": [
+      "网页表单",
+      "内容输入"
+    ],
+    "alias": "textarea元素 多行备注框 长文本输入",
+    "intent": "备注要能换行，输入框显示两行就只能写两行吗",
+    "desc": "textarea 提供多行纯文本编辑。rows 主要设置可见行数，用户的实际输入可以超过可见高度。字数限制要用单独的长度属性。",
+    "why": "分开说明初始高度、允许输入的长度和换行需求。想要紧凑的备注框可用少量可见行，长内容由滚动显示。",
+    "flow": [
+      "定可见行数",
+      "输入换行",
+      "核对完整内容"
+    ],
+    "names": [
+      "三行备注",
+      "填写意见"
+    ],
+    "plain": [
+      "框只有两行，我输入的第三行会被丢掉吗？",
+      "想让意见框一开始显示四行，最多写两百个普通汉字。"
+    ],
+    "p": "多行文本框的 rows 为 2，未限制输入长度。用户分行输入甲、乙、丙。请说明实际内容行数、默认可见行数和查看其他行的方法。",
+    "ex": "给 HTML 多行文本框设置初始可见行数 4、长度上限 200。分别写出所用属性，并说明输入五行短句是否一定超长。",
+    "results": [
+      "实际保留三行。控件可见高度约两行，需要滚动才能查看超出部分，第三行没有被截掉。",
+      "使用 rows=4 与 maxlength=200。行数与文本长度分开计算，五行短句也可能仍在长度限制内。"
+    ],
+    "key": [
+      "多行文本框",
+      "多行文本框"
+    ],
+    "label": "MDN · HTML · textarea",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/textarea",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"22\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">两行高的文本框，仍能输入第三行</text><rect x=\"31\" y=\"48\" width=\"136\" height=\"81\" fill=\"#ffffff\" rx=\"6\" stroke=\"#498277\" stroke-width=\"1.7\"/><rect x=\"151\" y=\"54\" width=\"8\" height=\"68\" fill=\"#b6d6df\" rx=\"3\" stroke=\"none\" stroke-width=\"1.5\"/><rect x=\"151\" y=\"81\" width=\"8\" height=\"41\" fill=\"#417394\" rx=\"3\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"89\" y=\"78\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">第二行</text><text x=\"89\" y=\"111\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">第三行</text><g transform=\"translate(175 89) rotate(0.0) scale(1)\"><path d=\"M0 0H28.0m-6 -4.199999999999999 6 4.199999999999999 -6 4.199999999999999\" stroke=\"#9a4428\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"213\" y=\"39\" width=\"114\" height=\"30\" fill=\"#ffffff\" rx=\"3\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"270\" y=\"59\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">第一行</text><rect x=\"213\" y=\"75\" width=\"114\" height=\"30\" fill=\"#ffffff\" rx=\"3\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"270\" y=\"95\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">第二行</text><rect x=\"213\" y=\"111\" width=\"114\" height=\"30\" fill=\"#ffffff\" rx=\"3\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"270\" y=\"131\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">第三行</text><text x=\"180\" y=\"179\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">可见高度 2 行，内容共 3 行</text>",
+    "id": 101745,
+    "ch": 5,
+    "topics": [
+      "多行编辑"
+    ]
+  },
+  {
+    "cn": "范围滑杆",
+    "en": "Range Slider",
+    "path": [
+      "网页表单",
+      "内容输入"
+    ],
+    "alias": "数值滑动条 range控件 范围滑块",
+    "intent": "想让音量每次变十格，怎么规定滑杆的范围和每步大小",
+    "desc": "用可拖动滑块在上下限之间选一个数。min 和 max 限定区间，step 控制有效数值间隔。适合按大致强弱调整的参数。",
+    "why": "先指定最小和最大值，再确定默认值与步长。若用户必须知道准确数字，可以同时给出当前读数，也可以补一个数字输入框。",
+    "flow": [
+      "设上下限",
+      "指定步长",
+      "核对当前值"
+    ],
+    "names": [
+      "音量步进",
+      "调整强度"
+    ],
+    "plain": [
+      "从 30 开始，按两次向右键变成多少？",
+      "强度从零到一百，每二十五一档，有几档？"
+    ],
+    "p": "水平方向从左到右递增的范围滑杆，最小值 0、最大值 100、步长 10，初始 30。每按一次向右键增加一步。给出两次按键后的读数。",
+    "ex": "为范围滑杆设置最小 0、最大 100、步长 25，默认 50。列出所有可选档位和总数，再说明从默认值到最大要几步。",
+    "results": [
+      "第一次变成 40，第二次变成 50。两次操作一共加了 20。",
+      "可选 0、25、50、75、100，共五档。从 50 向上两步到 100。"
+    ],
+    "key": [
+      "范围滑杆",
+      "范围滑杆"
+    ],
+    "label": "MDN · HTML · range",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/range",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"20\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">每步 10，向右移动两步</text><text x=\"48\" y=\"66\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">起点</text><path d=\"M94 62H324\" stroke=\"#98baae\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M94 62h69.0\" stroke=\"#498277\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M94 71v5\" stroke=\"#213e3b\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M117 71v5\" stroke=\"#213e3b\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M140 71v5\" stroke=\"#213e3b\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M163 71v5\" stroke=\"#213e3b\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M186 71v5\" stroke=\"#213e3b\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M209 71v5\" stroke=\"#213e3b\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M232 71v5\" stroke=\"#213e3b\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M255 71v5\" stroke=\"#213e3b\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M278 71v5\" stroke=\"#213e3b\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M301 71v5\" stroke=\"#213e3b\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M324 71v5\" stroke=\"#213e3b\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"163.0\" cy=\"62\" r=\"9\" fill=\"#9a4428\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"163.0\" y=\"46\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">30</text><text x=\"48\" y=\"130\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">终点</text><path d=\"M94 126H324\" stroke=\"#98baae\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M94 126h114.99999999999999\" stroke=\"#498277\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M94 135v5\" stroke=\"#213e3b\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M117 135v5\" stroke=\"#213e3b\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M140 135v5\" stroke=\"#213e3b\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M163 135v5\" stroke=\"#213e3b\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M186 135v5\" stroke=\"#213e3b\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M209 135v5\" stroke=\"#213e3b\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M232 135v5\" stroke=\"#213e3b\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M255 135v5\" stroke=\"#213e3b\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M278 135v5\" stroke=\"#213e3b\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M301 135v5\" stroke=\"#213e3b\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M324 135v5\" stroke=\"#213e3b\" stroke-width=\"1.3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"209.0\" cy=\"126\" r=\"9\" fill=\"#9a4428\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"209.0\" y=\"110\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">50</text><text x=\"180\" y=\"175\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">范围 0 到 100，滑块从 30 到 50</text>",
+    "id": 101746,
+    "ch": 5,
+    "topics": [
+      "连续调节"
+    ]
+  },
+  {
+    "cn": "数字输入框",
+    "en": "Number Input",
+    "path": [
+      "网页表单",
+      "内容输入"
+    ],
+    "alias": "数字步进框 number输入控件 数值输入栏",
+    "intent": "输入值没有超出上下限，为什么仍然不符合要求",
+    "desc": "用于编辑数值的 HTML 控件。除最大、最小值之外，还可以设置步长。给定最小值时，通常从这个基点按步长推算允许值。",
+    "why": "区分文本能否暂时录入和通过有效性检查。用两次检查复核数值，先看范围，再看它减去最小值后是不是步长的整数倍。",
+    "flow": [
+      "检查上下界",
+      "计算相对差",
+      "对照步长"
+    ],
+    "names": [
+      "偶数份数",
+      "奇数档"
+    ],
+    "plain": [
+      "两份起订，每次只能加两份，五份和六份哪个能过？",
+      "允许一、三、五、七这四个数，要设置什么？"
+    ],
+    "p": "数字输入框设置 min=2、max=10、step=2。分别判断 5 和 6 的有效性，说明为什么同在区间里却有不同结果。",
+    "ex": "为数字输入框选择最小值、最大值和固定步长，让有效值只包含 1、3、5、7。列出设置和 4 无效的原因。",
+    "results": [
+      "5 减 2 得 3，不是步长 2 的整数倍。6 减 2 得 4，满足步长。两者都在范围内，只有 6 有效。",
+      "用 min=1、max=7、step=2。从 1 增加偶数个单位只会得到奇数，4 不满足。"
+    ],
+    "key": [
+      "数字输入框",
+      "数字输入框"
+    ],
+    "label": "MDN · HTML · number",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/number",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"22\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">最小 2，最大 10，步长 2</text><path d=\"M40 92H320\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"40\" cy=\"92\" r=\"10\" fill=\"#498277\" stroke=\"#213e3b\" stroke-width=\"1\"/><text x=\"40\" y=\"123\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">2</text><circle cx=\"75\" cy=\"92\" r=\"4\" fill=\"#ffffff\" stroke=\"#213e3b\" stroke-width=\"1\"/><text x=\"75\" y=\"123\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">3</text><circle cx=\"110\" cy=\"92\" r=\"10\" fill=\"#498277\" stroke=\"#213e3b\" stroke-width=\"1\"/><text x=\"110\" y=\"123\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">4</text><circle cx=\"145\" cy=\"92\" r=\"4\" fill=\"#ffffff\" stroke=\"#213e3b\" stroke-width=\"1\"/><text x=\"145\" y=\"123\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">5</text><circle cx=\"180\" cy=\"92\" r=\"10\" fill=\"#498277\" stroke=\"#213e3b\" stroke-width=\"1\"/><text x=\"180\" y=\"123\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">6</text><circle cx=\"215\" cy=\"92\" r=\"4\" fill=\"#ffffff\" stroke=\"#213e3b\" stroke-width=\"1\"/><text x=\"215\" y=\"123\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">7</text><circle cx=\"250\" cy=\"92\" r=\"10\" fill=\"#498277\" stroke=\"#213e3b\" stroke-width=\"1\"/><text x=\"250\" y=\"123\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">8</text><circle cx=\"285\" cy=\"92\" r=\"4\" fill=\"#ffffff\" stroke=\"#213e3b\" stroke-width=\"1\"/><text x=\"285\" y=\"123\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">9</text><circle cx=\"320\" cy=\"92\" r=\"10\" fill=\"#498277\" stroke=\"#213e3b\" stroke-width=\"1\"/><text x=\"320\" y=\"123\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">10</text><g transform=\"translate(145 54) rotate(90.0) scale(1)\"><path d=\"M0 0H24.0m-6 -4.199999999999999 6 4.199999999999999 -6 4.199999999999999\" stroke=\"#9a4428\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"145\" y=\"46\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">5</text><g transform=\"translate(180 54) rotate(90.0) scale(1)\"><path d=\"M0 0H20.0m-6 -4.199999999999999 6 4.199999999999999 -6 4.199999999999999\" stroke=\"#498277\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"180\" y=\"46\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#498277\">6</text><text x=\"180\" y=\"171\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">5 在两档之间，6 正好落在允许值上</text>",
+    "id": 101747,
+    "ch": 5,
+    "topics": [
+      "数值校验"
+    ]
+  },
+  {
+    "cn": "日期输入框",
+    "en": "Date Input",
+    "path": [
+      "网页表单",
+      "内容输入"
+    ],
+    "alias": "日期控件 date输入框 日历输入",
+    "intent": "开放预约到五月五日，最后一天当天能不能选",
+    "desc": "用于录入年月日的表单控件。min 与 max 分别限定最早和最晚的有效日期，两个边界都允许选择。",
+    "why": "把日期上限写成完整的年月日。屏幕上显示的日期样式随语言和设备变化，控件的日期值仍按年、月、日组织，不能只依靠肉眼看到的排版判断。",
+    "flow": [
+      "设置日期范围",
+      "检查边界日",
+      "读取日期值"
+    ],
+    "names": [
+      "预约截止",
+      "月末切换"
+    ],
+    "plain": [
+      "五一到五号开放，五号和六号各能不能选？",
+      "屏幕上显示的是六月二日，取出来的值长什么样？"
+    ],
+    "p": "日期输入框 min 为 2026-05-01，max 为 2026-05-05，无额外限制。分别判断 5 月 5 日与 5 月 6 日的有效性。",
+    "ex": "HTML 日期输入框选中 2026 年 6 月 2 日，允许范围是 6 月 1 日至 6 月 30 日。写出标准 value 字符串并判断是否在范围内。",
+    "results": [
+      "5 日等于上限，属于有效日期。6 日超过上限，无效。",
+      "值为 2026-06-02，月和日各占两位。它落在允许的闭区间内。"
+    ],
+    "key": [
+      "日期输入框",
+      "日期输入框"
+    ],
+    "label": "MDN · HTML · date",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/date",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"22\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">日期区间包含开始日和结束日</text><rect x=\"30\" y=\"46\" width=\"300\" height=\"98\" fill=\"#ffffff\" rx=\"8\" stroke=\"#498277\" stroke-width=\"1.5\"/><text x=\"180\" y=\"70\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">2026 年 5 月</text><rect x=\"40\" y=\"83\" width=\"198\" height=\"42\" fill=\"#98baae\" rx=\"7\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"60\" y=\"110\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">1</text><text x=\"100\" y=\"110\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">2</text><text x=\"140\" y=\"110\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">3</text><text x=\"180\" y=\"110\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">4</text><text x=\"220\" y=\"110\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">5</text><text x=\"260\" y=\"110\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">6</text><text x=\"300\" y=\"110\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">7</text><circle cx=\"220\" cy=\"105\" r=\"15\" fill=\"none\" stroke=\"#498277\" stroke-width=\"2\"/><path d=\"M250 93L270 116M250 116L270 93\" stroke=\"#9a4428\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"180\" y=\"175\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">最晚可选 5 日，6 日超过上限</text>",
+    "id": 101748,
+    "ch": 5,
+    "topics": [
+      "日期边界"
+    ]
+  },
+  {
+    "cn": "表单控件分组",
+    "en": "Fieldset and Legend",
+    "path": [
+      "网页表单",
+      "标签与分组"
+    ],
+    "alias": "fieldset分组 legend标题 控件组标题",
+    "intent": "两组题排在一起，怎样让人分清每组选项回答的是什么",
+    "desc": "fieldset 将相关控件放进一个语义分组，legend 为这组控件提供共同标题。单项的标签仍然负责说明每个答案。",
+    "why": "将问题放进组标题，选项用各自的标签。若有两组单选，还要给不同问题不同的 name，让两题的选择相互独立。",
+    "flow": [
+      "划分问题",
+      "填写组标题",
+      "关联各选项"
+    ],
+    "names": [
+      "两题并列",
+      "同名答案"
+    ],
+    "plain": [
+      "上午、下午、线上、现场四个按钮应该怎么分组？",
+      "两道题都只有是与否，怎样不让读者混淆？"
+    ],
+    "p": "为报名表设计表单控件分组。上午、下午选一项，线上、现场选一项。给出两组 legend 与对应的选项，并建议独立的单选组名。",
+    "ex": "用表单控件分组安排“需要讲义吗”和“需要录音吗”。每组内的两个按钮都显示是、否。说明组标题与单项标签分别该写什么。",
+    "results": [
+      "第一组标题为参加场次，包含上午、下午，共用 slot。第二组标题为参加方式，包含线上、现场，共用 mode。",
+      "把两句完整问题分别设为各自 legend。四个按钮单项标签仍按是或否标记，所属组补足问题语境。"
+    ],
+    "key": [
+      "表单控件分组",
+      "表单控件分组"
+    ],
+    "label": "MDN · HTML · fieldset",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/fieldset",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"21\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">两道题各有一个标题和一组答案</text><rect x=\"19\" y=\"54\" width=\"149\" height=\"94\" fill=\"none\" rx=\"6\" stroke=\"#498277\" stroke-width=\"1.6\"/><rect x=\"33\" y=\"43\" width=\"78\" height=\"20\" fill=\"#ffffff\" rx=\"3\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"72\" y=\"58\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">参加场次</text><circle cx=\"49\" cy=\"83\" r=\"9\" fill=\"#ffffff\" stroke=\"#498277\" stroke-width=\"1.8\"/><circle cx=\"49\" cy=\"83\" r=\"5\" fill=\"#498277\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"98\" y=\"88\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">上午</text><circle cx=\"49\" cy=\"121\" r=\"9\" fill=\"#ffffff\" stroke=\"#498277\" stroke-width=\"1.8\"/><text x=\"98\" y=\"126\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">下午</text><rect x=\"192\" y=\"54\" width=\"149\" height=\"94\" fill=\"none\" rx=\"6\" stroke=\"#498277\" stroke-width=\"1.6\"/><rect x=\"206\" y=\"43\" width=\"78\" height=\"20\" fill=\"#ffffff\" rx=\"3\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"245\" y=\"58\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">参加方式</text><circle cx=\"222\" cy=\"83\" r=\"9\" fill=\"#ffffff\" stroke=\"#498277\" stroke-width=\"1.8\"/><circle cx=\"222\" cy=\"83\" r=\"5\" fill=\"#498277\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"271\" y=\"88\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">线上</text><circle cx=\"222\" cy=\"121\" r=\"9\" fill=\"#ffffff\" stroke=\"#498277\" stroke-width=\"1.8\"/><text x=\"271\" y=\"126\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">现场</text><text x=\"180\" y=\"179\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">各组的标题帮助读者分清问题</text>",
+    "id": 101749,
+    "ch": 5,
+    "topics": [
+      "题组结构"
+    ]
+  },
+  {
+    "cn": "显式标签关联",
+    "en": "Explicit Label Association",
+    "path": [
+      "网页表单",
+      "标签与分组"
+    ],
+    "alias": "label关联 for属性 控件文字标签",
+    "intent": "想让用户点“领取讲义”这几个字也能勾选旁边的方框",
+    "desc": "给控件唯一的 id，再把 label 的 for 设为相同的值，文字就成为对应控件的标签。许多控件可以通过点击这段文字激活。",
+    "why": "看起来贴得近不代表程序知道二者有关。先比较 for 与 id 的完整拼写，再实际点击文字，观察发生变化的是哪一个控件。",
+    "flow": [
+      "设置唯一编号",
+      "标签指向编号",
+      "点击文字核对"
+    ],
+    "names": [
+      "扩大点击区",
+      "纠正错位"
+    ],
+    "plain": [
+      "勾选框很小，点它边上的字能不能也勾上？",
+      "点击“录音”却勾到讲义，应该先查哪里？"
+    ],
+    "p": "用显式标签关联处理复选框，id 是 pdf，初始未勾选。写出“领取讲义”标签的 for 值，并说明单击一次这段文字会有什么变化。",
+    "ex": "讲义控件 id 为 pdf，录音控件 id 为 sound。两个文字标签的 for 都写成了 pdf。用显式标签关联解释问题，给出修正后各标签的 for 值。",
+    "results": [
+      "for 设为 pdf。点击文字会激活对应的复选框，使它从未选中变为选中。",
+      "两个标签都指向讲义。讲义的 for 保持 pdf，录音的 for 改成 sound，再分别点击核对。"
+    ],
+    "key": [
+      "显式标签关联",
+      "显式标签关联"
+    ],
+    "label": "MDN · HTML · label",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/label",
+    "reviewed": "2026-12-28",
+    "visual": "<text x=\"180\" y=\"21\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">点选文字也能切换它关联的方框</text><g transform=\"translate(21 38) rotate(0) scale(1)\"><rect x=\"3\" y=\"45\" width=\"18\" height=\"18\" fill=\"#ffffff\" rx=\"3\" stroke=\"#498277\" stroke-width=\"1.8\"/><rect x=\"29\" y=\"35\" width=\"101\" height=\"36\" fill=\"#ffffff\" rx=\"5\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"79\" y=\"58\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">领取讲义</text><path d=\"M70 62L74 96 84 85 95 83Z\" stroke=\"#213e3b\" stroke-width=\"1.8\" fill=\"#efaa6b\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(161 94) rotate(0.0) scale(1)\"><path d=\"M0 0H38.0m-6 -4.199999999999999 6 4.199999999999999 -6 4.199999999999999\" stroke=\"#9a4428\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(207 38) rotate(0) scale(1)\"><rect x=\"3\" y=\"45\" width=\"18\" height=\"18\" fill=\"#498277\" rx=\"3\" stroke=\"#498277\" stroke-width=\"1.8\"/><g transform=\"translate(12 54) rotate(0) scale(1)\"><path d=\"M-5 0L-1 4 6 -4\" stroke=\"#ffffff\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"80\" y=\"59\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#213e3b\">领取讲义</text></g><text x=\"180\" y=\"181\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#9a4428\">标签的 for 与输入框的 id 要相同</text>",
+    "id": 101750,
+    "ch": 5,
+    "topics": [
+      "文字关联"
+    ]
+  }
+]
