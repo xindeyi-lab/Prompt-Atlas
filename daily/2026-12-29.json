@@ -1,0 +1,2123 @@
+[
+  {
+    "cn": "从选区减去",
+    "en": "Subtract from Selection",
+    "path": [
+      "图像选区",
+      "组合选区"
+    ],
+    "alias": "减选 扣除选区 选区挖空",
+    "intent": "外框已经选好，只想把中间的小洞扣掉，怎样保留周围？",
+    "desc": "在 Photoshop 已有选区中减去新画区域与它重叠的部分，其他已选像素维持选中。",
+    "why": "先找出已有范围，再把不想保留的部分圈出。第二个框若有一半伸到外面，只有重合的那一半会被扣除。练习时先用边缘清晰且无羽化的像素矩形，容易核对格数。",
+    "flow": [
+      "圈出原范围",
+      "切换减选",
+      "检查缺口"
+    ],
+    "names": [
+      "矩形中间开孔",
+      "角落修边"
+    ],
+    "plain": [
+      "一块八乘六的像素区域，中间挖掉四格，周围还剩多少？",
+      "新框有 12 格，只有 5 格压在原来的 60 格上，减完会剩多少？"
+    ],
+    "p": "Photoshop 中已有一个 8 列、6 行的实心矩形选区。先切到“从选区减去”，再在正中央画一个完全位于原框内的 2×2 像素矩形，全程不羽化。请列式求剩余选中像素数，并说明中央四格是否仍被选中。",
+    "ex": "Photoshop 有 60 个像素的硬边选区。使用从选区减去，新框有 12 个像素，只有 5 个落在原选区内。求剩余选中数。",
+    "results": [
+      "8×6－2×2＝44 个像素。中央四格已从选区扣除，均不再选中。",
+      "原选区只减去重叠的 5 格，60−5＝55 个像素。新框内另外 7 格原本就在选区外。"
+    ],
+    "key": [
+      "从选区减去",
+      "从选区减去"
+    ],
+    "label": "Adobe Photoshop 桌面版帮助 · 从已有选区减去区域",
+    "url": "https://helpx.adobe.com/photoshop/desktop/make-selections/refine-modify-selections/adjust-a-selection-manually.html",
+    "reviewed": "2026-12-29",
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">8 列 × 6 行 · 在中心挖出 2 × 2</text><rect x=\"17\" y=\"48\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"17\" y=\"64\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"17\" y=\"80\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"17\" y=\"96\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"17\" y=\"112\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"17\" y=\"128\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"33\" y=\"48\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"33\" y=\"64\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"33\" y=\"80\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"33\" y=\"96\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"33\" y=\"112\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"33\" y=\"128\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"49\" y=\"48\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"49\" y=\"64\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"49\" y=\"80\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"49\" y=\"96\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"49\" y=\"112\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"49\" y=\"128\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"65\" y=\"48\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"65\" y=\"64\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"65\" y=\"80\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#e99a5a\"/><rect x=\"65\" y=\"96\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#e99a5a\"/><rect x=\"65\" y=\"112\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"65\" y=\"128\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"81\" y=\"48\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"81\" y=\"64\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"81\" y=\"80\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#e99a5a\"/><rect x=\"81\" y=\"96\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#e99a5a\"/><rect x=\"81\" y=\"112\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"81\" y=\"128\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"97\" y=\"48\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"97\" y=\"64\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"97\" y=\"80\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"97\" y=\"96\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"97\" y=\"112\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"97\" y=\"128\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"113\" y=\"48\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"113\" y=\"64\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"113\" y=\"80\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"113\" y=\"96\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"113\" y=\"112\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"113\" y=\"128\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"129\" y=\"48\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"129\" y=\"64\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"129\" y=\"80\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"129\" y=\"96\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"129\" y=\"112\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"129\" y=\"128\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><path d=\"M65 80h32v32h-32Z\" stroke=\"#c24c26\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><rect x=\"215\" y=\"48\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"215\" y=\"64\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"215\" y=\"80\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"215\" y=\"96\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"215\" y=\"112\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"215\" y=\"128\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"231\" y=\"48\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"231\" y=\"64\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"231\" y=\"80\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"231\" y=\"96\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"231\" y=\"112\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"231\" y=\"128\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"247\" y=\"48\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"247\" y=\"64\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"247\" y=\"80\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"247\" y=\"96\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"247\" y=\"112\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"247\" y=\"128\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"263\" y=\"48\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"263\" y=\"64\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"263\" y=\"80\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"263\" y=\"96\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"263\" y=\"112\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"263\" y=\"128\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"279\" y=\"48\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"279\" y=\"64\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"279\" y=\"80\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"279\" y=\"96\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"279\" y=\"112\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"279\" y=\"128\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"295\" y=\"48\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"295\" y=\"64\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"295\" y=\"80\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"295\" y=\"96\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"295\" y=\"112\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"295\" y=\"128\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"311\" y=\"48\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"311\" y=\"64\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"311\" y=\"80\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"311\" y=\"96\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"311\" y=\"112\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"311\" y=\"128\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"327\" y=\"48\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"327\" y=\"64\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"327\" y=\"80\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"327\" y=\"96\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"327\" y=\"112\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"327\" y=\"128\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><path d=\"M263 80h32v32h-32Z\" stroke=\"#c24c26\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><path d=\"M158 95L202 95\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(202 95) rotate(0.0)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"81\" y=\"173\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">实心 48 格</text><text x=\"279\" y=\"173\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">剩 44 格</text>",
+    "topics": [
+      "剔除与保留"
+    ]
+  },
+  {
+    "cn": "添加到选区",
+    "en": "Add to Selection",
+    "path": [
+      "图像选区",
+      "组合选区"
+    ],
+    "alias": "加选 选区相加 保留现有选区",
+    "intent": "第一块选完又发现漏了第二块，怎么圈第二块才不丢第一块？",
+    "desc": "以已有选区为基础，再纳入一个或多个区域。新旧范围重合的像素只记一次。",
+    "why": "先选第一块，再切到添加到选区，检查光标旁边的加号。新选的部分可以与原区域相连，也可以完全分开。用硬边矩形算面积时，前后两块总和要扣掉重复出现的交叠部分。",
+    "flow": [
+      "保留原区域",
+      "切换加选",
+      "扣重叠数"
+    ],
+    "names": [
+      "两块色片",
+      "两处独立装饰"
+    ],
+    "plain": [
+      "两个四列三行的框，第二个往右错两列、往下错一行，合在一起实际选了几格？",
+      "想给左上角和右下角的两颗星一起改色，中间别被选。"
+    ],
+    "p": "Photoshop 用添加到选区合并两个无羽化的 4×3 矩形，后一块向右移 2 列、向下移 1 行，交叠 2×2。计算总选中数。",
+    "ex": "Photoshop 已选中左上角星形，右下角还有另一颗不相连的星形。用添加到选区说明怎样一起选中并检查中间背景。",
+    "results": [
+      "两个区域各有 12 格，交叠 4 格只算一次。共 12＋12－4＝20 格。",
+      "切到添加到选区，沿第二颗星形再选一圈。两处保留独立边界，中间背景仍在选区外。"
+    ],
+    "key": [
+      "添加到选区",
+      "添加到选区"
+    ],
+    "label": "Adobe Photoshop 桌面版帮助 · 向现有选区添加区域",
+    "url": "https://helpx.adobe.com/photoshop/desktop/make-selections/refine-modify-selections/adjust-a-selection-manually.html",
+    "reviewed": "2026-12-29",
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">把两个矩形并起来 · 重叠只算一次</text><rect x=\"15\" y=\"44\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#307667\"/><rect x=\"15\" y=\"67\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#307667\"/><rect x=\"15\" y=\"90\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#307667\"/><rect x=\"15\" y=\"113\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"38\" y=\"44\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#307667\"/><rect x=\"38\" y=\"67\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#307667\"/><rect x=\"38\" y=\"90\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#307667\"/><rect x=\"38\" y=\"113\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"61\" y=\"44\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#307667\"/><rect x=\"61\" y=\"67\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#e99a5a\"/><rect x=\"61\" y=\"90\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#e99a5a\"/><rect x=\"61\" y=\"113\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#2675c5\"/><rect x=\"84\" y=\"44\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#307667\"/><rect x=\"84\" y=\"67\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#e99a5a\"/><rect x=\"84\" y=\"90\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#e99a5a\"/><rect x=\"84\" y=\"113\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#2675c5\"/><rect x=\"107\" y=\"44\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"107\" y=\"67\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#2675c5\"/><rect x=\"107\" y=\"90\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#2675c5\"/><rect x=\"107\" y=\"113\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#2675c5\"/><rect x=\"130\" y=\"44\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"130\" y=\"67\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#2675c5\"/><rect x=\"130\" y=\"90\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#2675c5\"/><rect x=\"130\" y=\"113\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#2675c5\"/><path d=\"M15 44h92v69h-92Z\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><path d=\"M61 67h92v69h-92Z\" stroke=\"#2675c5\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><rect x=\"205\" y=\"44\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#307667\"/><rect x=\"205\" y=\"67\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#307667\"/><rect x=\"205\" y=\"90\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#307667\"/><rect x=\"205\" y=\"113\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"228\" y=\"44\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#307667\"/><rect x=\"228\" y=\"67\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#307667\"/><rect x=\"228\" y=\"90\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#307667\"/><rect x=\"228\" y=\"113\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"251\" y=\"44\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#307667\"/><rect x=\"251\" y=\"67\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#307667\"/><rect x=\"251\" y=\"90\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#307667\"/><rect x=\"251\" y=\"113\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#307667\"/><rect x=\"274\" y=\"44\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#307667\"/><rect x=\"274\" y=\"67\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#307667\"/><rect x=\"274\" y=\"90\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#307667\"/><rect x=\"274\" y=\"113\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#307667\"/><rect x=\"297\" y=\"44\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"297\" y=\"67\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#307667\"/><rect x=\"297\" y=\"90\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#307667\"/><rect x=\"297\" y=\"113\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#307667\"/><rect x=\"320\" y=\"44\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"320\" y=\"67\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#307667\"/><rect x=\"320\" y=\"90\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#307667\"/><rect x=\"320\" y=\"113\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#307667\"/><path d=\"M162 92L196 92\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(196 92) rotate(0.0)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"83\" y=\"162\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#213e3b\">各 12 格 · 重叠 4 格</text><text x=\"274\" y=\"162\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#307667\">并入后 20 格</text>",
+    "topics": [
+      "扩大范围"
+    ]
+  },
+  {
+    "cn": "与选区交叉",
+    "en": "Intersect with Selection",
+    "path": [
+      "图像选区",
+      "组合选区"
+    ],
+    "alias": "选区求交 相交选区 仅选重叠",
+    "intent": "已经选好了竖带，想只保留和横带交会的那一小块。",
+    "desc": "把已有选区限制在新范围内，仅保留同时属于两个范围的像素。",
+    "why": "先圈出物体，再用另一个框限定要改的部位。只在其中一个框里的像素都会退出选区。动手前先看两个框叠在哪里，那里才是最后能改色的部分。",
+    "flow": [
+      "确定第一块",
+      "画第二范围",
+      "检查公共区"
+    ],
+    "names": [
+      "十字交会",
+      "局部改色"
+    ],
+    "plain": [
+      "竖带三格宽，横带两格高，只取它们都覆盖的位置。",
+      "杯子已经抠好了，只想调整杯身下半截，不碰到周围背景。"
+    ],
+    "p": "Photoshop 现有一条 3 列宽的竖向硬边选区，用与选区交叉画一条横跨全部竖带的 2 行高横带。求公共部分的宽、高和像素数。",
+    "ex": "Photoshop 中已选中整个杯子。切到“与选区交叉”，让矩形上边对齐杯子高度的一半，矩形覆盖杯子下半部并向左右延伸到背景。说明杯子上下两半与背景最终是否选中。",
+    "results": [
+      "保留中央 3 列、2 行，合计 3×2＝6 个像素。两条带的外伸部分都不再选中。",
+      "矩形与杯形只在杯子下半部重叠。杯子下半部被选中，上半部和矩形内的背景都在选区外。"
+    ],
+    "key": [
+      "与选区交叉",
+      "与选区交叉"
+    ],
+    "label": "Adobe Photoshop 桌面版帮助 · 保留两个选区的重叠部分",
+    "url": "https://helpx.adobe.com/photoshop/desktop/make-selections/refine-modify-selections/select-area-intersected-by-other-selections.html",
+    "reviewed": "2026-12-29",
+    "visual": "<text x=\"180\" y=\"19\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">只保留横带和竖带都覆盖的部分</text><rect x=\"17\" y=\"41\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"17\" y=\"60\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"17\" y=\"79\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#a6ccde\"/><rect x=\"17\" y=\"98\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#a6ccde\"/><rect x=\"17\" y=\"117\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"17\" y=\"136\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"36\" y=\"41\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"36\" y=\"60\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"36\" y=\"79\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#a6ccde\"/><rect x=\"36\" y=\"98\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#a6ccde\"/><rect x=\"36\" y=\"117\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"36\" y=\"136\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"55\" y=\"41\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#a8c5ba\"/><rect x=\"55\" y=\"60\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#a8c5ba\"/><rect x=\"55\" y=\"79\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#c24c26\"/><rect x=\"55\" y=\"98\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#c24c26\"/><rect x=\"55\" y=\"117\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#a8c5ba\"/><rect x=\"55\" y=\"136\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#a8c5ba\"/><rect x=\"74\" y=\"41\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#a8c5ba\"/><rect x=\"74\" y=\"60\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#a8c5ba\"/><rect x=\"74\" y=\"79\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#c24c26\"/><rect x=\"74\" y=\"98\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#c24c26\"/><rect x=\"74\" y=\"117\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#a8c5ba\"/><rect x=\"74\" y=\"136\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#a8c5ba\"/><rect x=\"93\" y=\"41\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#a8c5ba\"/><rect x=\"93\" y=\"60\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#a8c5ba\"/><rect x=\"93\" y=\"79\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#c24c26\"/><rect x=\"93\" y=\"98\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#c24c26\"/><rect x=\"93\" y=\"117\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#a8c5ba\"/><rect x=\"93\" y=\"136\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#a8c5ba\"/><rect x=\"112\" y=\"41\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"112\" y=\"60\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"112\" y=\"79\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#a6ccde\"/><rect x=\"112\" y=\"98\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#a6ccde\"/><rect x=\"112\" y=\"117\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"112\" y=\"136\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"131\" y=\"41\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"131\" y=\"60\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"131\" y=\"79\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#a6ccde\"/><rect x=\"131\" y=\"98\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#a6ccde\"/><rect x=\"131\" y=\"117\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"131\" y=\"136\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><path d=\"M55 41h57v114h-57Z\" stroke=\"#307667\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><path d=\"M17 79h133v38h-133Z\" stroke=\"#2675c5\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><rect x=\"211\" y=\"41\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"211\" y=\"60\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"211\" y=\"79\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"211\" y=\"98\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"211\" y=\"117\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"211\" y=\"136\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"230\" y=\"41\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"230\" y=\"60\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"230\" y=\"79\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"230\" y=\"98\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"230\" y=\"117\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"230\" y=\"136\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"249\" y=\"41\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"249\" y=\"60\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"249\" y=\"79\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#c24c26\"/><rect x=\"249\" y=\"98\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#c24c26\"/><rect x=\"249\" y=\"117\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"249\" y=\"136\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"268\" y=\"41\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"268\" y=\"60\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"268\" y=\"79\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#c24c26\"/><rect x=\"268\" y=\"98\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#c24c26\"/><rect x=\"268\" y=\"117\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"268\" y=\"136\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"287\" y=\"41\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"287\" y=\"60\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"287\" y=\"79\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#c24c26\"/><rect x=\"287\" y=\"98\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#c24c26\"/><rect x=\"287\" y=\"117\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"287\" y=\"136\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"306\" y=\"41\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"306\" y=\"60\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"306\" y=\"79\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"306\" y=\"98\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"306\" y=\"117\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"306\" y=\"136\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"325\" y=\"41\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"325\" y=\"60\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"325\" y=\"79\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"325\" y=\"98\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"325\" y=\"117\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"325\" y=\"136\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><path d=\"M159 99L198 99\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(198 99) rotate(0.0)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"84\" y=\"178\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">竖 3 列 × 横 2 行</text><text x=\"277\" y=\"178\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">保留中央 6 格</text>",
+    "topics": [
+      "剔除与保留"
+    ]
+  },
+  {
+    "cn": "反向选择",
+    "en": "Inverse Selection",
+    "path": [
+      "图像选区",
+      "组合选区"
+    ],
+    "alias": "选区反选 反向选区 反选",
+    "intent": "物体已经选出来了，怎样只改背景而不再重新描一次边？",
+    "desc": "在当前画布范围内互换原先选中和未选中的区域，常用于在主体与剩余背景之间切换。",
+    "why": "先看选区现在覆盖的是谁，再决定是否反选。对无羽化硬边，反选后的面积等于整幅画布减去已有范围。若原选区里有遗漏的小洞，反选后那些洞也会成为要编辑的位置。",
+    "flow": [
+      "确认画布",
+      "查当前区域",
+      "互换选择"
+    ],
+    "names": [
+      "背景填色",
+      "切回主体"
+    ],
+    "plain": [
+      "七列五行的图里只选了正中九格，换成背景还有多少？",
+      "我刚选了一整片背景，现在只想调整海报上的单个图标。"
+    ],
+    "p": "Photoshop 画布 7×5 像素，只有中央 3×3 的实心区域被选中。无羽化，执行反向选择后列出选中像素数和位置。",
+    "ex": "Photoshop 当前选区准确覆盖图标以外的全部背景。执行反向选择一次后调色，说明影响范围，再反选一次会怎样？",
+    "results": [
+      "画布 35 格减去中央 9 格，外围共 26 格被选中，中央全部取消选择。",
+      "第一次反选只留下图标，局部调色作用于它。再反选一次，选择范围恢复到背景。"
+    ],
+    "key": [
+      "反向选择",
+      "反向选择"
+    ],
+    "label": "Adobe Photoshop 桌面版帮助 · 反转图像选区",
+    "url": "https://helpx.adobe.com/photoshop/desktop/make-selections/refine-modify-selections/inverse-selection.html",
+    "reviewed": "2026-12-29",
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">画布 7 × 5 · 交换已选和未选</text><rect x=\"17\" y=\"47\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"17\" y=\"66\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"17\" y=\"85\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"17\" y=\"104\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"17\" y=\"123\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"36\" y=\"47\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"36\" y=\"66\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"36\" y=\"85\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"36\" y=\"104\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"36\" y=\"123\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"55\" y=\"47\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"55\" y=\"66\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"55\" y=\"85\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"55\" y=\"104\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"55\" y=\"123\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"74\" y=\"47\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"74\" y=\"66\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"74\" y=\"85\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"74\" y=\"104\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"74\" y=\"123\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"93\" y=\"47\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"93\" y=\"66\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"93\" y=\"85\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"93\" y=\"104\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"93\" y=\"123\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"112\" y=\"47\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"112\" y=\"66\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"112\" y=\"85\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"112\" y=\"104\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"112\" y=\"123\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"131\" y=\"47\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"131\" y=\"66\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"131\" y=\"85\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"131\" y=\"104\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"131\" y=\"123\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"211\" y=\"47\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"211\" y=\"66\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"211\" y=\"85\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"211\" y=\"104\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"211\" y=\"123\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"230\" y=\"47\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"230\" y=\"66\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"230\" y=\"85\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"230\" y=\"104\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"230\" y=\"123\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"249\" y=\"47\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"249\" y=\"66\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"249\" y=\"85\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"249\" y=\"104\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"249\" y=\"123\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"268\" y=\"47\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"268\" y=\"66\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"268\" y=\"85\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"268\" y=\"104\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"268\" y=\"123\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"287\" y=\"47\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"287\" y=\"66\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"287\" y=\"85\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"287\" y=\"104\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"287\" y=\"123\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"306\" y=\"47\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"306\" y=\"66\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"306\" y=\"85\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"306\" y=\"104\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"306\" y=\"123\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"325\" y=\"47\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"325\" y=\"66\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"325\" y=\"85\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"325\" y=\"104\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><rect x=\"325\" y=\"123\" width=\"18\" height=\"18\" rx=\"0\" fill=\"#307667\"/><path d=\"M157 96L201 96\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(201 96) rotate(0.0)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"83\" y=\"171\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">中央 3 × 3</text><text x=\"278\" y=\"171\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">外围 26 格</text>",
+    "topics": [
+      "剔除与保留"
+    ]
+  },
+  {
+    "cn": "移动选区边框",
+    "en": "Move Selection Border",
+    "path": [
+      "图像选区",
+      "范围调整"
+    ],
+    "alias": "平移选框 只移蚂蚁线 移动选择边界",
+    "intent": "想把同样大的框从左边挪到右边，图片内容要留在原位。",
+    "desc": "用选区工具移动选择边界，让同一形状圈住新的位置，原来的图像像素仍留在原处。",
+    "why": "先判断要改的是框的位置还是物体的位置。要复用边界，保持选区工具并选新选区模式，从已有选区内部开始拖动。移动完成后查看原物体有没有位移、空洞和重影。",
+    "flow": [
+      "保留选框",
+      "从内部拖动",
+      "查原图像素"
+    ],
+    "names": [
+      "同尺寸取样",
+      "重复检查细节"
+    ],
+    "plain": [
+      "左边圆形、右边方形，想用同一个框先后圈住它们。",
+      "框从横坐标 20 伸到 60。只往右挪 60 像素，框会落在哪儿，图案也会跟过去吗？"
+    ],
+    "p": "Photoshop 左侧橙圆和右侧绿方都需留在原位，现有选区框住橙圆。通过移动选区边框改为框住绿方。说明使用的工具及最后状态。",
+    "ex": "Photoshop 无羽化选框左边在 x＝20，右边在 x＝60。向右移动选区边框 60 像素，给出新边界和物体位置变化。",
+    "results": [
+      "用选区工具，在新选区模式下从已有框内拖向右方。边框移到绿方周围，橙圆和绿方都没有移动。",
+      "新左右边界为 x＝80、120，框宽仍为 40 像素。移动的是选择边界，图像内容保持原位。"
+    ],
+    "key": [
+      "移动选区边框",
+      "移动选区边框"
+    ],
+    "label": "Adobe Photoshop 桌面版帮助 · 移动已有选区的边界",
+    "url": "https://helpx.adobe.com/photoshop/desktop/make-selections/refine-modify-selections/move-selection-or-selection-border.html",
+    "reviewed": "2026-12-29",
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">只移动虚线边框 · 物体位置不变</text><rect x=\"13\" y=\"41\" width=\"146\" height=\"103\" rx=\"7\" fill=\"#213e3b\"/><rect x=\"16\" y=\"44\" width=\"140\" height=\"97\" rx=\"5\" fill=\"#fffef6\"/><circle cx=\"54\" cy=\"92\" r=\"19\" fill=\"#e99a5a\" stroke=\"none\" stroke-width=\"1\"/><rect x=\"102\" y=\"73\" width=\"39\" height=\"39\" rx=\"2\" fill=\"#307667\"/><path d=\"M27 65h54v54h-54Z\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"86\" y=\"170\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">先框住圆形</text><rect x=\"201\" y=\"41\" width=\"146\" height=\"103\" rx=\"7\" fill=\"#213e3b\"/><rect x=\"204\" y=\"44\" width=\"140\" height=\"97\" rx=\"5\" fill=\"#fffef6\"/><circle cx=\"242\" cy=\"92\" r=\"19\" fill=\"#e99a5a\" stroke=\"none\" stroke-width=\"1\"/><rect x=\"290\" y=\"73\" width=\"39\" height=\"39\" rx=\"2\" fill=\"#307667\"/><path d=\"M282 65h54v54h-54Z\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"274\" y=\"170\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">再框住方形</text><path d=\"M164 90L196 90\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(196 90) rotate(0.0)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+    "topics": [
+      "边界位置"
+    ]
+  },
+  {
+    "cn": "选区扩展与收缩",
+    "en": "Expand and Contract Selection",
+    "path": [
+      "图像选区",
+      "范围调整"
+    ],
+    "alias": "扩大选区 收缩选区 像素外扩",
+    "intent": "选框要向外放宽五个像素，是总宽多五个还是十个？",
+    "desc": "把现有选区的边缘按指定像素数向外扩大或向内收紧，适合补足遗漏或减少多余背景。",
+    "why": "看一条横穿选区中心的水平线。左右都有足够空间时，外扩 5 像素会在左右各增加 5 像素。已经贴到画布外沿的部分没有向外扩展的空间，计算时要先看左右两侧。",
+    "flow": [
+      "标原始边界",
+      "选方向与距离",
+      "算两侧变化"
+    ],
+    "names": [
+      "双侧余量",
+      "贴画布边缘"
+    ],
+    "plain": [
+      "原框四十像素宽，想知道扩五像素和收五像素后的宽度。",
+      "这个框宽 36 像素，左侧已经贴住图片边缘。往外扩 4 像素后会有多宽？"
+    ],
+    "p": "Photoshop 矩形选区宽 40 像素，高度和周围空间都足够。对同一原框分别执行选区扩展与收缩各 5 像素，比较中心横截面宽度。",
+    "ex": "Photoshop 矩形左边贴住画布，中心横向宽 36 像素，右边空间充足。依据选区扩展与收缩中的扩展规则，外扩 4 像素后中心宽多少？",
+    "results": [
+      "沿中心横线测量。扩展后宽 40＋5＋5＝50 像素，收缩后宽 40−5−5＝30 像素。",
+      "左边已经贴住画布，只有右边能往外走。中心横向宽度变为 36＋4＝40 像素。"
+    ],
+    "key": [
+      "选区扩展与收缩",
+      "选区扩展与收缩"
+    ],
+    "label": "Adobe Photoshop 桌面版帮助 · 按像素数扩大或缩小范围",
+    "url": "https://helpx.adobe.com/photoshop/desktop/make-selections/refine-modify-selections/expand-or-contract-selection.html",
+    "reviewed": "2026-12-29",
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">原宽 40 px · 两侧各调整 5 px</text><rect x=\"39\" y=\"51\" width=\"100\" height=\"79\" rx=\"1\" fill=\"#e7f1ea\"/><rect x=\"26.5\" y=\"38.5\" width=\"125\" height=\"104\" rx=\"5\" fill=\"#307667\"/><path d=\"M39 51h100v79h-100Z\" stroke=\"#fffef6\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><path d=\"M49 90L28 90\" stroke=\"#e99a5a\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(28 90) rotate(180.0)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#e99a5a\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M129 90L150 90\" stroke=\"#e99a5a\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(150 90) rotate(0.0)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#e99a5a\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"89\" y=\"171\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">扩展后 50 px</text><rect x=\"220\" y=\"51\" width=\"100\" height=\"79\" rx=\"1\" fill=\"#e7f1ea\"/><rect x=\"232.5\" y=\"63.5\" width=\"75\" height=\"54\" rx=\"5\" fill=\"#307667\"/><path d=\"M220 51h100v79h-100Z\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><path d=\"M210 90L233 90\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(233 90) rotate(0.0)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M330 90L307 90\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(307 90) rotate(180.0)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"270\" y=\"171\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">收缩后 30 px</text>",
+    "topics": [
+      "边界位置"
+    ]
+  },
+  {
+    "cn": "边界选区",
+    "en": "Selection Border",
+    "path": [
+      "图像选区",
+      "范围调整"
+    ],
+    "alias": "选取边界 选区边带 生成轮廓带",
+    "intent": "只想选中圆形周围一圈，中心和外围都不要。",
+    "desc": "用 Photoshop 的边界命令沿原选区轮廓建立有宽度的带状选区，向边线内外两边分配宽度。",
+    "why": "输入的是边带总宽。以一段远离画布边缘的轮廓为例，设 12 像素会在原边界内外各选 6 像素。检查中央是否已取消选择，再做局部填色，避免把整个圆都涂满。",
+    "flow": [
+      "设总宽度",
+      "各分一半",
+      "核对中空"
+    ],
+    "names": [
+      "徽章描边",
+      "相框修饰"
+    ],
+    "plain": [
+      "圆章边上要留十二像素宽的环，原线内外各占多少？",
+      "原线内外各想要四像素的装饰条，该输入几？"
+    ],
+    "p": "Photoshop 圆形选区足够大且远离画布边缘。创建总宽 12 像素的边界选区，说明原轮廓两侧各选多少、圆心是否选中。",
+    "ex": "在 Photoshop 里，宽大的矩形轮廓两侧都有足够空间。原边界内外各要 4 像素，求边界选区命令应填的总宽度。",
+    "results": [
+      "内外各 6 像素。环带围绕原轮廓展开，圆心不在这次选区中。",
+      "输入 8 像素。它会围绕原边界分配宽度，内外各得到约 4 像素。"
+    ],
+    "key": [
+      "边界选区",
+      "边界选区"
+    ],
+    "label": "Adobe Photoshop 桌面版帮助 · 沿原轮廓建立一定宽度的边带",
+    "url": "https://helpx.adobe.com/photoshop/desktop/make-selections/refine-modify-selections/create-selection-around-selection-border.html",
+    "reviewed": "2026-12-29",
+    "visual": "<text x=\"180\" y=\"19\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">边界宽 12 px · 原边线居中</text><circle cx=\"88\" cy=\"100\" r=\"62\" fill=\"#d2e5d6\" stroke=\"#213e3b\" stroke-width=\"1.6\"/><circle cx=\"88\" cy=\"100\" r=\"50\" fill=\"#fffef6\" stroke=\"#213e3b\" stroke-width=\"1.6\"/><circle cx=\"88\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#c24c26\" stroke-width=\"1.8\" stroke-dasharray=\"4 4\"/><path d=\"M138 100L187 56M150 100L331 56\" stroke=\"#a8c5ba\" stroke-width=\"1.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"187\" y=\"56\" width=\"144\" height=\"81\" rx=\"0\" fill=\"#d2e5d6\"/><path d=\"M187 56V137M331 56V137\" stroke=\"#307667\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M259 41V147\" stroke=\"#c24c26\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"224\" y=\"101\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">6 px</text><text x=\"296\" y=\"101\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">6 px</text><text x=\"223\" y=\"160\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">原线内</text><text x=\"296\" y=\"160\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">原线外</text><text x=\"88\" y=\"184\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">环形选区</text>",
+    "topics": [
+      "边界位置"
+    ]
+  },
+  {
+    "cn": "选区羽化",
+    "en": "Feather Selection",
+    "path": [
+      "图像选区",
+      "边缘处理"
+    ],
+    "alias": "羽化半径 柔边选区 模糊边缘",
+    "intent": "改亮照片的一小块后，四周像剪出来的，能不能过渡柔一点？",
+    "desc": "在选择边缘形成渐变过渡带，让局部调整从明显到不明显地逐渐融入周围。",
+    "why": "看最终合成或填色效果，单看虚线轮廓往往看不出过渡。想让局部光斑更自然，可比较无羽化和小半径羽化。半径过大时，小选区可能几乎没有完全选中的中心区域。",
+    "flow": [
+      "观察硬边",
+      "试羽化半径",
+      "检查合成"
+    ],
+    "names": [
+      "圆形色块",
+      "小选区消失"
+    ],
+    "plain": [
+      "同一个圆形填绿色，左边边界很硬，右边想自然散开。",
+      "修一个很小的圆点，增加羽化后提示没有像素超过一半被选中。"
+    ],
+    "p": "在 Photoshop 的白底上画两个一样大的圆形选区。左边保留硬边，右边先做选区羽化，再给两个圆填相同的绿色。该看哪里，才能分辨两种边缘？",
+    "ex": "Photoshop 在小选区设置很大的选区羽化半径，提示没有像素的选择程度超过 50%。若要保留处理中心，给出两种调整方向。",
+    "results": [
+      "未羽化的圆边界清楚。羽化后绿色沿边缘逐渐变浅，与白底融合。把视线放在圆周内外的过渡带比较。",
+      "先减小羽化半径。若必须保留宽过渡，再扩大原选区，让中心区域有足够空间保持较高选择程度。"
+    ],
+    "key": [
+      "选区羽化",
+      "选区羽化"
+    ],
+    "label": "Adobe Photoshop 桌面版帮助 · 设置羽化半径与小选区提示",
+    "url": "https://helpx.adobe.com/photoshop/desktop/make-selections/refine-modify-selections/define-feathered-edges.html",
+    "reviewed": "2026-12-29",
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">同一片绿色 · 比较边缘过渡</text><rect x=\"13\" y=\"37\" width=\"146\" height=\"115\" rx=\"7\" fill=\"#213e3b\"/><rect x=\"16\" y=\"40\" width=\"140\" height=\"109\" rx=\"5\" fill=\"#fffef6\"/><rect x=\"201\" y=\"37\" width=\"146\" height=\"115\" rx=\"7\" fill=\"#213e3b\"/><rect x=\"204\" y=\"40\" width=\"140\" height=\"109\" rx=\"5\" fill=\"#fffef6\"/><circle cx=\"86\" cy=\"94\" r=\"40\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"274\" cy=\"94\" r=\"53\" fill=\"#f1f7ef\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"274\" cy=\"94\" r=\"50\" fill=\"#e2eee5\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"274\" cy=\"94\" r=\"47\" fill=\"#d5e6dd\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"274\" cy=\"94\" r=\"44\" fill=\"#c2dacc\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"274\" cy=\"94\" r=\"41\" fill=\"#abcdbe\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"274\" cy=\"94\" r=\"38\" fill=\"#8db6a6\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"274\" cy=\"94\" r=\"35\" fill=\"#6d9f90\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"274\" cy=\"94\" r=\"32\" fill=\"#548d7e\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"274\" cy=\"94\" r=\"29\" fill=\"#418072\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"274\" cy=\"94\" r=\"26\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><text x=\"86\" y=\"177\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">未羽化 · 硬边</text><text x=\"274\" y=\"177\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">羽化 · 柔边</text>",
+    "topics": [
+      "软硬过渡"
+    ]
+  },
+  {
+    "cn": "选区消除锯齿",
+    "en": "Selection Anti-Aliasing",
+    "path": [
+      "图像选区",
+      "边缘处理"
+    ],
+    "alias": "选区抗锯齿 平滑斜线 像素边缘过渡",
+    "intent": "抠圆形图标时放大看到台阶，又不想让整圈变模糊。",
+    "desc": "通过边缘像素的颜色或覆盖程度过渡，减轻斜线与曲线在像素网格上的阶梯感。",
+    "why": "若只要减轻细小台阶，先启用消除锯齿再创建选区。需要一整圈宽而柔的模糊过渡时才考虑羽化。检查时既放大看边缘，又缩回最终显示尺寸确认轮廓清晰。",
+    "flow": [
+      "识别像素台阶",
+      "开启抗锯齿",
+      "重建选区"
+    ],
+    "names": [
+      "斜边图标",
+      "重选圆弧"
+    ],
+    "plain": [
+      "斜边想平滑一点，但周围不需要一大圈模糊。",
+      "椭圆框已经画完，这时才发现没开抗锯齿。"
+    ],
+    "p": "用 Photoshop 多边形套索勾图标斜边。比较选区消除锯齿与大半径羽化，若目标只是减轻单像素阶梯，选哪项，什么时候启用？",
+    "ex": "Photoshop 用椭圆选框做圆弧，选好后才发现需要选区消除锯齿。说明怎样重新制作才能让该选项生效。",
+    "results": [
+      "在勾选前开启消除锯齿，让边缘像素形成较窄的过渡。大半径羽化会引入更宽的柔边。",
+      "记下原选框位置和尺寸，在椭圆选框工具栏勾选消除锯齿，再重新建立选区。将结果放到对比背景上检查圆弧。"
+    ],
+    "key": [
+      "选区消除锯齿",
+      "选区消除锯齿"
+    ],
+    "label": "Adobe Photoshop 桌面版帮助 · 消除锯齿与羽化的区别",
+    "url": "https://helpx.adobe.com/photoshop/desktop/make-selections/refine-modify-selections/refine-and-soften-selection-edges.html",
+    "reviewed": "2026-12-29",
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">放大看斜边 · 过渡只在边缘像素</text><rect x=\"14\" y=\"38\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"14\" y=\"54\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"14\" y=\"70\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"14\" y=\"86\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"14\" y=\"102\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"14\" y=\"118\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"14\" y=\"134\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"30\" y=\"38\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"30\" y=\"54\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"30\" y=\"70\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"30\" y=\"86\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"30\" y=\"102\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"30\" y=\"118\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"30\" y=\"134\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"46\" y=\"38\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"46\" y=\"54\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"46\" y=\"70\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"46\" y=\"86\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"46\" y=\"102\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"46\" y=\"118\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"46\" y=\"134\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"62\" y=\"38\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"62\" y=\"54\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"62\" y=\"70\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"62\" y=\"86\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"62\" y=\"102\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"62\" y=\"118\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"62\" y=\"134\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"78\" y=\"38\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"78\" y=\"54\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"78\" y=\"70\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"78\" y=\"86\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"78\" y=\"102\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"78\" y=\"118\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"78\" y=\"134\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"94\" y=\"38\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"94\" y=\"54\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"94\" y=\"70\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"94\" y=\"86\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"94\" y=\"102\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"94\" y=\"118\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"94\" y=\"134\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"110\" y=\"38\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"110\" y=\"54\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"110\" y=\"70\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"110\" y=\"86\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"110\" y=\"102\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"110\" y=\"118\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"110\" y=\"134\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"126\" y=\"38\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"126\" y=\"54\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"126\" y=\"70\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"126\" y=\"86\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"126\" y=\"102\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"126\" y=\"118\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"126\" y=\"134\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"142\" y=\"38\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"142\" y=\"54\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"142\" y=\"70\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"142\" y=\"86\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"142\" y=\"102\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"142\" y=\"118\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"142\" y=\"134\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><text x=\"86\" y=\"176\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">硬阶梯</text><rect x=\"201\" y=\"38\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"201\" y=\"54\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"201\" y=\"70\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"201\" y=\"86\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"201\" y=\"102\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"201\" y=\"118\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"201\" y=\"134\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"217\" y=\"38\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"217\" y=\"54\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"217\" y=\"70\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"217\" y=\"86\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"217\" y=\"102\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"217\" y=\"118\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"217\" y=\"134\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#a8c5ba\"/><rect x=\"233\" y=\"38\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"233\" y=\"54\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"233\" y=\"70\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"233\" y=\"86\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"233\" y=\"102\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"233\" y=\"118\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#a8c5ba\"/><rect x=\"233\" y=\"134\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"249\" y=\"38\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"249\" y=\"54\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"249\" y=\"70\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"249\" y=\"86\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"249\" y=\"102\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#a8c5ba\"/><rect x=\"249\" y=\"118\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"249\" y=\"134\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"265\" y=\"38\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"265\" y=\"54\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"265\" y=\"70\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"265\" y=\"86\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#a8c5ba\"/><rect x=\"265\" y=\"102\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"265\" y=\"118\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"265\" y=\"134\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"281\" y=\"38\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"281\" y=\"54\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"281\" y=\"70\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#a8c5ba\"/><rect x=\"281\" y=\"86\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"281\" y=\"102\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"281\" y=\"118\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"281\" y=\"134\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"297\" y=\"38\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#fffef6\"/><rect x=\"297\" y=\"54\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#a8c5ba\"/><rect x=\"297\" y=\"70\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"297\" y=\"86\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"297\" y=\"102\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"297\" y=\"118\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"297\" y=\"134\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"313\" y=\"38\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#a8c5ba\"/><rect x=\"313\" y=\"54\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"313\" y=\"70\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"313\" y=\"86\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"313\" y=\"102\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"313\" y=\"118\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"313\" y=\"134\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"329\" y=\"38\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"329\" y=\"54\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"329\" y=\"70\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"329\" y=\"86\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"329\" y=\"102\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"329\" y=\"118\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><rect x=\"329\" y=\"134\" width=\"15\" height=\"15\" rx=\"0\" fill=\"#307667\"/><text x=\"273\" y=\"176\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">边缘过渡</text><path d=\"M163 93L194 93\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(194 93) rotate(0.0)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+    "topics": [
+      "软硬过渡"
+    ]
+  },
+  {
+    "cn": "平滑选区",
+    "en": "Smooth Selection",
+    "path": [
+      "图像选区",
+      "边缘处理"
+    ],
+    "alias": "平滑命令 选区杂点 取样半径",
+    "intent": "按颜色选完后，周围散落着几个小点，边缘还有细碎的缺口。",
+    "desc": "通过检查指定半径内的邻近像素，减轻选区中的零散斑点、毛刺和细小锯齿。",
+    "why": "平滑命令检查取样半径内的相邻像素。若周围被选中的像素不足一半，孤立的选点就会被去掉。半径过大也可能磨掉真实的尖角，所以先从小半径试起，放大检查细线和孔洞。",
+    "flow": [
+      "识别杂点",
+      "试小半径",
+      "看细节得失"
+    ],
+    "names": [
+      "色块轮廓",
+      "叶尖被磨掉"
+    ],
+    "plain": [
+      "背景选完有小洞，边缘还有零星小点，要先处理哪个设置？",
+      "背景上的小点少了，可叶子尖也被磨圆了。该把哪个数调小，改完看哪里？"
+    ],
+    "p": "Photoshop 颜色选区有离散小点、针孔和细小尖刺。希望主要轮廓保持清楚，使用平滑选区给出操作顺序和复核标准。",
+    "ex": "Photoshop 叶片选区执行平滑选区后，小杂点变少但尖叶也变钝。说明取样半径应往哪个方向重新试，并给出验收位置。",
+    "results": [
+      "从选择、修改、平滑进入，先试较小取样半径。比较碎点与针孔是否减少，主要轮廓和有意义的边角是否保留。",
+      "回到处理前的选区，减小取样半径。对照叶尖、叶柄和小缺口，优先保留真实轮廓，剩余碎点再局部减选。"
+    ],
+    "key": [
+      "平滑选区",
+      "平滑选区"
+    ],
+    "label": "Adobe Photoshop 桌面版帮助 · 平滑选区中的离散像素",
+    "url": "https://helpx.adobe.com/photoshop/desktop/make-selections/refine-modify-selections/clean-up-stray-pixels-in-color-based-selection.html",
+    "reviewed": "2026-12-29",
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">清理零星像素 · 修顺小缺口</text><rect x=\"13\" y=\"37\" width=\"146\" height=\"115\" rx=\"7\" fill=\"#213e3b\"/><rect x=\"16\" y=\"40\" width=\"140\" height=\"109\" rx=\"5\" fill=\"#fffef6\"/><path d=\"M38 126V73h15v-9h16v6h8V55h22v5h8v-7h6v6h14v15h9v17h-6v8h8v16h-15v9H84v-9h-9v11Z\" stroke=\"#307667\" stroke-width=\"1\" fill=\"#307667\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"32\" y=\"62\" width=\"6\" height=\"6\" rx=\"0\" fill=\"#307667\"/><rect x=\"61\" y=\"44\" width=\"5\" height=\"5\" rx=\"0\" fill=\"#307667\"/><rect x=\"141\" y=\"123\" width=\"6\" height=\"6\" rx=\"0\" fill=\"#307667\"/><rect x=\"87\" y=\"79\" width=\"6\" height=\"6\" rx=\"0\" fill=\"#fffef6\"/><text x=\"86\" y=\"177\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">碎点与小缺口</text><rect x=\"201\" y=\"37\" width=\"146\" height=\"115\" rx=\"7\" fill=\"#213e3b\"/><rect x=\"204\" y=\"40\" width=\"140\" height=\"109\" rx=\"5\" fill=\"#fffef6\"/><path d=\"M227 116Q227 72 242 68Q291 53 305 61Q326 69 322 110Q318 124 298 124H234Q227 124 227 116Z\" stroke=\"#307667\" stroke-width=\"1\" fill=\"#307667\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"274\" y=\"177\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">平滑目标示意</text><path d=\"M165 94L195 94\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(195 94) rotate(0.0)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+    "topics": [
+      "杂点清理"
+    ]
+  },
+  {
+    "cn": "重复值突出显示",
+    "en": "Highlight Duplicate Values",
+    "path": [
+      "表格条件格式",
+      "数值与文本筛选"
+    ],
+    "alias": "重复项着色 标记重号 条件格式重复值",
+    "intent": "登记表里有重复编号，能把第一次和后来出现的都标出来吗？",
+    "desc": "Excel 的重复值规则在指定区域内统计重复情况，出现多次的值连同第一次出现的位置都会着色。",
+    "why": "先框定判重范围。只查报名编号时不要把其他列的数字也放进去。重复值格式只做标记，不改动行序，也不自动删除记录。对照同组编号再看哪些需要合并或核实。",
+    "flow": [
+      "划定区域",
+      "找相同值",
+      "标记全组"
+    ],
+    "names": [
+      "登记编号",
+      "只查本周"
+    ],
+    "plain": [
+      "这五个编号里，有重复的那些格子能一起亮起来吗？",
+      "上周的记录里也有这个编号，本周自己只有一条，会被标出来吗？"
+    ],
+    "p": "Excel 的 A1 到 A5 依次为 12、19、12、25、19。整段启用重复值突出显示，出现至少两次的数字每次都标色。按行号递增列出所有着色单元格和保留原色的单元格。",
+    "ex": "A2 是上周的 31，本周 A3:A6 依次是 31、48、48、62。只对本周区域设置重复值突出显示，列出着色位置并说明 31 的结果。",
+    "results": [
+      "A1、A2、A3、A5 着色，A4 保留原色。12 和 19 都出现了两次，25 只出现一次。",
+      "本周只有 A4 和 A5 的 48 被标记。A3 的 31 在选区内只出现一次，A2 没有参与比较。"
+    ],
+    "key": [
+      "重复值突出显示",
+      "重复值突出显示"
+    ],
+    "label": "Microsoft Excel 支持 · 标记唯一值与重复值",
+    "url": "https://support.microsoft.com/en-us/excel/use-conditional-formatting-to-highlight-information-in-excel",
+    "reviewed": "2026-12-29",
+    "visual": "<text x=\"180\" y=\"19\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">一列五格 · 相同的值成对标记</text><text x=\"66\" y=\"50\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">A1</text><rect x=\"94\" y=\"32\" width=\"113\" height=\"26\" rx=\"1\" fill=\"#fcdfbc\"/><text x=\"150\" y=\"50\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">12</text><text x=\"66\" y=\"80\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">A2</text><rect x=\"94\" y=\"62\" width=\"113\" height=\"26\" rx=\"1\" fill=\"#fcdfbc\"/><text x=\"150\" y=\"80\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">19</text><text x=\"66\" y=\"110\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">A3</text><rect x=\"94\" y=\"92\" width=\"113\" height=\"26\" rx=\"1\" fill=\"#fcdfbc\"/><text x=\"150\" y=\"110\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">12</text><text x=\"66\" y=\"140\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">A4</text><rect x=\"94\" y=\"122\" width=\"113\" height=\"26\" rx=\"1\" fill=\"#fffef6\"/><text x=\"150\" y=\"140\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">25</text><text x=\"66\" y=\"170\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">A5</text><rect x=\"94\" y=\"152\" width=\"113\" height=\"26\" rx=\"1\" fill=\"#fcdfbc\"/><text x=\"150\" y=\"170\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">19</text><path d=\"M208 45H234V105H208\" stroke=\"#307667\" stroke-width=\"2.4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M208 75H260V165H208\" stroke=\"#2675c5\" stroke-width=\"2.4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"287\" y=\"44\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#307667\">12 × 2</text><text x=\"295\" y=\"81\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#2675c5\">19 × 2</text><text x=\"302\" y=\"139\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#213e3b\">只一次</text><path d=\"M269 135L212 135\" stroke=\"#213e3b\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(212 135) rotate(180.0)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#213e3b\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+    "topics": [
+      "识别异常",
+      "重复与阈值"
+    ]
+  },
+  {
+    "cn": "大于规则",
+    "en": "Greater Than Conditional Formatting",
+    "path": [
+      "表格条件格式",
+      "数值与文本筛选"
+    ],
+    "alias": "严格大于 超过阈值标色",
+    "intent": "超过五十的单元格都要亮起来，刚好五十的怎么办？",
+    "desc": "将每个数值与固定或引用的门槛比较，只在严格超过门槛时应用指定格式。",
+    "why": "先把“超过”和“至少”区分开。选大于规则时，与门槛相等的单元格保留原色。设好后用一个略小值、一个相等值和一个略大值试验，可发现用错比较条件的情况。",
+    "flow": [
+      "核对措辞",
+      "设比较值",
+      "测试边界"
+    ],
+    "names": [
+      "候场人数",
+      "门槛应含本数"
+    ],
+    "plain": [
+      "只提示超过五十的场次，刚好满五十的别标。",
+      "要标出至少二十份订单的店，为什么做了二十份的那家没亮？"
+    ],
+    "p": "五场人数为 48、49、50、51、52。Excel 条件格式使用大于规则，比较值为 50。列出标色数字和 50 的状态。",
+    "ex": "订单数 19、20、21，当前大于规则设 20。说明现有结果，并给出包含 20 的条件格式公式，首个数据在 A2。",
+    "results": [
+      "只有 51、52 标色，50 与门槛相等，保留原色。",
+      "当前只标 21。改用公式 =A2>=20 并应用到三格，20 和 21 都会标记。"
+    ],
+    "key": [
+      "大于规则",
+      "大于规则"
+    ],
+    "label": "Microsoft Excel 支持 · 突出显示超过阈值的单元格",
+    "url": "https://support.microsoft.com/en-us/excel/use-conditional-formatting-to-highlight-information-in-excel",
+    "reviewed": "2026-12-29",
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">规则为大于 50 · 临界值保留原色</text><path d=\"M37 139H328M180 49V151\" stroke=\"#213e3b\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M182 139H328\" stroke=\"#c24c26\" stroke-width=\"4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"21\" y=\"63\" width=\"50\" height=\"39\" rx=\"1\" fill=\"#fffef6\"/><text x=\"46\" y=\"88\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">48</text><path d=\"M46 130v18\" stroke=\"#213e3b\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"46\" cy=\"139\" r=\"5\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><rect x=\"88\" y=\"63\" width=\"50\" height=\"39\" rx=\"1\" fill=\"#fffef6\"/><text x=\"113\" y=\"88\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">49</text><path d=\"M113 130v18\" stroke=\"#213e3b\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"113\" cy=\"139\" r=\"5\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><rect x=\"155\" y=\"63\" width=\"50\" height=\"39\" rx=\"1\" fill=\"#fffef6\"/><text x=\"180\" y=\"88\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">50</text><path d=\"M180 130v18\" stroke=\"#213e3b\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"139\" r=\"5\" fill=\"#307667\" stroke=\"none\" stroke-width=\"1\"/><rect x=\"222\" y=\"63\" width=\"50\" height=\"39\" rx=\"1\" fill=\"#fcdfbc\"/><text x=\"247\" y=\"88\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">51</text><path d=\"M247 130v18\" stroke=\"#213e3b\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"247\" cy=\"139\" r=\"5\" fill=\"#c24c26\" stroke=\"none\" stroke-width=\"1\"/><rect x=\"289\" y=\"63\" width=\"50\" height=\"39\" rx=\"1\" fill=\"#fcdfbc\"/><text x=\"314\" y=\"88\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">52</text><path d=\"M314 130v18\" stroke=\"#213e3b\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"314\" cy=\"139\" r=\"5\" fill=\"#c24c26\" stroke=\"none\" stroke-width=\"1\"/><text x=\"180\" y=\"173\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">50　边界</text><text x=\"282\" y=\"50\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#c24c26\">着色</text>",
+    "topics": [
+      "识别异常",
+      "重复与阈值"
+    ]
+  },
+  {
+    "cn": "前若干项规则",
+    "en": "Top Items Rule",
+    "path": [
+      "表格条件格式",
+      "数值与文本筛选"
+    ],
+    "alias": "前十项 最高若干项 前N项",
+    "intent": "表格顺序不动，怎样把最大的两个数字同时标出来？",
+    "desc": "按选区中的数值高低寻找前若干项并套用格式，原表的行序保持不变。",
+    "why": "要按个数选，先在条件格式里选“前 10 项”，再把 10 改成 2。两项会使用同一种格式。数值变化后，颜色会跟着名次转移。若第 2 名并列，可能有多格一起着色。",
+    "flow": [
+      "选择数值列",
+      "定排名个数",
+      "核对边界"
+    ],
+    "names": [
+      "分馆借阅",
+      "销量更新"
+    ],
+    "plain": [
+      "五家分馆按名单排列，想保留原顺序并标出借阅量前两名。",
+      "原本的第二名被新数字超过后，条件格式会标谁？"
+    ],
+    "p": "Excel 甲乙丙丁戊借阅量依次为 18、35、22、40、28。用前若干项规则取最高两项，给出名次和原表中的位置。",
+    "ex": "Excel 前若干项规则取最高两个数。A1:A4 是 24、30、38、17，把 A4 改为 33。列出修改前后的着色位置。",
+    "results": [
+      "丁 40 排第一，在第 4 格。乙 35 排第二，在第 2 格。原表仍按甲到戊排列。",
+      "修改前是 A2、A3。修改后 38 与 33 位居前两名，标记转为 A3、A4。"
+    ],
+    "key": [
+      "前若干项规则",
+      "前若干项规则"
+    ],
+    "label": "Microsoft Excel 支持 · 突出显示最高或最低的项目",
+    "url": "https://support.microsoft.com/en-us/excel/use-conditional-formatting-to-highlight-information-in-excel",
+    "reviewed": "2026-12-29",
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">按数值挑前 2 项 · 不改变原有顺序</text><path d=\"M24 143h310\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"37.019999999999996\" y=\"108.80000000000001\" width=\"35.96\" height=\"34.199999999999996\" rx=\"2\" fill=\"#a8c5ba\"/><text x=\"55.0\" y=\"102.80000000000001\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">18</text><rect x=\"99.02\" y=\"76.5\" width=\"35.96\" height=\"66.5\" rx=\"2\" fill=\"#c24c26\"/><text x=\"117.0\" y=\"70.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">35</text><rect x=\"161.02\" y=\"101.2\" width=\"35.96\" height=\"41.8\" rx=\"2\" fill=\"#a8c5ba\"/><text x=\"179.0\" y=\"95.2\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">22</text><rect x=\"223.02\" y=\"67.0\" width=\"35.96\" height=\"76.0\" rx=\"2\" fill=\"#c24c26\"/><text x=\"241.0\" y=\"61.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">40</text><rect x=\"285.02\" y=\"89.80000000000001\" width=\"35.96\" height=\"53.199999999999996\" rx=\"2\" fill=\"#a8c5ba\"/><text x=\"303.0\" y=\"83.80000000000001\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">28</text><text x=\"55\" y=\"164\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">甲</text><text x=\"117\" y=\"164\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">乙</text><text x=\"179\" y=\"164\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">丙</text><text x=\"241\" y=\"164\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">丁</text><text x=\"303\" y=\"164\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">戊</text><text x=\"117\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#c24c26\">第 2</text><text x=\"241\" y=\"44\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#c24c26\">第 1</text>",
+    "topics": [
+      "识别异常",
+      "排名与均值"
+    ]
+  },
+  {
+    "cn": "高于平均值规则",
+    "en": "Above Average Rule",
+    "path": [
+      "表格条件格式",
+      "数值与文本筛选"
+    ],
+    "alias": "平均值以上 均值高亮",
+    "intent": "每天的数据会变，怎样让表格只标出比本组平均水平高的数字？",
+    "desc": "先以选中单元格的数值计算平均值，再标出严格高于这一均值的项目。",
+    "why": "比较门槛跟着选区里的数字变化。先排除不属于明细的合计行，算出总和再除以有效数值个数。恰好等于平均值的项目不属于高于平均值，别把两种条件混在一起。",
+    "flow": [
+      "确认明细",
+      "算平均值",
+      "做严格比较"
+    ],
+    "names": [
+      "每日到访",
+      "补录新一天"
+    ],
+    "plain": [
+      "这五天哪几天超过平均水平，刚好平均的那天算不算？",
+      "原来第二天被标记，后来补一条大数字，它还会亮吗？"
+    ],
+    "p": "五天来访量依次为 10、20、30、40、50。Excel 高于平均值规则只选这五格。算门槛并列出触发日期序号。",
+    "ex": "在 Excel 中对 4、6 设置高于平均值规则，再把该规则的范围扩大到包含新的 20。比较前后门槛和 6 的状态。",
+    "results": [
+      "总数 150，平均为 30。第 4 天的 40 和第 5 天的 50 触发，第 3 天的 30 不触发。",
+      "最初平均值为 5，6 会标记。加入 20 后平均变为 10，6 不再标记，只剩 20。"
+    ],
+    "key": [
+      "高于平均值规则",
+      "高于平均值规则"
+    ],
+    "label": "Microsoft Excel 支持 · 高于或低于平均值的值",
+    "url": "https://support.microsoft.com/en-us/excel/use-conditional-formatting-to-highlight-information-in-excel",
+    "reviewed": "2026-12-29",
+    "visual": "<text x=\"180\" y=\"19\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">与本组选区的平均值比较</text><path d=\"M24 151h310\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"37.019999999999996\" y=\"130.0\" width=\"35.96\" height=\"21.0\" rx=\"2\" fill=\"#a8c5ba\"/><text x=\"55.0\" y=\"124.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">10</text><rect x=\"99.02\" y=\"109.0\" width=\"35.96\" height=\"42.0\" rx=\"2\" fill=\"#a8c5ba\"/><text x=\"117.0\" y=\"103.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">20</text><rect x=\"161.02\" y=\"88.0\" width=\"35.96\" height=\"63.0\" rx=\"2\" fill=\"#a8c5ba\"/><text x=\"179.0\" y=\"82.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">30</text><rect x=\"223.02\" y=\"67.0\" width=\"35.96\" height=\"84.0\" rx=\"2\" fill=\"#307667\"/><text x=\"241.0\" y=\"61.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">40</text><rect x=\"285.02\" y=\"46.0\" width=\"35.96\" height=\"105.0\" rx=\"2\" fill=\"#307667\"/><text x=\"303.0\" y=\"40.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">50</text><path d=\"M20 88H338\" stroke=\"#c24c26\" stroke-width=\"2.1\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"66\" y=\"77\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#c24c26\">均值 30</text><text x=\"180\" y=\"179\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">高于均值的两格</text>",
+    "topics": [
+      "识别异常",
+      "排名与均值"
+    ]
+  },
+  {
+    "cn": "文本包含规则",
+    "en": "Text That Contains Rule",
+    "path": [
+      "表格条件格式",
+      "数值与文本筛选"
+    ],
+    "alias": "条件格式包含文字 文本片段标记",
+    "intent": "状态栏里的说法不统一，怎么把含有同一段关键词的都找出来？",
+    "desc": "检查单元格中是否含指定连续文字，只要片段匹配，就对整个单元格应用条件格式。",
+    "why": "关键词可以出现在任意位置。比如“未通过”也含有“通过”，筛选最终状态时应改用“等于”。图中下划线只用于说明匹配位置，底色才是整格标记的效果。",
+    "flow": [
+      "选择关键词",
+      "对照片段",
+      "排查误中"
+    ],
+    "names": [
+      "发货状态",
+      "通过与未通过"
+    ],
+    "plain": [
+      "有的状态多写了时间，有的后面还跟着备注，哪些含待发货？",
+      "只想突出通过，为什么未通过也一起被选中？"
+    ],
+    "p": "Excel A1:A4 是“待发货”“今天待发货”“已发货”“待发货复核”。使用文本包含规则，关键词为“待发货”。列出命中的单元格。",
+    "ex": "Excel 状态有“通过”“未通过”“复核”。文本包含规则选“通过”时标出哪些状态？怎样只保留完整的“通过”？",
+    "results": [
+      "A1、A2、A4 都包含连续的“待发货”，会整格着色。A3 没有“待”字，不命中。",
+      "通过、未通过都会命中。把条件改为单元格值等于“通过”，只标第一种状态。"
+    ],
+    "key": [
+      "文本包含规则",
+      "文本包含规则"
+    ],
+    "label": "Microsoft Excel 支持 · 按包含的文字突出显示",
+    "url": "https://support.microsoft.com/en-us/excel/use-conditional-formatting-to-highlight-information-in-excel",
+    "reviewed": "2026-12-29",
+    "visual": "<text x=\"180\" y=\"19\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">匹配连续文字 · 可出现在不同位置</text><rect x=\"69\" y=\"34\" width=\"217\" height=\"30\" rx=\"1\" fill=\"#fcdfbc\"/><text x=\"43\" y=\"55\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">A1</text><text x=\"102\" y=\"54\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#c24c26\">待</text><text x=\"133\" y=\"54\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#c24c26\">发</text><text x=\"164\" y=\"54\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#c24c26\">货</text><path d=\"M91 59h84\" stroke=\"#c24c26\" stroke-width=\"2.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M301 48l5 5 10 -11\" stroke=\"#307667\" stroke-width=\"3.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"69\" y=\"71\" width=\"217\" height=\"30\" rx=\"1\" fill=\"#fcdfbc\"/><text x=\"43\" y=\"92\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">A2</text><text x=\"102\" y=\"91\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#213e3b\">今</text><text x=\"133\" y=\"91\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#213e3b\">天</text><text x=\"164\" y=\"91\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#c24c26\">待</text><text x=\"195\" y=\"91\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#c24c26\">发</text><text x=\"226\" y=\"91\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#c24c26\">货</text><path d=\"M153 96h84\" stroke=\"#c24c26\" stroke-width=\"2.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M301 85l5 5 10 -11\" stroke=\"#307667\" stroke-width=\"3.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"69\" y=\"108\" width=\"217\" height=\"30\" rx=\"1\" fill=\"#fffef6\"/><text x=\"43\" y=\"129\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">A3</text><text x=\"102\" y=\"128\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#213e3b\">已</text><text x=\"133\" y=\"128\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#213e3b\">发</text><text x=\"164\" y=\"128\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#213e3b\">货</text><path d=\"M303 117l10 10m-10 0l10 -10\" stroke=\"#c24c26\" stroke-width=\"3.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"69\" y=\"145\" width=\"217\" height=\"30\" rx=\"1\" fill=\"#fcdfbc\"/><text x=\"43\" y=\"166\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">A4</text><text x=\"102\" y=\"165\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#c24c26\">待</text><text x=\"133\" y=\"165\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#c24c26\">发</text><text x=\"164\" y=\"165\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#c24c26\">货</text><text x=\"195\" y=\"165\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#213e3b\">复</text><text x=\"226\" y=\"165\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"600\" fill=\"#213e3b\">核</text><path d=\"M91 170h84\" stroke=\"#c24c26\" stroke-width=\"2.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M301 159l5 5 10 -11\" stroke=\"#307667\" stroke-width=\"3.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+    "topics": [
+      "识别异常",
+      "文本匹配"
+    ]
+  },
+  {
+    "cn": "单元格数据条",
+    "en": "Conditional Formatting Data Bars",
+    "path": [
+      "表格条件格式",
+      "可视标记"
+    ],
+    "alias": "条件格式数据条 单元格条形图",
+    "intent": "把表里每个人的完成度直接变成长度，还能保留数值吗？",
+    "desc": "在单元格里画一条随数值变化的横条，以统一的起止尺度直观比较各行大小。",
+    "why": "先分清表中存的是 20 这样的分值，还是以百分比格式显示的 0.2。要让满分代表整条，手工固定最小值和最大值。希望读者同时核对精确数值，就保留数据和色条一起显示。",
+    "flow": [
+      "确认实际数值",
+      "统一上下限",
+      "保留数值"
+    ],
+    "names": [
+      "任务进度",
+      "真实百分比"
+    ],
+    "plain": [
+      "三人分别做了两成、五成、八成，条形长度要能直接比较。",
+      "表里用 0.75 表示百分之七十五，条形却短得几乎看不到。"
+    ],
+    "p": "Excel 三格分别为 20%、50%、80%。单元格数据条的数值上下限固定为 0 和 1。比较三条长度，说明如何同时显示数值。",
+    "ex": "Excel 单元格实际值为 0.75，按百分比显示。单元格数据条数值范围设成了 0 到 100。若满条是 100%，应怎样修改？",
+    "results": [
+      "条长依次约占可用宽度的两成、五成和八成。关闭仅显示数据条，保留数值便于复核。",
+      "实际 100% 存储为 1。把数值上下限设为 0 和 1，0.75 就对应约四分之三的长度。"
+    ],
+    "key": [
+      "单元格数据条",
+      "单元格数据条"
+    ],
+    "label": "Microsoft Excel 支持 · 用数据条比较单元格",
+    "url": "https://support.microsoft.com/en-us/excel/use-conditional-formatting-to-highlight-information-in-excel",
+    "reviewed": "2026-12-29",
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">统一上下限 · 0% 到 100%</text><path d=\"M70 36V167M320 36V167\" stroke=\"#213e3b\" stroke-width=\"1.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"34\" y=\"65\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">甲</text><rect x=\"71\" y=\"46\" width=\"248\" height=\"28\" rx=\"1\" fill=\"#fffef6\"/><rect x=\"71\" y=\"46\" width=\"49.6\" height=\"28\" rx=\"1\" fill=\"#307667\"/><text x=\"289\" y=\"65\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">20%</text><text x=\"34\" y=\"108\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">乙</text><rect x=\"71\" y=\"89\" width=\"248\" height=\"28\" rx=\"1\" fill=\"#fffef6\"/><rect x=\"71\" y=\"89\" width=\"124.0\" height=\"28\" rx=\"1\" fill=\"#307667\"/><text x=\"289\" y=\"108\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">50%</text><text x=\"34\" y=\"151\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">丙</text><rect x=\"71\" y=\"132\" width=\"248\" height=\"28\" rx=\"1\" fill=\"#fffef6\"/><rect x=\"71\" y=\"132\" width=\"198.4\" height=\"28\" rx=\"1\" fill=\"#307667\"/><text x=\"289\" y=\"151\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">80%</text><text x=\"70\" y=\"183\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">0</text><text x=\"320\" y=\"183\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">100%</text>",
+    "topics": [
+      "长度与颜色"
+    ]
+  },
+  {
+    "cn": "三色色阶",
+    "en": "Three-Color Scale",
+    "path": [
+      "表格条件格式",
+      "可视标记"
+    ],
+    "alias": "三色刻度 条件格式色阶 三色热力图",
+    "intent": "表里想把五十分设成白色，比它小偏蓝，比它大偏橙。",
+    "desc": "为最小值、中间值和最大值分别指定颜色，其余数值在相邻颜色之间逐渐变化。",
+    "why": "先问中间颜色代表什么。若中间白色要始终表示 50，就把中间值类型设为数字并填 50。若改成百分位数，数据分布变化会改变中间值。用已知数值核查三个锚点。",
+    "flow": [
+      "给颜色定含义",
+      "固定三锚点",
+      "查中间值"
+    ],
+    "names": [
+      "排班负荷",
+      "正负偏差"
+    ],
+    "plain": [
+      "数值 0、25、50、75、100 要从蓝经过白渐变到橙，50 必须一直是白色。",
+      "偏差有正有负，希望没有偏差的格子总是白色。"
+    ],
+    "p": "Excel 三色色阶要求数值 0 对应蓝色、50 对应白色、100 对应橙色。三处类型选什么？25 和 75 分别落在哪段颜色？",
+    "ex": "偏差范围从负 20 到正 20。用三色色阶把负值画蓝、正值画橙、零值留白，写明三个数字锚点。",
+    "results": [
+      "三处都选数字，填 0、50、100。25 在蓝白之间，75 在白橙之间。中间色固定对应 50。",
+      "最低值 −20 设蓝色，中间值 0 设白色，最高值 20 设橙色。这样颜色直接表达偏差方向。"
+    ],
+    "key": [
+      "三色色阶",
+      "三色色阶"
+    ],
+    "label": "Microsoft Excel 支持 · 三色刻度与数值中点",
+    "url": "https://support.microsoft.com/en-us/excel/use-conditional-formatting-to-highlight-information-in-excel",
+    "reviewed": "2026-12-29",
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">数值锚点 · 低 0　中 50　高 100</text><rect x=\"30\" y=\"38\" width=\"58\" height=\"34\" rx=\"1\" fill=\"#81aac5\"/><text x=\"59.0\" y=\"60.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">0</text><rect x=\"90\" y=\"38\" width=\"58\" height=\"34\" rx=\"1\" fill=\"#bdced8\"/><text x=\"119.0\" y=\"60.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">25</text><rect x=\"150\" y=\"38\" width=\"58\" height=\"34\" rx=\"1\" fill=\"#fffef6\"/><text x=\"179.0\" y=\"60.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">50</text><rect x=\"210\" y=\"38\" width=\"58\" height=\"34\" rx=\"1\" fill=\"#edd1ad\"/><text x=\"239.0\" y=\"60.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">75</text><rect x=\"270\" y=\"38\" width=\"58\" height=\"34\" rx=\"1\" fill=\"#e8a15c\"/><text x=\"299.0\" y=\"60.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">100</text><rect x=\"30\" y=\"74\" width=\"58\" height=\"34\" rx=\"1\" fill=\"#fffef6\"/><text x=\"59.0\" y=\"96.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">50</text><rect x=\"90\" y=\"74\" width=\"58\" height=\"34\" rx=\"1\" fill=\"#edd1ad\"/><text x=\"119.0\" y=\"96.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">75</text><rect x=\"150\" y=\"74\" width=\"58\" height=\"34\" rx=\"1\" fill=\"#e8a15c\"/><text x=\"179.0\" y=\"96.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">100</text><rect x=\"210\" y=\"74\" width=\"58\" height=\"34\" rx=\"1\" fill=\"#81aac5\"/><text x=\"239.0\" y=\"96.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">0</text><rect x=\"270\" y=\"74\" width=\"58\" height=\"34\" rx=\"1\" fill=\"#bdced8\"/><text x=\"299.0\" y=\"96.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">25</text><rect x=\"30\" y=\"110\" width=\"58\" height=\"34\" rx=\"1\" fill=\"#e8a15c\"/><text x=\"59.0\" y=\"132.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">100</text><rect x=\"90\" y=\"110\" width=\"58\" height=\"34\" rx=\"1\" fill=\"#81aac5\"/><text x=\"119.0\" y=\"132.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">0</text><rect x=\"150\" y=\"110\" width=\"58\" height=\"34\" rx=\"1\" fill=\"#bdced8\"/><text x=\"179.0\" y=\"132.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">25</text><rect x=\"210\" y=\"110\" width=\"58\" height=\"34\" rx=\"1\" fill=\"#fffef6\"/><text x=\"239.0\" y=\"132.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">50</text><rect x=\"270\" y=\"110\" width=\"58\" height=\"34\" rx=\"1\" fill=\"#edd1ad\"/><text x=\"299.0\" y=\"132.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">75</text><path d=\"M60 153v-6M180 153v-6M300 153v-6\" stroke=\"#213e3b\" stroke-width=\"1.6\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"180\" y=\"177\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">白色落在 50 · 两端分别偏蓝与橙</text>",
+    "topics": [
+      "长度与颜色"
+    ]
+  },
+  {
+    "cn": "图标集阈值",
+    "en": "Icon Set Thresholds",
+    "path": [
+      "表格条件格式",
+      "可视标记"
+    ],
+    "alias": "条件格式图标集 三色箭头 图标边界",
+    "intent": "刚好六十分和刚好九十分时，箭头该指向哪边？",
+    "desc": "用一组有明确边界的数值范围为每格分配图标，比如低档向下、中档向右、高档向上。",
+    "why": "编辑图标规则时，先看门槛类型用的是数字还是百分比，再看条件是否包含等号。三档只需要两条边界。用落在边界上的样本校准，比只试高分和低分更容易发现错误。",
+    "flow": [
+      "选择数字类型",
+      "标清等号",
+      "测分界值"
+    ],
+    "names": [
+      "达标分档",
+      "固定件数档"
+    ],
+    "plain": [
+      "59、60、89、90、95 这五个分数，按 60 和 90 两条线分档，各配哪个方向的箭头？",
+      "库存够不够按件数分档，其他产品数量变化时门槛不能跟着动。"
+    ],
+    "p": "Excel 图标集阈值使用数字，至少 90 向上，至少 60 且不足 90 向右，其余向下。逐项匹配 59、60、89、90、95。",
+    "ex": "设置 Excel 图标集阈值，少于 10 件向下，10 至 29 件向右，30 件起向上。说明两条边界和类型。",
+    "results": [
+      "59 向下，60 和 89 向右，90 和 95 向上。两条阈值都包含等号。",
+      "选数字类型。高档设为大于等于 30，中档设为大于等于 10，余下不足 10 的进入低档。"
+    ],
+    "key": [
+      "图标集阈值",
+      "图标集阈值"
+    ],
+    "label": "Microsoft Excel 支持 · 图标集分类及阈值",
+    "url": "https://support.microsoft.com/en-us/excel/use-conditional-formatting-to-highlight-information-in-excel",
+    "reviewed": "2026-12-29",
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">三档图标 · 分界为 60 和 90</text><rect x=\"20\" y=\"44\" width=\"59\" height=\"92\" rx=\"1\" fill=\"#fffef6\"/><text x=\"50\" y=\"120\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"600\" fill=\"#213e3b\">59</text><path d=\"M50 58L50 89\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(50 89) rotate(90.0)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#c24c26\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"85\" y=\"44\" width=\"59\" height=\"92\" rx=\"1\" fill=\"#fffef6\"/><text x=\"115\" y=\"120\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"600\" fill=\"#213e3b\">60</text><path d=\"M99 74L131 74\" stroke=\"#864923\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(131 74) rotate(0.0)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#864923\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"150\" y=\"44\" width=\"59\" height=\"92\" rx=\"1\" fill=\"#fffef6\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"600\" fill=\"#213e3b\">89</text><path d=\"M164 74L196 74\" stroke=\"#864923\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(196 74) rotate(0.0)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#864923\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"215\" y=\"44\" width=\"59\" height=\"92\" rx=\"1\" fill=\"#fffef6\"/><text x=\"245\" y=\"120\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"600\" fill=\"#213e3b\">90</text><path d=\"M245 89L245 58\" stroke=\"#307667\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(245 58) rotate(-90.0)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#307667\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"280\" y=\"44\" width=\"59\" height=\"92\" rx=\"1\" fill=\"#fffef6\"/><text x=\"310\" y=\"120\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"600\" fill=\"#213e3b\">95</text><path d=\"M310 89L310 58\" stroke=\"#307667\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(310 58) rotate(-90.0)\"><path d=\"M-7 -4L0 0L-7 4\" stroke=\"#307667\" stroke-width=\"2.3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M82 37v109M212 37v109\" stroke=\"#213e3b\" stroke-width=\"1.4\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"48\" y=\"165\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">低</text><text x=\"147\" y=\"165\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">中</text><text x=\"275\" y=\"165\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">高</text>",
+    "topics": [
+      "分档图标"
+    ]
+  },
+  {
+    "cn": "公式条件格式",
+    "en": "Formula-Based Conditional Formatting",
+    "path": [
+      "表格条件格式",
+      "规则管理"
+    ],
+    "alias": "公式整行着色 公式判断条件 自定义格式公式",
+    "intent": "计划和实际各在一列，实际少了就把整行标出来。",
+    "desc": "编写返回真或假的条件公式，让一个单元格的颜色取决于同一行其他列的数值。",
+    "why": "先以应用区域左上格所在的行写第一条判断。若要让整行都查 B、C 两列，就锁住列字母，行号允许随行变化。最后在一行小于、一行等于和一行大于的样本上验证。",
+    "flow": [
+      "确定应用范围",
+      "锁列放行",
+      "试算三行"
+    ],
+    "names": [
+      "到场不足",
+      "单列控制整行"
+    ],
+    "plain": [
+      "要把实到人数少于计划的场次整行标出，刚好达标别标。",
+      "第 3 行到第 20 行，只要 D 列写着待审，怎么让同一行 A 到 D 四格都变色？"
+    ],
+    "p": "Excel 的 A2:C4 记录场次、实到人数和计划人数。早场 8 人到场、计划 10 人，午场 12 人到场、计划 12 人，晚场 15 人到场、计划 13 人。请给出实到少于计划时整行变色的公式条件格式，列出适用范围、公式和实际着色的单元格。",
+    "ex": "Excel 的 A3:D20 要按同一行 D 列是否等于“待审”决定颜色。写公式条件格式，并解释为何 D 前有美元符号。",
+    "results": [
+      "应用到 A2:C4，公式为 =$B2<$C2。只有早场的 8 小于 10，所以 A2、B2、C2 同时着色。午场刚好达标，晚场超过计划。",
+      "公式为 =$D3=\"待审\"。锁住 D 列，让整行都读取状态，行号跟随每一行变化。"
+    ],
+    "key": [
+      "公式条件格式",
+      "公式条件格式"
+    ],
+    "label": "Microsoft Excel 支持 · 以返回真假的公式决定格式",
+    "url": "https://support.microsoft.com/en-us/excel/use-conditional-formatting-to-highlight-information-in-excel",
+    "reviewed": "2026-12-29",
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">实到少于计划 · 整行提示</text><text x=\"26\" y=\"61\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#213e3b\">1</text><rect x=\"44\" y=\"41\" width=\"83\" height=\"32\" rx=\"1\" fill=\"#307667\"/><text x=\"85.5\" y=\"62.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#fffef6\">场次</text><rect x=\"129\" y=\"41\" width=\"83\" height=\"32\" rx=\"1\" fill=\"#307667\"/><text x=\"170.5\" y=\"62.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#fffef6\">实到 B</text><rect x=\"214\" y=\"41\" width=\"83\" height=\"32\" rx=\"1\" fill=\"#307667\"/><text x=\"255.5\" y=\"62.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#fffef6\">计划 C</text><text x=\"26\" y=\"95\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#213e3b\">2</text><rect x=\"44\" y=\"75\" width=\"83\" height=\"32\" rx=\"1\" fill=\"#fcdfbc\"/><text x=\"85.5\" y=\"96.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">早场</text><rect x=\"129\" y=\"75\" width=\"83\" height=\"32\" rx=\"1\" fill=\"#fcdfbc\"/><text x=\"170.5\" y=\"96.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">8</text><rect x=\"214\" y=\"75\" width=\"83\" height=\"32\" rx=\"1\" fill=\"#fcdfbc\"/><text x=\"255.5\" y=\"96.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">10</text><rect x=\"140\" y=\"97\" width=\"32\" height=\"5\" rx=\"1\" fill=\"#307667\"/><rect x=\"225\" y=\"97\" width=\"40\" height=\"5\" rx=\"1\" fill=\"#e99a5a\"/><text x=\"318\" y=\"96\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"600\" fill=\"#c24c26\">＜</text><text x=\"26\" y=\"129\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#213e3b\">3</text><rect x=\"44\" y=\"109\" width=\"83\" height=\"32\" rx=\"1\" fill=\"#fffef6\"/><text x=\"85.5\" y=\"130.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">午场</text><rect x=\"129\" y=\"109\" width=\"83\" height=\"32\" rx=\"1\" fill=\"#fffef6\"/><text x=\"170.5\" y=\"130.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">12</text><rect x=\"214\" y=\"109\" width=\"83\" height=\"32\" rx=\"1\" fill=\"#fffef6\"/><text x=\"255.5\" y=\"130.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">12</text><rect x=\"140\" y=\"131\" width=\"48\" height=\"5\" rx=\"1\" fill=\"#307667\"/><rect x=\"225\" y=\"131\" width=\"48\" height=\"5\" rx=\"1\" fill=\"#e99a5a\"/><text x=\"318\" y=\"130\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"600\" fill=\"#213e3b\">＝</text><text x=\"26\" y=\"163\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#213e3b\">4</text><rect x=\"44\" y=\"143\" width=\"83\" height=\"32\" rx=\"1\" fill=\"#fffef6\"/><text x=\"85.5\" y=\"164.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">晚场</text><rect x=\"129\" y=\"143\" width=\"83\" height=\"32\" rx=\"1\" fill=\"#fffef6\"/><text x=\"170.5\" y=\"164.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">15</text><rect x=\"214\" y=\"143\" width=\"83\" height=\"32\" rx=\"1\" fill=\"#fffef6\"/><text x=\"255.5\" y=\"164.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">13</text><rect x=\"140\" y=\"165\" width=\"60\" height=\"5\" rx=\"1\" fill=\"#307667\"/><rect x=\"225\" y=\"165\" width=\"52\" height=\"5\" rx=\"1\" fill=\"#e99a5a\"/><text x=\"318\" y=\"164\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"600\" fill=\"#213e3b\">＞</text><path d=\"M46 75h250v31H46Z\" stroke=\"#c24c26\" stroke-width=\"1.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+    "topics": [
+      "跨列判断"
+    ]
+  },
+  {
+    "cn": "条件格式优先级",
+    "en": "Conditional Formatting Rule Precedence",
+    "path": [
+      "表格条件格式",
+      "规则管理"
+    ],
+    "alias": "规则次序 格式冲突处理 规则优先顺序",
+    "intent": "九十五分明明满足两个条件，为什么只显示一种底色？",
+    "desc": "同一单元格的多条规则都成立且设置互相冲突时，规则列表中较高的一条优先。",
+    "why": "先检查规则的适用范围有没有重叠，再看它们是不是在改同一个属性。两条填充色会冲突，填充色与字体加粗一般可以共存。比较先后时还要确认没有提前停止后续判断。",
+    "flow": [
+      "查适用范围",
+      "看冲突属性",
+      "核对顺序"
+    ],
+    "names": [
+      "分数着色",
+      "两种提示并存"
+    ],
+    "plain": [
+      "55、75、95 三个分数，橙色和绿色两条规则换个顺序，谁的底色会变？",
+      "既想给高分填蓝底，也想给满分加粗，非得二选一吗？"
+    ],
+    "p": "Excel 里有 55、75、95 三个分数。至少 90 分填橙，至少 60 分填绿，未勾选“为真则停止”。按条件格式优先级，对比两条规则交换顺序前后三格的底色，解释哪一格会变化。",
+    "ex": "Excel 单元格为 100，规则一为至少 90 填蓝色，规则二为等于 100 加粗。不启用为真则停止。用条件格式优先级解释最终显示。",
+    "results": [
+      "橙色在上时，三格依次为原色、绿、橙。绿色在上时，三格依次为原色、绿、绿。只有 95 分同时满足两个条件，底色由排在上面的规则决定。",
+      "同时显示蓝色底和粗体字。两条规则都为真，改动的是不同属性，可以同时生效。"
+    ],
+    "key": [
+      "条件格式优先级",
+      "条件格式优先级"
+    ],
+    "label": "Microsoft Excel 支持 · 规则顺序与格式冲突",
+    "url": "https://support.microsoft.com/en-us/excel/use-conditional-formatting-to-highlight-information-in-excel",
+    "reviewed": "2026-12-29",
+    "visual": "<text x=\"180\" y=\"20\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\">同一组分数，两条填充规则调换顺序</text><text x=\"89\" y=\"45\" fill=\"#bd4e29\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\">橙色规则在上</text><text x=\"31\" y=\"66\" fill=\"#bd4e29\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\">≥90</text><rect x=\"55\" y=\"55\" width=\"105\" height=\"13\" rx=\"2\" fill=\"#fffdf8\"/><rect x=\"135\" y=\"55\" width=\"25\" height=\"13\" rx=\"2\" fill=\"#bd4e29\"/><text x=\"31\" y=\"89\" fill=\"#236c5e\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\">≥60</text><rect x=\"55\" y=\"78\" width=\"105\" height=\"13\" rx=\"2\" fill=\"#fffdf8\"/><rect x=\"75\" y=\"78\" width=\"85\" height=\"13\" rx=\"2\" fill=\"#236c5e\"/><path d=\"M65 52V116\" stroke=\"#213e3b\" fill=\"none\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"2 4\"/><rect x=\"46\" y=\"117\" width=\"38\" height=\"32\" rx=\"2\" fill=\"#fffdf8\"/><text x=\"65\" y=\"139\" fill=\"#213e3b\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\">55</text><path d=\"M105 52V116\" stroke=\"#213e3b\" fill=\"none\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"2 4\"/><rect x=\"86\" y=\"117\" width=\"38\" height=\"32\" rx=\"2\" fill=\"#236c5e\"/><text x=\"105\" y=\"139\" fill=\"#fffdf8\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\">75</text><path d=\"M145 52V116\" stroke=\"#213e3b\" fill=\"none\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"2 4\"/><rect x=\"126\" y=\"117\" width=\"38\" height=\"32\" rx=\"2\" fill=\"#bd4e29\"/><text x=\"145\" y=\"139\" fill=\"#fffdf8\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\">95</text><text x=\"89\" y=\"173\" fill=\"#bd4e29\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\">95 分填橙色</text><text x=\"269\" y=\"45\" fill=\"#236c5e\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\">绿色规则在上</text><text x=\"211\" y=\"66\" fill=\"#236c5e\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\">≥60</text><rect x=\"235\" y=\"55\" width=\"105\" height=\"13\" rx=\"2\" fill=\"#fffdf8\"/><rect x=\"255\" y=\"55\" width=\"85\" height=\"13\" rx=\"2\" fill=\"#236c5e\"/><text x=\"211\" y=\"89\" fill=\"#bd4e29\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\">≥90</text><rect x=\"235\" y=\"78\" width=\"105\" height=\"13\" rx=\"2\" fill=\"#fffdf8\"/><rect x=\"315\" y=\"78\" width=\"25\" height=\"13\" rx=\"2\" fill=\"#bd4e29\"/><path d=\"M245 52V116\" stroke=\"#213e3b\" fill=\"none\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"2 4\"/><rect x=\"226\" y=\"117\" width=\"38\" height=\"32\" rx=\"2\" fill=\"#fffdf8\"/><text x=\"245\" y=\"139\" fill=\"#213e3b\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\">55</text><path d=\"M285 52V116\" stroke=\"#213e3b\" fill=\"none\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"2 4\"/><rect x=\"266\" y=\"117\" width=\"38\" height=\"32\" rx=\"2\" fill=\"#236c5e\"/><text x=\"285\" y=\"139\" fill=\"#fffdf8\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\">75</text><path d=\"M325 52V116\" stroke=\"#213e3b\" fill=\"none\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"2 4\"/><rect x=\"306\" y=\"117\" width=\"38\" height=\"32\" rx=\"2\" fill=\"#236c5e\"/><text x=\"325\" y=\"139\" fill=\"#fffdf8\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\">95</text><text x=\"269\" y=\"173\" fill=\"#236c5e\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\">95 分填绿色</text>",
+    "topics": [
+      "规则冲突"
+    ]
+  },
+  {
+    "cn": "红外线",
+    "en": "Infrared Radiation",
+    "path": [
+      "电磁波谱",
+      "波段辨认"
+    ],
+    "alias": "红外辐射 红外波段",
+    "label": "OpenStax · Astronomy 2e · 5.2 The Electromagnetic Spectrum",
+    "url": "https://openstax.org/books/astronomy-2e/pages/5-2-the-electromagnetic-spectrum",
+    "reviewed": "2026-12-29",
+    "flow": [
+      "统一长度单位",
+      "定位红光端",
+      "查通道标签"
+    ],
+    "desc": "红外线位于可见红光的长波一侧，常用于记录尘埃和较冷天体发出的辐射。",
+    "why": "先把微米换成纳米，每微米对应一千纳米。再把波长与可见光的大致范围比较。图上显示出来的颜色由制图者指定，能判断波段的是通道说明里的实际波长。",
+    "names": [
+      "选红外通道",
+      "检查图像配色"
+    ],
+    "plain": [
+      "甲图写 550 纳米，乙图写 10 微米，哪一张才是红外观测？",
+      "一幅 5 微米的天文图显示成蓝色，能把它写成蓝光照片吗？"
+    ],
+    "p": "给天文图片选一张红外线观测图。甲通道中心波长 550 nm，乙通道中心波长 10 μm。请把两者统一为纳米，分别标出所处波段，再指出哪一个通道能记录可见红光长波端之外的红外线。",
+    "ex": "通道说明给出 5 μm，发布图把信号映射为蓝色。请根据红外线波段位置判断数据类型，并给出准确图注。",
+    "results": [
+      "甲为 550 nm，属于可见光。乙为 10 × 1000 = 10 000 nm，位于可见红光的长波端之外，属于红外线。选乙。",
+      "5 μm 等于 5000 nm，属于红外线。图注可写“5 微米红外观测，蓝色表示该通道的信号”，不能用显示色判断原始波长。"
+    ],
+    "intent": "一张天文图写微米，另一张写纳米，怎么认出哪张拍的是红外？",
+    "key": [
+      "红外线",
+      "红外线"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">统一波长单位，再看是否越过红光端</text><rect x=\"26.0\" y=\"81\" width=\"14.35\" height=\"32\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#7352ab\"/><rect x=\"40.0\" y=\"81\" width=\"14.35\" height=\"32\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#495cd4\"/><rect x=\"54.0\" y=\"81\" width=\"14.35\" height=\"32\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#3989d6\"/><rect x=\"68.0\" y=\"81\" width=\"14.35\" height=\"32\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#33b9c4\"/><rect x=\"82.0\" y=\"81\" width=\"14.35\" height=\"32\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#4abc6a\"/><rect x=\"96.0\" y=\"81\" width=\"14.35\" height=\"32\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#a5c840\"/><rect x=\"110.0\" y=\"81\" width=\"14.35\" height=\"32\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#e5c639\"/><rect x=\"124.0\" y=\"81\" width=\"14.35\" height=\"32\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#ef8c49\"/><rect x=\"138.0\" y=\"81\" width=\"14.35\" height=\"32\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#de583e\"/><rect x=\"152\" y=\"81\" width=\"181\" height=\"32\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#b57058\"/><path d=\"M184 79L177 114M195 79L188 114\" fill=\"none\" stroke=\"#fffdf8\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M25 135H334m-7 -5l7 5l-7 5\" fill=\"none\" stroke=\"#213e3b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"89\" y=\"48\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">甲 550 nm</text><path d=\"M89 55V75l-4 -6m4 6l4 -6\" fill=\"none\" stroke=\"#213e3b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"272\" y=\"48\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">乙 10 000 nm</text><path d=\"M272 55V75l-4 -6m4 6l4 -6\" fill=\"none\" stroke=\"#213e3b\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"88\" y=\"103\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">可见光</text><text x=\"268\" y=\"103\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#fffdf8\">红外线</text><text x=\"181\" y=\"161\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">波长增大 · 断轴示意</text>",
+    "topics": [
+      "光谱位置",
+      "可见光邻域"
+    ]
+  },
+  {
+    "cn": "可见光",
+    "en": "Visible Light",
+    "path": [
+      "电磁波谱",
+      "波段辨认"
+    ],
+    "alias": "可见波段 可见辐射",
+    "label": "OpenStax · Astronomy 2e · 5.2 The Electromagnetic Spectrum",
+    "url": "https://openstax.org/books/astronomy-2e/pages/5-2-the-electromagnetic-spectrum",
+    "reviewed": "2026-12-29",
+    "flow": [
+      "辨认横轴",
+      "标紫蓝端",
+      "标红光端"
+    ],
+    "desc": "可见光是人眼通常能够感知的电磁波段，常用约四百至七百纳米作概略范围。",
+    "why": "先看横轴是波长还是频率。若波长向右增大，紫蓝光排在左侧，红光排在右侧。实际可见边界随观察条件和个体而变，示意图可标近似范围。",
+    "names": [
+      "画展板波长尺",
+      "判断通道范围"
+    ],
+    "plain": [
+      "波长从左向右增加，四百和七百纳米两头，哪头放红色？",
+      "450、600 和 1500 纳米三个通道，哪些可以归到肉眼能看的那一段？"
+    ],
+    "p": "展板用约 400 至 700 nm 表示可见光，横轴波长从左往右增大。请标注紫蓝端和红光端，并说明这是否是严格边界。",
+    "ex": "以约 400 至 700 nm 为可见光的教学范围。请筛出 450、600、1500 nm 三个通道中的可见通道，给其余波段命名。",
+    "results": [
+      "左侧约 400 nm 靠紫蓝端，右侧约 700 nm 靠红光端。这是便于读图的近似范围，边缘存在渐变。",
+      "450 nm 和 600 nm 落在可见范围内。1500 nm 在红光的长波一侧，属于红外线。"
+    ],
+    "intent": "蓝色和红色在波长尺上谁放在右边",
+    "key": [
+      "可见光",
+      "可见光"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">可见光的常用近似范围为 400 至 700 nm</text><rect x=\"31.0\" y=\"67\" width=\"33.35\" height=\"38\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#7352ab\"/><rect x=\"64.0\" y=\"67\" width=\"33.35\" height=\"38\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#495cd4\"/><rect x=\"97.0\" y=\"67\" width=\"33.35\" height=\"38\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#3989d6\"/><rect x=\"130.0\" y=\"67\" width=\"33.35\" height=\"38\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#33b9c4\"/><rect x=\"163.0\" y=\"67\" width=\"33.35\" height=\"38\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#4abc6a\"/><rect x=\"196.0\" y=\"67\" width=\"33.35\" height=\"38\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#a5c840\"/><rect x=\"229.0\" y=\"67\" width=\"33.35\" height=\"38\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#e5c639\"/><rect x=\"262.0\" y=\"67\" width=\"33.35\" height=\"38\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#ef8c49\"/><rect x=\"295.0\" y=\"67\" width=\"33.35\" height=\"38\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#de583e\"/><path d=\"M31 112H328\" fill=\"none\" stroke=\"#213e3b\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M31 112v8\" fill=\"none\" stroke=\"#213e3b\" stroke-width=\"1.7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"31\" y=\"140\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">400</text><path d=\"M130 112v8\" fill=\"none\" stroke=\"#213e3b\" stroke-width=\"1.7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"130\" y=\"140\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">500</text><path d=\"M229 112v8\" fill=\"none\" stroke=\"#213e3b\" stroke-width=\"1.7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"229\" y=\"140\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">600</text><path d=\"M328 112v8\" fill=\"none\" stroke=\"#213e3b\" stroke-width=\"1.7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"328\" y=\"140\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">700</text><text x=\"69\" y=\"50\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#7352ab\">紫蓝端</text><text x=\"297\" y=\"50\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#9e4227\">红光端</text><text x=\"180\" y=\"170\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">波长单位 nm · 右侧波长更长</text>",
+    "topics": [
+      "光谱位置",
+      "可见光邻域"
+    ]
+  },
+  {
+    "cn": "紫外线",
+    "en": "Ultraviolet Radiation",
+    "path": [
+      "电磁波谱",
+      "波段辨认"
+    ],
+    "alias": "紫外辐射 紫外波段",
+    "label": "OpenStax · Astronomy 2e · 5.2 The Electromagnetic Spectrum",
+    "url": "https://openstax.org/books/astronomy-2e/pages/5-2-the-electromagnetic-spectrum",
+    "reviewed": "2026-12-29",
+    "flow": [
+      "读波长标签",
+      "找短波一侧",
+      "比较波峰密度"
+    ],
+    "desc": "紫外线位于可见紫光的短波一侧，波长短于可见光，频率高于可见光。",
+    "why": "用波长数字识别紫外通道。比较真空中相同长度内能容纳的波形周期，波长较短的那束周期更多。发布图中的紫色可以是便于显示的编码，与原始波段要分开说明。",
+    "names": [
+      "比较波形密度",
+      "为通道拟标题"
+    ],
+    "plain": [
+      "300 和 600 纳米的波排在同样长的一段里，哪条是紫外，能排多少个周期？",
+      "一张 250 纳米的恒星图被显示成紫色，标题该写紫光还是紫外？"
+    ],
+    "p": "两条真空波形的波长为 300 nm 和 600 nm。请辨认紫外线，并说明在可放入四个 600 nm 周期的距离中可放几个 300 nm 周期。",
+    "ex": "一幅恒星观测图的中心波长为 250 nm，制图时用紫色显示。请用紫外线和可见紫光的波长关系拟定图注。",
+    "results": [
+      "300 nm 属于紫外线。总长度为 4 × 600 = 2400 nm，能容下 2400 ÷ 300 = 8 个 300 nm 周期。",
+      "可写“250 纳米紫外线观测，信号以紫色显示”。250 nm 比可见紫光波长短，肉眼看到的紫色来自显示编码。"
+    ],
+    "intent": "紫外图里的紫色是人眼能直接看到的那种紫吗",
+    "key": [
+      "紫外线",
+      "紫外线"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">紫外线比可见紫光波长更短</text><text x=\"59\" y=\"67\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#7352ab\">300 nm</text><path d=\"M110.0 62.0L111.7 68.6L113.4 74.2L115.1 77.8L116.9 79.0L118.6 77.5L120.3 73.6L122.0 67.8L123.7 61.2L125.4 54.6L127.1 49.3L128.9 45.9L130.6 45.0L132.3 46.9L134.0 51.1L135.7 57.0L137.4 63.7L139.1 70.1L140.9 75.3L142.6 78.4L144.3 78.9L146.0 76.7L147.7 72.3L149.4 66.2L151.1 59.5L152.9 53.1L154.6 48.2L156.3 45.4L158.0 45.3L159.7 47.7L161.4 52.4L163.1 58.6L164.9 65.4L166.6 71.6L168.3 76.3L170.0 78.7L171.7 78.6L173.4 75.8L175.1 70.9L176.9 64.5L178.6 57.8L180.3 51.7L182.0 47.3L183.7 45.1L185.4 45.6L187.1 48.7L188.9 53.9L190.6 60.3L192.3 67.0L194.0 72.9L195.7 77.1L197.4 79.0L199.1 78.1L200.9 74.7L202.6 69.4L204.3 62.8L206.0 56.2L207.7 50.4L209.4 46.5L211.1 45.0L212.9 46.2L214.6 49.8L216.3 55.4L218.0 62.0L219.7 68.6L221.4 74.2L223.1 77.8L224.9 79.0L226.6 77.5L228.3 73.6L230.0 67.8L231.7 61.2L233.4 54.6L235.1 49.3L236.9 45.9L238.6 45.0L240.3 46.9L242.0 51.1L243.7 57.0L245.4 63.7L247.1 70.1L248.9 75.3L250.6 78.4L252.3 78.9L254.0 76.7L255.7 72.3L257.4 66.2L259.1 59.5L260.9 53.1L262.6 48.2L264.3 45.4L266.0 45.3L267.7 47.7L269.4 52.4L271.1 58.6L272.9 65.4L274.6 71.6L276.3 76.3L278.0 78.7L279.7 78.6L281.4 75.8L283.1 70.9L284.9 64.5L286.6 57.8L288.3 51.7L290.0 47.3L291.7 45.1L293.4 45.6L295.1 48.7L296.9 53.9L298.6 60.3L300.3 67.0L302.0 72.9L303.7 77.1L305.4 79.0L307.1 78.1L308.9 74.7L310.6 69.4L312.3 62.8L314.0 56.2L315.7 50.4L317.4 46.5L319.1 45.0L320.9 46.2L322.6 49.8L324.3 55.4L326.0 62.0\" fill=\"none\" stroke=\"#7352ab\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"59\" y=\"123\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#9e4227\">600 nm</text><path d=\"M110.0 118.0L111.7 121.4L113.4 124.6L115.1 127.6L116.9 130.2L118.6 132.3L120.3 133.8L122.0 134.7L123.7 135.0L125.4 134.6L127.1 133.5L128.9 131.8L130.6 129.6L132.3 126.9L134.0 123.8L135.7 120.5L137.4 117.2L139.1 113.8L140.9 110.6L142.6 107.7L144.3 105.3L146.0 103.3L147.7 101.9L149.4 101.1L151.1 101.0L152.9 101.6L154.6 102.9L156.3 104.7L158.0 107.1L159.7 109.9L161.4 113.0L163.1 116.3L164.9 119.7L166.6 123.0L168.3 126.1L170.0 128.9L171.7 131.3L173.4 133.1L175.1 134.4L176.9 135.0L178.6 134.9L180.3 134.1L182.0 132.7L183.7 130.7L185.4 128.3L187.1 125.4L188.9 122.2L190.6 118.8L192.3 115.5L194.0 112.2L195.7 109.1L197.4 106.4L199.1 104.2L200.9 102.5L202.6 101.4L204.3 101.0L206.0 101.3L207.7 102.2L209.4 103.7L211.1 105.8L212.9 108.4L214.6 111.4L216.3 114.6L218.0 118.0L219.7 121.4L221.4 124.6L223.1 127.6L224.9 130.2L226.6 132.3L228.3 133.8L230.0 134.7L231.7 135.0L233.4 134.6L235.1 133.5L236.9 131.8L238.6 129.6L240.3 126.9L242.0 123.8L243.7 120.5L245.4 117.2L247.1 113.8L248.9 110.6L250.6 107.7L252.3 105.3L254.0 103.3L255.7 101.9L257.4 101.1L259.1 101.0L260.9 101.6L262.6 102.9L264.3 104.7L266.0 107.1L267.7 109.9L269.4 113.0L271.1 116.3L272.9 119.7L274.6 123.0L276.3 126.1L278.0 128.9L279.7 131.3L281.4 133.1L283.1 134.4L284.9 135.0L286.6 134.9L288.3 134.1L290.0 132.7L291.7 130.7L293.4 128.3L295.1 125.4L296.9 122.2L298.6 118.8L300.3 115.5L302.0 112.2L303.7 109.1L305.4 106.4L307.1 104.2L308.9 102.5L310.6 101.4L312.3 101.0L314.0 101.3L315.7 102.2L317.4 103.7L319.1 105.8L320.9 108.4L322.6 111.4L324.3 114.6L326.0 118.0\" fill=\"none\" stroke=\"#9e4227\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M110 161v-9m0 4H326m0 -4v9\" fill=\"none\" stroke=\"#213e3b\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"218.0\" y=\"150\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\"></text><text x=\"180\" y=\"180\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">相同距离内，上排波峰数为下排两倍</text>",
+    "topics": [
+      "光谱位置",
+      "可见光邻域"
+    ]
+  },
+  {
+    "cn": "X 射线",
+    "en": "X-Rays",
+    "path": [
+      "电磁波谱",
+      "波段辨认"
+    ],
+    "alias": "X光 X射线波段",
+    "label": "OpenStax · Astronomy 2e · 6.5 Observations outside Earth’s Atmosphere",
+    "url": "https://openstax.org/books/astronomy-2e/pages/6-5-observations-outside-earths-atmosphere",
+    "reviewed": "2026-12-29",
+    "flow": [
+      "读短波标签",
+      "判断大气影响",
+      "选观测位置"
+    ],
+    "desc": "X 射线属于比紫外线波长更短的电磁辐射，天体发出的这类光难以直接到达地面。",
+    "why": "先确定目标辐射能否穿透地球大气。研究遥远天体的 X 射线时，通常把仪器送到大气层外以直接获取信号。图像中的色彩可用来区分能量区间。",
+    "names": [
+      "安排天文观测位置",
+      "修正科普字幕"
+    ],
+    "plain": [
+      "要直接接到天体发来的 X 光，地面和大气层外哪个位置更合适？",
+      "字幕写地面天空够晴就能直接看到天体 X 光，应该怎样纠正？"
+    ],
+    "p": "科普图需要在地面台站与大气层外的轨道仪器之间二选一，用于直接记录天体发来的 X 射线。请根据大气透过能力说明选择。",
+    "ex": "请用大气对 X 射线的吸收解释，为什么无云的地面夜空仍不适合直接记录天体的这种辐射，并给出一句替换字幕。",
+    "results": [
+      "选大气层外的轨道仪器。地球大气会阻挡来自太空的 X 射线，原始信号难以直接到达地面的仪器。",
+      "可写“即使天空无云，大气仍会阻挡天体的 X 射线，直接观测通常依靠大气层外的探测器”。"
+    ],
+    "intent": "拍宇宙里的高温气体为什么会用轨道上的仪器",
+    "key": [
+      "X 射线",
+      "X 射线"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">来自太空的 X 射线会被大气阻挡</text><rect x=\"21\" y=\"33\" width=\"318\" height=\"126\" rx=\"5\" stroke=\"none\" stroke-width=\"1\" fill=\"#1b3245\"/><path d=\"M21 133Q180 78 339 133V159H21Z\" fill=\"#457a9c\" stroke=\"#bdd8df\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M21 153Q180 98 339 153V159H21Z\" fill=\"#34776e\" stroke=\"#34776e\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(56 44) rotate(90) scale(1)\"><path d=\"M0 0H85m-7 -5l7 5l-7 5\" fill=\"none\" stroke=\"#f2b674\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(102 44) rotate(90) scale(1)\"><path d=\"M0 0H75m-7 -5l7 5l-7 5\" fill=\"none\" stroke=\"#f2b674\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(154 44) rotate(90) scale(1)\"><path d=\"M0 0H69m-7 -5l7 5l-7 5\" fill=\"none\" stroke=\"#f2b674\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M162 68H188M232 68H248\" fill=\"none\" stroke=\"#bdd8df\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"177\" y=\"57\" width=\"56\" height=\"21\" rx=\"2\" stroke=\"#fffdf8\" stroke-width=\"1\" fill=\"#457a9c\"/><circle cx=\"205\" cy=\"68\" r=\"14\" fill=\"#f2b674\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"294\" y=\"73\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#fffdf8\">轨道仪器</text><text x=\"205\" y=\"152\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#fffdf8\">地表</text><text x=\"180\" y=\"182\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">直接观测时，把探测器放在大气层外</text><path d=\"M205 37V51M200 46L205 51L210 46\" stroke=\"#f2b674\" fill=\"none\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><text x=\"205\" y=\"121\" fill=\"#fffdf8\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\">大气层</text>",
+    "topics": [
+      "短波观测",
+      "高能通道"
+    ]
+  },
+  {
+    "cn": "伽马射线",
+    "en": "Gamma Rays",
+    "path": [
+      "电磁波谱",
+      "波段辨认"
+    ],
+    "alias": "γ射线 伽玛射线",
+    "label": "OpenStax · Astronomy 2e · 5.2 The Electromagnetic Spectrum",
+    "url": "https://openstax.org/books/astronomy-2e/pages/5-2-the-electromagnetic-spectrum",
+    "reviewed": "2026-12-29",
+    "flow": [
+      "统一科学计数",
+      "读短波端",
+      "比较光子能量"
+    ],
+    "desc": "伽马射线属于高能电磁辐射，在常用天文波段图中位于极短波长的一端。",
+    "why": "图上每向右走一格，波长就乘以 10。相差三格的两束光，波长相差 1000 倍。单个光子的能量与波长成反比，所以短波光子的能量更高。波段名称按这里的天文教学表判读。",
+    "names": [
+      "整理高能通道",
+      "检查波谱排序"
+    ],
+    "plain": [
+      "按教材把 0.001 纳米和 1 纳米两张图分成伽马和 X 光，哪个更短？",
+      "把可见光、紫外、X 射线和伽马从长到短排，伽马放最前还是最后？"
+    ],
+    "p": "按天文波段教学表，0.01 nm 以下划入伽马射线，1 nm 属于 X 射线。请将 0.001 nm 与 1 nm 两个通道归类，并比较单个光子能量。",
+    "ex": "请按常用天文电磁波段示意，把可见光、紫外线、X 射线、伽马射线按典型波长从长到短排列，并指出频率最高的一端。",
+    "results": [
+      "0.001 nm 归入伽马射线，1 nm 归入 X 射线。前者波长是后者的千分之一，单个光子能量是后者的 1000 倍。",
+      "依次为可见光、紫外线、X 射线、伽马射线。伽马射线在最短波长一端，对应最高频率。"
+    ],
+    "intent": "按波长排天文图时最短的高能通道叫什么",
+    "key": [
+      "伽马射线",
+      "伽马射线"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">按波长归类 · 这些通道均在可见光之外</text><path d=\"M35 126H330m-7 -5l7 5l-7 5\" fill=\"none\" stroke=\"#213e3b\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"180\" y=\"159\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">波长逐级增大 · 对数刻度</text><path d=\"M56 114V131\" fill=\"none\" stroke=\"#9e4227\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"56\" y=\"105\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#9e4227\">0.001</text><circle cx=\"56\" cy=\"71\" r=\"6\" fill=\"#9e4227\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"56\" y=\"50\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#9e4227\">伽马射线</text><path d=\"M134 114V131\" fill=\"none\" stroke=\"#213e3b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"134\" y=\"105\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">0.01</text><circle cx=\"134\" cy=\"71\" r=\"2\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1.5\"/><path d=\"M212 114V131\" fill=\"none\" stroke=\"#213e3b\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"212\" y=\"105\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">0.1</text><circle cx=\"212\" cy=\"71\" r=\"2\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1.5\"/><path d=\"M290 114V131\" fill=\"none\" stroke=\"#457a9c\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"290\" y=\"105\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#457a9c\">1</text><circle cx=\"290\" cy=\"71\" r=\"6\" fill=\"#457a9c\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"290\" y=\"50\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#457a9c\">X 射线</text><text x=\"180\" y=\"182\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">波长单位 nm · 左端光子的能量更高</text><path d=\"M64 71Q95 55 126 71l-7 -9m7 9l-10 1\" stroke=\"#236c5e\" fill=\"none\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><text x=\"95\" y=\"59\" fill=\"#236c5e\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\">×10</text><path d=\"M142 71Q173 55 204 71l-7 -9m7 9l-10 1\" stroke=\"#236c5e\" fill=\"none\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><text x=\"173\" y=\"59\" fill=\"#236c5e\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\">×10</text><path d=\"M220 71Q251 55 282 71l-7 -9m7 9l-10 1\" stroke=\"#236c5e\" fill=\"none\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><text x=\"251\" y=\"59\" fill=\"#236c5e\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\">×10</text>",
+    "topics": [
+      "短波观测",
+      "高能通道"
+    ]
+  },
+  {
+    "cn": "无线电波",
+    "en": "Radio Waves",
+    "path": [
+      "电磁波谱",
+      "波长与传播"
+    ],
+    "alias": "射电波 无线电波段",
+    "label": "OpenStax · Astronomy 2e · 5.1 The Behavior of Light",
+    "url": "https://openstax.org/books/astronomy-2e/pages/5-1-the-behavior-of-light",
+    "reviewed": "2026-12-29",
+    "flow": [
+      "兆赫换赫兹",
+      "光速除以频率",
+      "读米数"
+    ],
+    "desc": "无线电波是电磁波谱长波一侧的辐射，常用频率或波长描述其所在的波段。",
+    "why": "先把兆赫换成赫兹，每兆赫等于一百万赫兹。用真空光速除以频率得到波长，再用路程除以波长得到周期数。真空中频率加倍，波长就减半。",
+    "names": [
+      "比较广播波形",
+      "由波长读频率"
+    ],
+    "plain": [
+      "100 和 200 兆赫的波在 6 米里分别能画几个周期？",
+      "真空里的波峰每隔 5 米出现一次，换成赫兹是多少，换成兆赫又是多少？"
+    ],
+    "p": "两列无线电波频率为 100 MHz 和 200 MHz。按真空光速 3 亿 m/s 计算波长，再求各自在 6 m 内可画几个完整周期。",
+    "ex": "无线电波在真空中相邻波峰相距 5 m。取光速 3 亿 m/s，请先求频率的赫兹数，再换成 MHz。",
+    "results": [
+      "波长分别约 3 m 和 1.5 m。在 6 m 内，100 MHz 可画 2 个周期，200 MHz 可画 4 个周期。",
+      "频率约为 3 亿 ÷ 5 = 6000 万 Hz。每兆赫为 100 万赫兹，所以约为 60 MHz。"
+    ],
+    "intent": "广播标的兆赫能不能换算成波长",
+    "key": [
+      "无线电波",
+      "无线电波"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">真空中，频率较低的无线电波波长更长</text><path d=\"M107.0 65.0L108.7 66.7L110.5 68.4L112.2 70.0L114.0 71.6L115.7 73.1L117.5 74.6L119.2 75.9L121.0 77.2L122.7 78.3L124.5 79.3L126.2 80.1L128.0 80.8L129.7 81.4L131.4 81.7L133.2 82.0L134.9 82.0L136.7 81.9L138.4 81.6L140.2 81.1L141.9 80.5L143.7 79.7L145.4 78.8L147.2 77.7L148.9 76.6L150.7 75.3L152.4 73.9L154.1 72.4L155.9 70.8L157.6 69.2L159.4 67.5L161.1 65.8L162.9 64.2L164.6 62.5L166.4 60.8L168.1 59.2L169.9 57.6L171.6 56.1L173.3 54.7L175.1 53.4L176.8 52.3L178.6 51.2L180.3 50.3L182.1 49.5L183.8 48.9L185.6 48.4L187.3 48.1L189.1 48.0L190.8 48.0L192.6 48.3L194.3 48.6L196.0 49.2L197.8 49.9L199.5 50.7L201.3 51.7L203.0 52.8L204.8 54.1L206.5 55.4L208.3 56.9L210.0 58.4L211.8 60.0L213.5 61.6L215.3 63.3L217.0 65.0L218.7 66.7L220.5 68.4L222.2 70.0L224.0 71.6L225.7 73.1L227.5 74.6L229.2 75.9L231.0 77.2L232.7 78.3L234.5 79.3L236.2 80.1L238.0 80.8L239.7 81.4L241.4 81.7L243.2 82.0L244.9 82.0L246.7 81.9L248.4 81.6L250.2 81.1L251.9 80.5L253.7 79.7L255.4 78.8L257.2 77.7L258.9 76.6L260.7 75.3L262.4 73.9L264.1 72.4L265.9 70.8L267.6 69.2L269.4 67.5L271.1 65.8L272.9 64.2L274.6 62.5L276.4 60.8L278.1 59.2L279.9 57.6L281.6 56.1L283.3 54.7L285.1 53.4L286.8 52.3L288.6 51.2L290.3 50.3L292.1 49.5L293.8 48.9L295.6 48.4L297.3 48.1L299.1 48.0L300.8 48.0L302.6 48.3L304.3 48.6L306.0 49.2L307.8 49.9L309.5 50.7L311.3 51.7L313.0 52.8L314.8 54.1L316.5 55.4L318.3 56.9L320.0 58.4L321.8 60.0L323.5 61.6L325.3 63.3L327.0 65.0\" fill=\"none\" stroke=\"#34776e\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"56\" y=\"70\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#34776e\">100 MHz</text><path d=\"M107 49v-9m0 4H217.0m0 -4v9\" fill=\"none\" stroke=\"#34776e\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"162.0\" y=\"38\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#34776e\">3 m</text><path d=\"M107.0 129.0L108.7 132.4L110.5 135.6L112.2 138.6L114.0 141.2L115.7 143.3L117.5 144.8L119.2 145.7L121.0 146.0L122.7 145.6L124.5 144.5L126.2 142.8L128.0 140.6L129.7 137.9L131.4 134.8L133.2 131.5L134.9 128.2L136.7 124.8L138.4 121.6L140.2 118.7L141.9 116.3L143.7 114.3L145.4 112.9L147.2 112.1L148.9 112.0L150.7 112.6L152.4 113.9L154.1 115.7L155.9 118.1L157.6 120.9L159.4 124.0L161.1 127.3L162.9 130.7L164.6 134.0L166.4 137.1L168.1 139.9L169.9 142.3L171.6 144.1L173.3 145.4L175.1 146.0L176.8 145.9L178.6 145.1L180.3 143.7L182.1 141.7L183.8 139.3L185.6 136.4L187.3 133.2L189.1 129.8L190.8 126.5L192.6 123.2L194.3 120.1L196.0 117.4L197.8 115.2L199.5 113.5L201.3 112.4L203.0 112.0L204.8 112.3L206.5 113.2L208.3 114.7L210.0 116.8L211.8 119.4L213.5 122.4L215.3 125.6L217.0 129.0L218.7 132.4L220.5 135.6L222.2 138.6L224.0 141.2L225.7 143.3L227.5 144.8L229.2 145.7L231.0 146.0L232.7 145.6L234.5 144.5L236.2 142.8L238.0 140.6L239.7 137.9L241.4 134.8L243.2 131.5L244.9 128.2L246.7 124.8L248.4 121.6L250.2 118.7L251.9 116.3L253.7 114.3L255.4 112.9L257.2 112.1L258.9 112.0L260.7 112.6L262.4 113.9L264.1 115.7L265.9 118.1L267.6 120.9L269.4 124.0L271.1 127.3L272.9 130.7L274.6 134.0L276.4 137.1L278.1 139.9L279.9 142.3L281.6 144.1L283.3 145.4L285.1 146.0L286.8 145.9L288.6 145.1L290.3 143.7L292.1 141.7L293.8 139.3L295.6 136.4L297.3 133.2L299.1 129.8L300.8 126.5L302.6 123.2L304.3 120.1L306.0 117.4L307.8 115.2L309.5 113.5L311.3 112.4L313.0 112.0L314.8 112.3L316.5 113.2L318.3 114.7L320.0 116.8L321.8 119.4L323.5 122.4L325.3 125.6L327.0 129.0\" fill=\"none\" stroke=\"#457a9c\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"56\" y=\"134\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#457a9c\">200 MHz</text><path d=\"M107 113v-9m0 4H162.0m0 -4v9\" fill=\"none\" stroke=\"#457a9c\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"134.5\" y=\"102\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#457a9c\">1.5 m</text><text x=\"180\" y=\"180\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">同样 6 米，分别容下两周期和四周期</text>",
+    "topics": [
+      "长波观测",
+      "无线电"
+    ]
+  },
+  {
+    "cn": "真空光速",
+    "en": "Speed of Light in Vacuum",
+    "path": [
+      "电磁波谱",
+      "波长与传播"
+    ],
+    "alias": "真空中的光速 电磁波真空速度",
+    "label": "OpenStax · Astronomy 2e · 5.1 The Behavior of Light",
+    "url": "https://openstax.org/books/astronomy-2e/pages/5-1-the-behavior-of-light",
+    "reviewed": "2026-12-29",
+    "flow": [
+      "限定真空",
+      "核对路程",
+      "用距离除速度"
+    ],
+    "desc": "在真空中，不同频率的电磁波均以同一速度传播，约为每秒三十万千米。",
+    "why": "比较不同波段的到达时间前，先核对传播环境、出发时刻和路径长度。如果都在真空中走同样远，传播时间就相同。频率与波长的变化会互相补偿。",
+    "names": [
+      "核对动画同步",
+      "读往返时延"
+    ],
+    "plain": [
+      "同时发出的红光和蓝光都走三十万千米的真空路，谁先到？",
+      "信号两秒后返回，是不是目标在六十万千米外？"
+    ],
+    "p": "同一时刻发出红光和蓝光，二者在真空中都传播 30 万 km。请用近似真空光速比较到时，说明波长差异是否影响结果。",
+    "ex": "静止目标立即反射电磁信号，真空往返时间为 2 s，取真空光速约 30 万 km/s。请算单程距离并区分往返路程。",
+    "results": [
+      "二者都约需 30 万 ÷ 30 万 = 1 秒，同时到达。波长不同，在真空中的传播速度仍相同。",
+      "往返路程约为 30 万 × 2 = 60 万 km。单程距离为其一半，目标约在 30 万 km 外。"
+    ],
+    "intent": "蓝光频率更高会比红光先穿过真空吗",
+    "key": [
+      "真空光速",
+      "真空光速"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">两种不同颜色的光同时穿过同一段真空</text><text x=\"44\" y=\"74\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#9e4227\">红光</text><path d=\"M83.0 68.0L84.6 71.5L86.2 74.7L87.8 77.5L89.4 79.8L91.1 81.3L92.7 82.0L94.3 81.8L95.9 80.8L97.5 78.9L99.1 76.5L100.7 73.4L102.3 70.1L103.9 66.6L105.6 63.2L107.2 60.1L108.8 57.5L110.4 55.5L112.0 54.4L113.6 54.0L115.2 54.5L116.8 55.9L118.4 58.0L120.1 60.7L121.7 63.9L123.3 67.3L124.9 70.8L126.5 74.1L128.1 77.0L129.7 79.4L131.3 81.0L132.9 81.9L134.6 81.9L136.2 81.0L137.8 79.4L139.4 77.0L141.0 74.1L142.6 70.8L144.2 67.3L145.8 63.9L147.4 60.7L149.1 58.0L150.7 55.9L152.3 54.5L153.9 54.0L155.5 54.4L157.1 55.5L158.7 57.5L160.3 60.1L161.9 63.2L163.6 66.6L165.2 70.1L166.8 73.4L168.4 76.5L170.0 78.9L171.6 80.8L173.2 81.8L174.8 82.0L176.4 81.3L178.1 79.8L179.7 77.5L181.3 74.7L182.9 71.5L184.5 68.0L186.1 64.5L187.7 61.3L189.3 58.5L190.9 56.2L192.6 54.7L194.2 54.0L195.8 54.2L197.4 55.2L199.0 57.1L200.6 59.5L202.2 62.6L203.8 65.9L205.4 69.4L207.1 72.8L208.7 75.9L210.3 78.5L211.9 80.5L213.5 81.6L215.1 82.0L216.7 81.5L218.3 80.1L219.9 78.0L221.6 75.3L223.2 72.1L224.8 68.7L226.4 65.2L228.0 61.9L229.6 59.0L231.2 56.6L232.8 55.0L234.4 54.1L236.1 54.1L237.7 55.0L239.3 56.6L240.9 59.0L242.5 61.9L244.1 65.2L245.7 68.7L247.3 72.1L248.9 75.3L250.6 78.0L252.2 80.1L253.8 81.5L255.4 82.0L257.0 81.6L258.6 80.5L260.2 78.5L261.8 75.9L263.4 72.8L265.1 69.4L266.7 65.9L268.3 62.6L269.9 59.5L271.5 57.1L273.1 55.2L274.7 54.2L276.3 54.0L277.9 54.7L279.6 56.2L281.2 58.5L282.8 61.3L284.4 64.5L286.0 68.0\" fill=\"none\" stroke=\"#9e4227\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M288 68H313m-7 -5l7 5l-7 5\" fill=\"none\" stroke=\"#9e4227\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"44\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#457a9c\">蓝光</text><path d=\"M83.0 122.0L84.6 126.8L86.2 131.0L87.8 134.1L89.4 135.8L91.1 135.8L92.7 134.1L94.3 131.0L95.9 126.8L97.5 122.0L99.1 117.2L100.7 113.0L102.3 109.9L103.9 108.2L105.6 108.2L107.2 109.9L108.8 113.0L110.4 117.2L112.0 122.0L113.6 126.8L115.2 131.0L116.8 134.1L118.4 135.8L120.1 135.8L121.7 134.1L123.3 131.0L124.9 126.8L126.5 122.0L128.1 117.2L129.7 113.0L131.3 109.9L132.9 108.2L134.6 108.2L136.2 109.9L137.8 113.0L139.4 117.2L141.0 122.0L142.6 126.8L144.2 131.0L145.8 134.1L147.4 135.8L149.1 135.8L150.7 134.1L152.3 131.0L153.9 126.8L155.5 122.0L157.1 117.2L158.7 113.0L160.3 109.9L161.9 108.2L163.6 108.2L165.2 109.9L166.8 113.0L168.4 117.2L170.0 122.0L171.6 126.8L173.2 131.0L174.8 134.1L176.4 135.8L178.1 135.8L179.7 134.1L181.3 131.0L182.9 126.8L184.5 122.0L186.1 117.2L187.7 113.0L189.3 109.9L190.9 108.2L192.6 108.2L194.2 109.9L195.8 113.0L197.4 117.2L199.0 122.0L200.6 126.8L202.2 131.0L203.8 134.1L205.4 135.8L207.1 135.8L208.7 134.1L210.3 131.0L211.9 126.8L213.5 122.0L215.1 117.2L216.7 113.0L218.3 109.9L219.9 108.2L221.6 108.2L223.2 109.9L224.8 113.0L226.4 117.2L228.0 122.0L229.6 126.8L231.2 131.0L232.8 134.1L234.4 135.8L236.1 135.8L237.7 134.1L239.3 131.0L240.9 126.8L242.5 122.0L244.1 117.2L245.7 113.0L247.3 109.9L248.9 108.2L250.6 108.2L252.2 109.9L253.8 113.0L255.4 117.2L257.0 122.0L258.6 126.8L260.2 131.0L261.8 134.1L263.4 135.8L265.1 135.8L266.7 134.1L268.3 131.0L269.9 126.8L271.5 122.0L273.1 117.2L274.7 113.0L276.3 109.9L277.9 108.2L279.6 108.2L281.2 109.9L282.8 113.0L284.4 117.2L286.0 122.0\" fill=\"none\" stroke=\"#457a9c\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M288 122H313m-7 -5l7 5l-7 5\" fill=\"none\" stroke=\"#457a9c\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M83 36V145M314 36V145\" fill=\"none\" stroke=\"#213e3b\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"180\" y=\"44\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">约 30 万 km</text><text x=\"180\" y=\"174\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">都约需 1 秒 · 波长不同，传播速度相同</text>",
+    "topics": [
+      "传播规律",
+      "路程与时间"
+    ]
+  },
+  {
+    "cn": "宇宙微波背景",
+    "en": "Cosmic Microwave Background",
+    "path": [
+      "电磁波谱",
+      "天文观测应用"
+    ],
+    "alias": "宇宙背景辐射 CMB 微波背景",
+    "label": "OpenStax · Astronomy 2e · 29.4 The Cosmic Microwave Background",
+    "url": "https://openstax.org/books/astronomy-2e/pages/29-4-the-cosmic-microwave-background",
+    "reviewed": "2026-12-29",
+    "flow": [
+      "看全天覆盖",
+      "比对黑体谱",
+      "联系宇宙膨胀"
+    ],
+    "desc": "早期宇宙变得透明后留下的辐射遍布全天，今天的光谱接近 2.73 K 的黑体谱。",
+    "why": "先区分整片天空都有的成分与局部亮源，再对照不同频率下的强度。宇宙膨胀拉长了早期辐射的波长，使这份余辉落在微波波段。图中常把极小温差放大显示。",
+    "names": [
+      "选择余辉候选",
+      "解释波长变化"
+    ],
+    "plain": [
+      "一组信号遍布全天，光谱接近 2.73 开尔文的黑体，另一组只来自一个亮点。哪组像宇宙早期余辉？",
+      "早期宇宙很热，为什么留下来的光今天却在微波波段？"
+    ],
+    "p": "甲微波信号几乎覆盖全天，谱形接近 2.73 K 黑体。乙只来自一个孤立点源。请判断谁更符合宇宙微波背景的特征并给两条依据。",
+    "ex": "早期辐射刚能自由传播时，按波长绘制的能量谱峰值约在 1 微米。宇宙膨胀把波长拉长了约 1000 倍。请算出今天宇宙微波背景的峰值波长大约是多少毫米，解释为什么它落到微波波段。",
+    "results": [
+      "甲更符合。信号遍布全天，光谱也接近 2.73 K 的黑体谱。乙只有一个亮点，无法单独解释这种全天背景。",
+      "早期的峰值约在 1 微米，接近红外短波端。波长随宇宙膨胀拉长，1 微米 × 1000＝1000 微米，约为 1 毫米，已进入微波波段。"
+    ],
+    "intent": "几乎整个天空都有的微弱微波信号来自哪里",
+    "key": [
+      "宇宙微波背景",
+      "宇宙微波背景"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">从整个天空的微波信号中识别早期余辉</text><path d=\"M18 94A71 47 0 1 0 160 94A71 47 0 1 0 18 94Z\" fill=\"#bdd8de\" stroke=\"#457a9c\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"53\" cy=\"60\" r=\"5\" fill=\"#aac9c7\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"71\" cy=\"60\" r=\"5\" fill=\"#aac9c7\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"89\" cy=\"60\" r=\"5\" fill=\"#8ebac6\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"107\" cy=\"60\" r=\"5\" fill=\"#aac9c7\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"125\" cy=\"60\" r=\"5\" fill=\"#aac9c7\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"35\" cy=\"77\" r=\"5\" fill=\"#aac9c7\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"53\" cy=\"77\" r=\"5\" fill=\"#d1c7ab\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"71\" cy=\"77\" r=\"5\" fill=\"#d1c7ab\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"89\" cy=\"77\" r=\"5\" fill=\"#aac9c7\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"107\" cy=\"77\" r=\"5\" fill=\"#d1c7ab\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"125\" cy=\"77\" r=\"5\" fill=\"#d1c7ab\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"143\" cy=\"77\" r=\"5\" fill=\"#aac9c7\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"35\" cy=\"94\" r=\"5\" fill=\"#d1c7ab\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"53\" cy=\"94\" r=\"5\" fill=\"#8ebac6\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"71\" cy=\"94\" r=\"5\" fill=\"#8ebac6\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"89\" cy=\"94\" r=\"5\" fill=\"#d1c7ab\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"107\" cy=\"94\" r=\"5\" fill=\"#8ebac6\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"125\" cy=\"94\" r=\"5\" fill=\"#8ebac6\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"143\" cy=\"94\" r=\"5\" fill=\"#d1c7ab\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"35\" cy=\"111\" r=\"5\" fill=\"#8ebac6\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"53\" cy=\"111\" r=\"5\" fill=\"#aac9c7\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"71\" cy=\"111\" r=\"5\" fill=\"#aac9c7\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"89\" cy=\"111\" r=\"5\" fill=\"#8ebac6\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"107\" cy=\"111\" r=\"5\" fill=\"#aac9c7\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"125\" cy=\"111\" r=\"5\" fill=\"#aac9c7\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"143\" cy=\"111\" r=\"5\" fill=\"#8ebac6\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"53\" cy=\"128\" r=\"5\" fill=\"#d1c7ab\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"71\" cy=\"128\" r=\"5\" fill=\"#d1c7ab\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"89\" cy=\"128\" r=\"5\" fill=\"#aac9c7\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"107\" cy=\"128\" r=\"5\" fill=\"#d1c7ab\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"125\" cy=\"128\" r=\"5\" fill=\"#d1c7ab\" stroke=\"none\" stroke-width=\"1.5\"/><path d=\"M181 51V141H337\" fill=\"none\" stroke=\"#213e3b\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M184 139C204 138 214 58 241 58S281 137 335 138\" fill=\"none\" stroke=\"#9e4227\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"255\" y=\"45\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#9e4227\">约 2.73 K</text><text x=\"89\" y=\"162\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">全天分布</text><text x=\"258\" y=\"162\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">接近黑体谱</text><text x=\"180\" y=\"184\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#457a9c\">色差夸张示意，非实测天图</text>",
+    "topics": [
+      "长波观测",
+      "宇宙背景"
+    ]
+  },
+  {
+    "cn": "大气窗口",
+    "en": "Atmospheric Window",
+    "path": [
+      "电磁波谱",
+      "天文观测应用"
+    ],
+    "alias": "大气透射窗口 大气透明窗口",
+    "label": "OpenStax · Astronomy 2e · 5.2，图 5.6 与射电波段",
+    "url": "https://openstax.org/books/astronomy-2e/pages/5-2-the-electromagnetic-spectrum",
+    "reviewed": "2026-12-29",
+    "flow": [
+      "确认目标波段",
+      "读大气透过率",
+      "判断地面可见"
+    ],
+    "desc": "大气对某些波段的电磁辐射吸收较弱，使这些辐射较易到达地面，形成大气窗口。",
+    "why": "把目标波长标在大气透过图上。可见光和不少射电波段具有可用窗口，其他许多波段会被强烈吸收。比较台址时还要留意水汽等条件，窗口内部的透过能力也会变化。",
+    "names": [
+      "选择地面通道",
+      "看透过率图"
+    ],
+    "plain": [
+      "在地面直接接收天体信号，可见光、射电和 X 光哪些更有机会穿过大气？",
+      "甲段透过率接近九成，乙段接近零，哪段更像一扇窗口？"
+    ],
+    "p": "只考虑大气吸收，比较可见光、射电波和天体 X 射线。哪些波段有适合地面直接观测的大气窗口？请说明射电波是否全都能穿过大气。",
+    "ex": "某观测地点在相同条件下，甲波段大气透过率约 90%，乙接近 0%。请说明哪一段更符合大气窗口，并解释图上高低的意义。",
+    "results": [
+      "可见光和一部分射电波可以穿过大气到达地面。并非所有射电频率都能通过，例如部分低频信号会被电离层阻挡。天体 X 射线则被大气强烈吸收。",
+      "甲更符合。透过率高表示较多原始辐射可以通过大气到达地面，乙段只有很少辐射能直接通过。"
+    ],
+    "intent": "为什么天文学家在地面能接收某些波段却接不到另一些",
+    "key": [
+      "大气窗口",
+      "大气窗口"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">大气对不同波段的透过能力不同</text><rect x=\"22\" y=\"82\" width=\"316\" height=\"41\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#bdd8df\"/><rect x=\"22\" y=\"143\" width=\"316\" height=\"14\" rx=\"0\" stroke=\"none\" stroke-width=\"1.7\" fill=\"#34776e\"/><text x=\"72\" y=\"47\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#9e4227\">X 射线</text><g transform=\"translate(60 55) rotate(90) scale(1)\"><path d=\"M0 0H42m-7 -5l7 5l-7 5\" fill=\"none\" stroke=\"#9e4227\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(72 55) rotate(90) scale(1)\"><path d=\"M0 0H42m-7 -5l7 5l-7 5\" fill=\"none\" stroke=\"#9e4227\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(84 55) rotate(90) scale(1)\"><path d=\"M0 0H42m-7 -5l7 5l-7 5\" fill=\"none\" stroke=\"#9e4227\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"177\" y=\"47\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#34776e\">可见光</text><g transform=\"translate(165 55) rotate(90) scale(1)\"><path d=\"M0 0H85m-7 -5l7 5l-7 5\" fill=\"none\" stroke=\"#34776e\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(177 55) rotate(90) scale(1)\"><path d=\"M0 0H85m-7 -5l7 5l-7 5\" fill=\"none\" stroke=\"#34776e\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(189 55) rotate(90) scale(1)\"><path d=\"M0 0H85m-7 -5l7 5l-7 5\" fill=\"none\" stroke=\"#34776e\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"284\" y=\"47\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#457a9c\">部分射电波</text><g transform=\"translate(272 55) rotate(90) scale(1)\"><path d=\"M0 0H85m-7 -5l7 5l-7 5\" fill=\"none\" stroke=\"#457a9c\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(284 55) rotate(90) scale(1)\"><path d=\"M0 0H85m-7 -5l7 5l-7 5\" fill=\"none\" stroke=\"#457a9c\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(296 55) rotate(90) scale(1)\"><path d=\"M0 0H85m-7 -5l7 5l-7 5\" fill=\"none\" stroke=\"#457a9c\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M52 101H92\" fill=\"none\" stroke=\"#9e4227\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"128\" y=\"118\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#213e3b\">大气</text><text x=\"180\" y=\"181\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#213e3b\">能较顺利到达地表的波段称为大气窗口</text>",
+    "topics": [
+      "传播规律",
+      "大气透过"
+    ]
+  },
+  {
+    "cn": "多波段合成图",
+    "en": "Multiwavelength Composite",
+    "path": [
+      "电磁波谱",
+      "天文观测应用"
+    ],
+    "alias": "多波段图 多波长合成图",
+    "label": "NASA Science · Crab Nebula in Multiple Wavelengths",
+    "url": "https://science.nasa.gov/asset/hubble/crab-nebula-in-multiple-wavelengths/",
+    "reviewed": "2026-12-29",
+    "flow": [
+      "对齐同一天区",
+      "读通道图例",
+      "区分数据色彩"
+    ],
+    "desc": "把同一天区不同波段的数据对齐并分配显示颜色，叠加形成可比较不同结构的合成图。",
+    "why": "先读该图专用的通道图例。以 NASA 的一幅蟹状星云合成图为例，射电和红外数据各有指定显示色。其他作品可能使用不同映射，同一显示色也可能来自多层信号的混合。",
+    "names": [
+      "读星云图例",
+      "核对两幅合成图"
+    ],
+    "plain": [
+      "这幅蟹状星云图的图例是红色射电、黄色红外、紫色 X 光。红色能理解为肉眼看到的红光吗？",
+      "这次图例把可见光画成绿色，另一张图能照搬同一套解释吗？"
+    ],
+    "p": "NASA 蟹状星云多波段合成图把射电标红、红外标黄、X 射线标紫。请解释三个纯色图例各表示的数据，并判断红色是否代表肉眼可见的红光。",
+    "ex": "第一幅多波段合成图用绿色显示可见光通道，第二幅绿色通道未说明。请判断能否沿用第一幅映射，以及比较两图前需要核对什么。",
+    "results": [
+      "红色表示射电数据，黄色表示红外数据，紫色表示 X 射线数据。这幅图的红色是显示编码，不能直接当成可见红光。",
+      "不能直接沿用。应分别核对图例中的探测波段与颜色映射，再确认两图指向同一天区、方向和比例尺对应后比较结构。"
+    ],
+    "intent": "星云照片里的红黄蓝一定是人眼实际看到的颜色吗",
+    "key": [
+      "多波段合成图",
+      "多波段合成图"
+    ],
+    "visual": "<text x=\"180\" y=\"20\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\">蟹状星云 · 取三个观测通道示意</text><rect x=\"10\" y=\"27\" width=\"74\" height=\"41\" rx=\"5\" fill=\"#193142\"/><g transform=\"translate(47 47) rotate(-23) scale(0.48)\"><path d=\"M-55 0Q-51 -12 -40 -16L-38 -25L-21 -22L-12 -31L6 -27L15 -34L24 -26L40 -22L38 -14L56 -5L52 7L41 12L36 24L22 21L11 30L-4 27L-14 34L-29 27L-45 24L-42 14L-54 9Z\" stroke=\"#ff806c\" fill=\"none\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M-46 8Q-35 14 -23 24M-21 -22L-8 -18M21 21L38 9L45 9M21 -20L32 -18L42 -10\" stroke=\"#ff806c\" fill=\"none\" stroke-width=\"1.7\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /></g><text x=\"113\" y=\"52\" fill=\"#213e3b\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\">射电</text><rect x=\"10\" y=\"75\" width=\"74\" height=\"41\" rx=\"5\" fill=\"#193142\"/><g transform=\"translate(47 95) rotate(-23) scale(0.48)\"><path d=\"M-43 -7L-29 -18L-21 -10L-17 0L-23 12L-11 20M-25 -13L-9 -20L6 -16L19 -21L27 -13L39 -11M18 -21L15 -7L28 -3L34 10L24 16L15 12L4 21M-37 7L-22 12M-11 20L1 19\" stroke=\"#ffda63\" fill=\"none\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"-29\" cy=\"-18\" r=\"2.4\" fill=\"#ffda63\"/><circle cx=\"28\" cy=\"-3\" r=\"2.3\" fill=\"#ffda63\"/></g><text x=\"113\" y=\"100\" fill=\"#213e3b\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\">红外</text><rect x=\"10\" y=\"123\" width=\"74\" height=\"41\" rx=\"5\" fill=\"#193142\"/><g transform=\"translate(47 143) rotate(-23) scale(0.48)\"><ellipse cx=\"0\" cy=\"0\" rx=\"17\" ry=\"7\" fill=\"none\" stroke=\"#ba96ff\" stroke-width=\"3\"/><path d=\"M-3 -21L-1 -8M-1 8L4 17\" stroke=\"#ba96ff\" fill=\"none\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"0\" cy=\"0\" r=\"3.7\" fill=\"#ba96ff\"/></g><text x=\"113\" y=\"148\" fill=\"#213e3b\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\">X 射线</text><path d=\"M142 47H149L168 95L149 143H142M142 95H182M175 90L182 95L175 100\" stroke=\"#213e3b\" fill=\"none\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><rect x=\"190\" y=\"36\" width=\"161\" height=\"117\" rx=\"6\" fill=\"#193142\"/><g transform=\"translate(270 95) rotate(-23) scale(1.29)\"><path d=\"M-55 0Q-51 -12 -40 -16L-38 -25L-21 -22L-12 -31L6 -27L15 -34L24 -26L40 -22L38 -14L56 -5L52 7L41 12L36 24L22 21L11 30L-4 27L-14 34L-29 27L-45 24L-42 14L-54 9Z\" stroke=\"#ff806c\" fill=\"none\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M-46 8Q-35 14 -23 24M-21 -22L-8 -18M21 21L38 9L45 9M21 -20L32 -18L42 -10\" stroke=\"#ff806c\" fill=\"none\" stroke-width=\"1.7\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M-43 -7L-29 -18L-21 -10L-17 0L-23 12L-11 20M-25 -13L-9 -20L6 -16L19 -21L27 -13L39 -11M18 -21L15 -7L28 -3L34 10L24 16L15 12L4 21M-37 7L-22 12M-11 20L1 19\" stroke=\"#ffda63\" fill=\"none\" stroke-width=\"2.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"-29\" cy=\"-18\" r=\"2.4\" fill=\"#ffda63\"/><circle cx=\"28\" cy=\"-3\" r=\"2.3\" fill=\"#ffda63\"/><ellipse cx=\"0\" cy=\"0\" rx=\"17\" ry=\"7\" fill=\"none\" stroke=\"#ba96ff\" stroke-width=\"3\"/><path d=\"M-3 -21L-1 -8M-1 8L4 17\" stroke=\"#ba96ff\" fill=\"none\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"0\" cy=\"0\" r=\"3.7\" fill=\"#ba96ff\"/></g><text x=\"180\" y=\"184\" fill=\"#213e3b\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\">按同一天区对齐 · 颜色沿用这幅图的图例</text>",
+    "topics": [
+      "观测表达",
+      "图例判读"
+    ]
+  },
+  {
+    "cn": "插肩袖",
+    "en": "Raglan Sleeve",
+    "alias": "斜肩袖 连肩袖",
+    "path": [
+      "服装袖型",
+      "肩部结构"
+    ],
+    "desc": "袖片向上延伸覆盖肩部，连接衣身的接缝直接从领口通向腋下。",
+    "why": "沿着腋下向上追接缝。普通装袖绕过袖窿到肩端，插肩袖则越过肩部一直到领口。即使衣身和袖片同色，也可以靠缝线判断。",
+    "intent": "运动衫从领口往腋下有条斜缝，这是什么袖子",
+    "flow": [
+      "找腋下",
+      "追袖缝",
+      "看上端"
+    ],
+    "names": [
+      "两件上衣",
+      "拼色运动衫"
+    ],
+    "plain": [
+      "甲的袖缝从领口斜下来，乙从肩头开始，分别叫什么？",
+      "想让蓝袖一直包到领口，哪些地方也得涂蓝？"
+    ],
+    "p": "辨认两件上衣的袖型。甲的袖片接缝从领口斜向腋下。乙的袖片单独缝进袖窿，接缝从肩端绕向腋下，不通往领口。请在插肩袖和普通装袖中各选一个匹配甲乙，并指出两条接缝的上端分别在哪里。",
+    "ex": "画白身蓝色插肩袖运动衫，蓝色应覆盖肩部。说明从领口到腋下怎样划分色块。",
+    "results": [
+      "甲为插肩袖，接缝上端在领口。乙为普通装袖，上端在肩端，沿袖窿接到腋下。",
+      "在领口左右各引一条斜缝到腋下，斜缝外侧的肩部与整片袖子连成蓝色，中央衣身保留白色。"
+    ],
+    "key": [
+      "插肩袖",
+      "插肩袖"
+    ],
+    "label": "New Mexico State University · Sewing Sleeves",
+    "url": "https://pubs.nmsu.edu/_c/C211/index.html",
+    "reviewed": "2026-12-29",
+    "visual": "<g transform=\"translate(90 0) rotate(0)\"><path d=\"M-17 20Q0 45 17 20L46 32L79 94L53 109L37 78L39 144H-39L-37 78L-53 109L-79 94L-46 32Z\" stroke=\"#213e3b\" stroke-width=\"1.6\" fill=\"#fff6e1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"scale(1 1)\"><path d=\"M17 20L46 32L79 94L53 109L37 78Z\" stroke=\"#213e3b\" stroke-width=\"1.6\" fill=\"#94c0cc\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"17\" cy=\"20\" r=\"4.7\" fill=\"#c25235\" stroke=\"white\" stroke-width=\"1.6\"/></g><g transform=\"scale(-1 1)\"><path d=\"M17 20L46 32L79 94L53 109L37 78Z\" stroke=\"#213e3b\" stroke-width=\"1.6\" fill=\"#94c0cc\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"17\" cy=\"20\" r=\"4.7\" fill=\"#c25235\" stroke=\"white\" stroke-width=\"1.6\"/></g></g><g transform=\"translate(270 0) rotate(0)\"><path d=\"M-17 20Q0 45 17 20L46 32L79 94L53 109L37 78L39 144H-39L-37 78L-53 109L-79 94L-46 32Z\" stroke=\"#213e3b\" stroke-width=\"1.6\" fill=\"#fff6e1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"scale(1 1)\"><path d=\"M46 32L79 94L53 109L37 78Q28 44 46 32\" stroke=\"#213e3b\" stroke-width=\"1.6\" fill=\"#94c0cc\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"46\" cy=\"32\" r=\"4.7\" fill=\"#c25235\" stroke=\"white\" stroke-width=\"1.6\"/></g><g transform=\"scale(-1 1)\"><path d=\"M46 32L79 94L53 109L37 78Q28 44 46 32\" stroke=\"#213e3b\" stroke-width=\"1.6\" fill=\"#94c0cc\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"46\" cy=\"32\" r=\"4.7\" fill=\"#c25235\" stroke=\"white\" stroke-width=\"1.6\"/></g></g><text x=\"90\" y=\"176\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">甲 · 从领口起</text><text x=\"270\" y=\"176\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">乙 · 从肩端起</text>",
+    "topics": [
+      "袖片连接"
+    ]
+  },
+  {
+    "cn": "落肩袖",
+    "en": "Drop Shoulder Sleeve",
+    "alias": "掉肩袖 落肩款",
+    "path": [
+      "服装袖型",
+      "肩部结构"
+    ],
+    "desc": "衣身肩部延伸超过自然肩端，袖片接缝落到上臂一带。",
+    "why": "在款式图上先找自然肩端，再看袖片从哪里开始。袖子变宽不一定会改变接缝位置，判断落肩要确认衣身延伸了多远。",
+    "intent": "想让卫衣肩头那条接缝往手臂下面移",
+    "flow": [
+      "定肩端",
+      "延长衣身",
+      "移袖缝"
+    ],
+    "names": [
+      "卫衣改款",
+      "宽袖辨认"
+    ],
+    "plain": [
+      "蓝袖白身的卫衣想把接缝从肩端移到上臂，白色部分怎么变？",
+      "两件袖子都宽，甲接缝在肩头，乙接缝低到大臂，哪件算落肩？"
+    ],
+    "p": "将蓝袖白身普通装袖卫衣改成落肩袖。保持袖口位置不动，画出接缝变化和白色衣身延伸范围。",
+    "ex": "判断甲乙哪一件是落肩袖。两件袖围一样，甲接缝在自然肩端，乙在上臂。解释为什么袖围不能作为依据。",
+    "results": [
+      "原缝在肩端，新接缝落到上臂。白色衣身沿肩向外延伸，蓝袖可见部分相应缩短。",
+      "选乙，袖片连接位置低于自然肩端。袖围只说明袖身宽度，甲虽然同样宽松，接缝仍在肩头。"
+    ],
+    "key": [
+      "落肩袖",
+      "落肩袖"
+    ],
+    "label": "Mount Mary University · Sleeve Styles（Drop Shoulder）",
+    "url": "https://my.mtmary.edu/ICS/icsfs/mm/25-26_fashion_bulletin_-_handbook.pdf?target=2a8c4634-2107-4c48-81b0-9651d3561bfc#page=35",
+    "reviewed": "2026-12-29",
+    "visual": "<g transform=\"translate(90 0) rotate(0)\"><path d=\"M-17 20Q0 45 17 20L46 32L79 94L53 109L37 78L39 144H-39L-37 78L-53 109L-79 94L-46 32Z\" stroke=\"#213e3b\" stroke-width=\"1.6\" fill=\"#fff6e1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"scale(1 1)\"><path d=\"M46 32L79 94L53 109L37 78Q28 44 46 32\" stroke=\"#213e3b\" stroke-width=\"1.6\" fill=\"#94c0cc\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"46\" cy=\"32\" r=\"4.7\" fill=\"#c25235\" stroke=\"white\" stroke-width=\"1.6\"/></g><g transform=\"scale(-1 1)\"><path d=\"M46 32L79 94L53 109L37 78Q28 44 46 32\" stroke=\"#213e3b\" stroke-width=\"1.6\" fill=\"#94c0cc\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"46\" cy=\"32\" r=\"4.7\" fill=\"#c25235\" stroke=\"white\" stroke-width=\"1.6\"/></g></g><g transform=\"translate(270 0) rotate(0)\"><path d=\"M-17 20Q0 45 17 20L46 32L79 94L53 109L37 78L39 144H-39L-37 78L-53 109L-79 94L-46 32Z\" stroke=\"#213e3b\" stroke-width=\"1.6\" fill=\"#fff6e1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"scale(1 1)\"><path d=\"M57 53L79 94L53 109L37 78Z\" stroke=\"#213e3b\" stroke-width=\"1.6\" fill=\"#94c0cc\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"57\" cy=\"53\" r=\"4.7\" fill=\"#c25235\" stroke=\"white\" stroke-width=\"1.6\"/></g><g transform=\"scale(-1 1)\"><path d=\"M57 53L79 94L53 109L37 78Z\" stroke=\"#213e3b\" stroke-width=\"1.6\" fill=\"#94c0cc\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"57\" cy=\"53\" r=\"4.7\" fill=\"#c25235\" stroke=\"white\" stroke-width=\"1.6\"/></g></g><text x=\"90\" y=\"176\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">接缝在肩端</text><text x=\"270\" y=\"176\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">接缝移向上臂</text>",
+    "topics": [
+      "袖片连接"
+    ]
+  },
+  {
+    "cn": "喇叭袖",
+    "en": "Bell Sleeve",
+    "alias": "钟形袖 扩口袖",
+    "path": [
+      "服装袖型",
+      "袖身轮廓"
+    ],
+    "desc": "袖片在袖窿处平顺贴合，沿袖身向下展开，到袖口形成明显外扩的形状。",
+    "why": "从肩端一路看向袖口，分清最宽处在上臂还是末端。喇叭袖的外扩可以很柔和，关键是宽度保留到开口，袖缘能自然垂落。",
+    "intent": "袖口想像钟口一样打开，肩头别鼓",
+    "flow": [
+      "稳住袖山",
+      "向下放宽",
+      "敞开袖口"
+    ],
+    "names": [
+      "改直筒袖",
+      "识别收口"
+    ],
+    "plain": [
+      "一只直筒袖要改成下面散开的样子，肩头不动，哪里加宽？",
+      "甲袖口敞开，乙在手腕被一圈布束住，哪一个像喇叭？"
+    ],
+    "p": "画直筒袖改成喇叭袖的对照。保留袖山，袖身向下逐渐放宽，袖口敞开。说明最宽处和下缘变化。",
+    "ex": "两件上衣的袖身都向下放宽，甲末端敞开，乙在手腕处收褶进袖口带。找出喇叭袖并说明判断部位。",
+    "results": [
+      "肩部外形保留，两条侧线向袖口逐渐分开。最宽处移到开口，下缘画成自然展开的弧线。",
+      "甲符合。顺着侧线追到最后一段，甲仍向外展开，乙在袖口带上方突然收回。"
+    ],
+    "key": [
+      "喇叭袖",
+      "喇叭袖"
+    ],
+    "label": "Mount Mary University · Sleeve Styles（Bell）",
+    "url": "https://my.mtmary.edu/ICS/icsfs/mm/25-26_fashion_bulletin_-_handbook.pdf?target=2a8c4634-2107-4c48-81b0-9651d3561bfc#page=35",
+    "reviewed": "2026-12-29",
+    "visual": "<g transform=\"translate(90 0) rotate(0)\"><path d=\"M-30 149L-30 47Q-27 16 0 16Q27 16 30 47L30 149Z\" stroke=\"#213e3b\" stroke-width=\"1.9\" fill=\"#fff6e1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(270 0) rotate(0)\"><path d=\"M-62 134Q-30 98 -30 47Q-27 16 0 16Q27 16 30 47Q30 98 62 134Q0 163 -62 134Z\" stroke=\"#213e3b\" stroke-width=\"1.9\" fill=\"#94c0cc\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-19 72L-32 138M20 75L39 138\" stroke=\"#386a91\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"90\" y=\"176\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">直筒袖口</text><text x=\"270\" y=\"176\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">向外放开的袖口</text>",
+    "topics": [
+      "开口与收口"
+    ]
+  },
+  {
+    "cn": "主教袖",
+    "en": "Bishop Sleeve",
+    "alias": "主教式袖 腕部抽褶长袖",
+    "path": [
+      "服装袖型",
+      "袖身轮廓"
+    ],
+    "desc": "袖身宽松的长袖，丰量在手腕处收进袖口带，留下松垂的褶量。",
+    "why": "先看靠手腕的一小段。布料在袖口带上方堆出柔软弧度，褶线汇入较窄的带子里。与敞口长袖相比，腕部收束是关键。",
+    "intent": "袖子下半段松松鼓起，手腕处又收紧，怎么说",
+    "flow": [
+      "留足袖身",
+      "腕部收褶",
+      "接袖口带"
+    ],
+    "names": [
+      "宽袖改款",
+      "衬衣细节"
+    ],
+    "plain": [
+      "把一只敞开的大袖口变成手腕收住的松长袖，布量去哪儿？",
+      "画一件只在腕部起褶的宽袖衬衣，肩头尽量平顺。"
+    ],
+    "p": "对照喇叭袖和主教袖。前者袖口敞开，后者将长袖下端收进腕带。标出多余布量集中位置和褶线方向。",
+    "ex": "设计一件主教袖衬衣。肩头平顺，袖身向手腕逐渐宽松，末端由一圈窄袖口带收住。说明正视图轮廓。",
+    "results": [
+      "敞口款的宽度一直留到下缘。主教袖在腕带上方形成鼓起的松量，褶线向下汇入腕带。",
+      "肩头没有明显鼓包，上臂向下逐渐放宽。临近手腕的布料向内折入袖口带，左右各留一道松垂的弧形。"
+    ],
+    "key": [
+      "主教袖",
+      "主教袖"
+    ],
+    "label": "Mount Mary University · Sleeve Styles（Bishop）",
+    "url": "https://my.mtmary.edu/ICS/icsfs/mm/25-26_fashion_bulletin_-_handbook.pdf?target=2a8c4634-2107-4c48-81b0-9651d3561bfc#page=35",
+    "reviewed": "2026-12-29",
+    "visual": "<g transform=\"translate(90 0) rotate(0)\"><path d=\"M-62 134Q-30 98 -30 47Q-27 16 0 16Q27 16 30 47Q30 98 62 134Q0 163 -62 134Z\" stroke=\"#213e3b\" stroke-width=\"1.9\" fill=\"#94c0cc\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-19 72L-32 138M20 75L39 138\" stroke=\"#386a91\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(270 0) rotate(0)\"><path d=\"M-25 131Q-62 126 -29 40Q-22 14 0 15Q22 14 29 40Q62 126 25 131Z\" stroke=\"#213e3b\" stroke-width=\"1.9\" fill=\"#97c1ad\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-25\" y=\"131\" width=\"50\" height=\"19\" fill=\"#448477\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><path d=\"M-20 131L-29 107M-4 131L-7 97M16 131L26 102\" stroke=\"#448477\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"90\" y=\"176\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">宽度留在袖口</text><text x=\"270\" y=\"176\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">宽度收进腕带</text>",
+    "topics": [
+      "开口与收口"
+    ]
+  },
+  {
+    "cn": "羊腿袖",
+    "en": "Leg-of-Mutton Sleeve",
+    "alias": "羊腿式袖 吉戈袖",
+    "path": [
+      "服装袖型",
+      "袖身轮廓"
+    ],
+    "desc": "肩部和上臂明显蓬起，向肘部逐渐收窄，最后贴近手腕的长袖。",
+    "why": "找整条袖子的最大宽度。羊腿袖把体积集中在肩头附近，前臂相对贴合。肩头和袖口都鼓起时，最鲜明的上宽下窄关系容易消失。",
+    "intent": "复古长裙的袖子肩头很大，手臂下面很贴，叫什么",
+    "flow": [
+      "找最大宽度",
+      "看肘部",
+      "追到腕口"
+    ],
+    "names": [
+      "长袖辨认",
+      "修复轮廓"
+    ],
+    "plain": [
+      "两只长袖一只手腕上方鼓，另一只肩头鼓、下段贴手，哪只是羊腿袖？",
+      "复古礼服肩头已经很蓬，手腕又画成喇叭口，怎样改出上宽下窄？"
+    ],
+    "p": "对照主教袖和羊腿袖。甲在腕带上方留出松量，乙上臂膨大并逐渐收窄贴腕。指出哪一只属于羊腿袖并比较最宽部位。",
+    "ex": "保留礼服羊腿袖的圆鼓上臂，把错误外扩的前臂轮廓改正。分别说明肘部、前臂和手腕的宽度变化。",
+    "results": [
+      "乙是羊腿袖，最宽处在上臂。甲的布量向下集中，袖口带上方鼓起，属于这组里的主教袖。",
+      "上臂圆鼓处向肘部逐渐收窄，前臂贴着手臂延伸，到手腕最窄。袖口收平，肩头依然最宽。"
+    ],
+    "key": [
+      "羊腿袖",
+      "羊腿袖"
+    ],
+    "label": "Fashion Institute of Technology · Gigot Sleeve",
+    "url": "https://fashionhistory.fitnyc.edu/gigot-sleeve/",
+    "reviewed": "2026-12-29",
+    "visual": "<g transform=\"translate(90 0) rotate(0)\"><path d=\"M-25 131Q-62 126 -29 40Q-22 14 0 15Q22 14 29 40Q62 126 25 131Z\" stroke=\"#213e3b\" stroke-width=\"1.9\" fill=\"#97c1ad\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-25\" y=\"131\" width=\"50\" height=\"19\" fill=\"#448477\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><path d=\"M-20 131L-29 107M-4 131L-7 97M16 131L26 102\" stroke=\"#448477\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(270 0) rotate(0)\"><path d=\"M-19 150L-29 87C-92 45 -49 13 0 14C49 13 92 45 29 87L19 150Z\" stroke=\"#213e3b\" stroke-width=\"1.9\" fill=\"#f8ba79\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-9 16L-32 34M8 16L19 35M30 23L43 47M-29 21L-43 45\" stroke=\"#993f2c\" stroke-width=\"1.7\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"90\" y=\"176\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">宽量偏下</text><text x=\"270\" y=\"176\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">上臂蓬起，袖口贴腕</text>",
+    "topics": [
+      "上臂造型"
+    ]
+  },
+  {
+    "cn": "泡泡袖",
+    "en": "Puff Sleeve",
+    "alias": "泡袖 蓬蓬短袖",
+    "path": [
+      "服装袖型",
+      "袖身轮廓"
+    ],
+    "desc": "通过在袖山、下缘或两处收褶，让较短的袖身形成圆鼓蓬松的轮廓。",
+    "why": "先定短袖长度，再看布量被收在哪里。两端收住时中间一段自然向外鼓出。仅仅把袖口画大，效果会更像向外张开的宽袖。",
+    "intent": "短袖想鼓成一小团，哪几处要画褶",
+    "flow": [
+      "定短袖长",
+      "标收褶处",
+      "画外鼓弧"
+    ],
+    "names": [
+      "短袖变化",
+      "只收一端"
+    ],
+    "plain": [
+      "想让普通短袖的上下都起点褶，中间圆鼓起来，线怎么走？",
+      "只有肩头起褶，袖口保持平整，怎样让短袖看起来仍然蓬松？"
+    ],
+    "p": "画普通短袖与泡泡袖的侧面对照。第二只袖在袖山和下缘同时收褶，袖长相近。交代两处褶线方向和中段宽度。",
+    "ex": "用泡泡袖设计一款只在袖山收褶的短袖。袖口平整，要求体积集中在上臂。描述侧缝曲线和褶线应画在哪里。",
+    "results": [
+      "袖山短褶向上汇聚，下缘短褶收进袖口带。中间袖身向两侧鼓起，短袖长度基本保留。",
+      "短褶集中在肩端，袖山下方略向外鼓，再顺势收向平整的袖口。下缘不加第二圈抽褶。"
+    ],
+    "key": [
+      "泡泡袖",
+      "泡泡袖"
+    ],
+    "label": "Mount Mary University · Sleeve Styles（Puffed）",
+    "url": "https://my.mtmary.edu/ICS/icsfs/mm/25-26_fashion_bulletin_-_handbook.pdf?target=2a8c4634-2107-4c48-81b0-9651d3561bfc#page=35",
+    "reviewed": "2026-12-29",
+    "visual": "<g transform=\"translate(90 0) rotate(0)\"><path d=\"M-34 129V66Q-32 28 0 27Q32 28 34 66V129Z\" stroke=\"#213e3b\" stroke-width=\"1.9\" fill=\"#fff6e1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(270 0) rotate(0)\"><path d=\"M-34 116C-90 80 -42 24 0 26C42 24 90 80 34 116Z\" stroke=\"#213e3b\" stroke-width=\"1.9\" fill=\"#f8ba79\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-34\" y=\"116\" width=\"68\" height=\"14\" fill=\"#c25235\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><path d=\"M-12 29L-24 53M8 28L14 47M-24 116L-31 91M2 116L-1 96M25 116L33 90\" stroke=\"#993f2c\" stroke-width=\"1.8\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"90\" y=\"176\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">平顺短袖</text><text x=\"270\" y=\"176\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">袖山与下缘均收褶</text>",
+    "topics": [
+      "上臂造型"
+    ]
+  },
+  {
+    "cn": "花瓣袖",
+    "en": "Petal Sleeve",
+    "alias": "叠片袖 花瓣式袖",
+    "path": [
+      "服装袖型",
+      "拼接与细节"
+    ],
+    "desc": "在上臂外侧用两片弧形布边相互搭叠，形成花瓣般的袖口轮廓。",
+    "why": "沿弧线追到相遇的位置，前片的边缘清晰连续，后片的一部分藏在里面。用两个相近颜色区分前后片，可以看出真正重叠的区域。",
+    "intent": "短袖外侧像两片花瓣搭在一起，怎么让人看清谁压着谁",
+    "flow": [
+      "画后片",
+      "搭前片",
+      "查交叠"
+    ],
+    "names": [
+      "短袖改图",
+      "误画成开口"
+    ],
+    "plain": [
+      "原短袖下边是平的，想改成深色一片压住浅色一片，弧线怎样画？",
+      "两片袖布只在顶端碰到，下面露出一道三角空隙，怎样让它们搭起来？"
+    ],
+    "p": "把平直短袖改成花瓣袖。上臂外侧安排两片曲边，深色前片搭在浅色后片上。指出两条边缘在重叠处如何处理。",
+    "ex": "校对花瓣袖款式图。现有两片曲边只在顶端相遇，要求形成明显交叠。说明如何延长前片并处理后片边缘。",
+    "results": [
+      "先画浅色后片，再叠深色前片。前片弧边贯穿交叠区，后片被挡的轮廓隐藏，只露出下方弧面。",
+      "让前片弧边越过原相遇点，盖住后片的一小部分。将后片埋入的线段隐藏，交叠区保持连续布面。"
+    ],
+    "key": [
+      "花瓣袖",
+      "花瓣袖"
+    ],
+    "label": "Mount Mary University · Sleeve Styles（Petal）",
+    "url": "https://my.mtmary.edu/ICS/icsfs/mm/25-26_fashion_bulletin_-_handbook.pdf?target=2a8c4634-2107-4c48-81b0-9651d3561bfc#page=35",
+    "reviewed": "2026-12-29",
+    "visual": "<g transform=\"translate(90 0) rotate(0)\"><path d=\"M-54 119Q-49 25 0 23Q48 25 54 119Z\" stroke=\"#213e3b\" stroke-width=\"1.9\" fill=\"#fff6e1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(270 0) rotate(0)\"><path d=\"M-55 125Q-47 25 0 24Q57 31 53 123Q4 146 -55 125Z\" stroke=\"#213e3b\" stroke-width=\"1.9\" fill=\"#94c0cc\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-55 125Q-47 25 0 24Q29 27 48 66Q-20 74 -55 125Z\" stroke=\"#213e3b\" stroke-width=\"1.9\" fill=\"#448477\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"90\" y=\"176\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">平直下缘</text><text x=\"270\" y=\"176\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">两片弧边交叠</text>",
+    "topics": [
+      "分片造型",
+      "叠片与接缝"
+    ]
+  },
+  {
+    "cn": "灯笼袖",
+    "en": "Lantern Sleeve",
+    "alias": "灯笼形袖 横向拼接灯笼袖",
+    "path": [
+      "服装袖型",
+      "拼接与细节"
+    ],
+    "desc": "一种利用横向造型接缝放出袖身宽度、上下相对收窄的鼓形袖。",
+    "why": "顺着外轮廓找最宽处，再看横向分片线。这个做法靠上下两片的曲边塑造圆鼓体积，能把蓬起位置放在袖身中段。",
+    "intent": "想让袖子中间像灯笼鼓出来，又不想全靠腕口抽褶",
+    "flow": [
+      "选鼓起处",
+      "画横接缝",
+      "上下收窄"
+    ],
+    "names": [
+      "中段造型",
+      "下移体积"
+    ],
+    "plain": [
+      "直筒袖想在中间加一条横缝变圆，两边宽度该怎样改？",
+      "袖身最鼓的地方太靠上，想保留横缝但让宽量往下走。"
+    ],
+    "p": "把直筒袖改成横向拼接的灯笼袖。将横缝放在袖身中段最宽处，说明接缝上下两片的轮廓。",
+    "ex": "调整拼接灯笼袖，把最宽处从上臂移到近肘位置。保持袖口宽度，说明横接缝和外侧弧线怎样联动。",
+    "results": [
+      "上片从袖山向横缝放宽，下片从横缝向袖口收窄。两片在横缝处接成连续鼓形，两端相对窄。",
+      "横向拼缝移到近肘处，上段弧线延长并逐步放宽。过了接缝再向原袖口收回，轮廓最宽点也随之下移。"
+    ],
+    "key": [
+      "灯笼袖",
+      "灯笼袖"
+    ],
+    "label": "Mount Mary University · Sleeve Styles（Lantern）",
+    "url": "https://my.mtmary.edu/ICS/icsfs/mm/25-26_fashion_bulletin_-_handbook.pdf?target=2a8c4634-2107-4c48-81b0-9651d3561bfc#page=36",
+    "reviewed": "2026-12-29",
+    "visual": "<g transform=\"translate(90 0) rotate(0)\"><path d=\"M-32 150V60Q-32 19 0 18Q32 19 32 60V150Z\" stroke=\"#213e3b\" stroke-width=\"1.9\" fill=\"#fff6e1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(270 0) rotate(0)\"><path d=\"M-22 150Q-32 111 -59 86Q-48 18 0 17Q48 18 59 86Q32 111 22 150Z\" stroke=\"#213e3b\" stroke-width=\"1.9\" fill=\"#94c0cc\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-59 86Q0 106 59 86\" stroke=\"#993f2c\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"90\" y=\"176\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">平直袖身</text><text x=\"270\" y=\"176\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">横向拼缝撑出宽度</text>",
+    "topics": [
+      "分片造型",
+      "叠片与接缝"
+    ]
+  },
+  {
+    "cn": "蝙蝠袖",
+    "en": "Batwing Sleeve",
+    "alias": "蝙蝠式袖 深袖窿长袖",
+    "path": [
+      "服装袖型",
+      "肩部结构"
+    ],
+    "desc": "袖窿向下加深到接近腰部，衣身与长袖之间形成宽阔的翼状轮廓。",
+    "why": "平铺观察袖下曲线与衣身相接的位置。低接点给腋下留出宽大的三角区域，即使袖口很窄，抬臂时仍能看见两侧展开的弧面。",
+    "intent": "衣服平摊像展开的翅膀，腋下一大片，叫什么",
+    "flow": [
+      "平展衣袖",
+      "找袖下弧",
+      "看接点高低"
+    ],
+    "names": [
+      "宽身上衣",
+      "辨认宽袖"
+    ],
+    "plain": [
+      "两只袖口要窄，袖下却要宽得像翅膀，平铺图怎么画？",
+      "两件长袖都很宽，甲从普通腋下开始，乙的袖下线一直连到腰，哪件更像蝙蝠袖？"
+    ],
+    "p": "画一件蝙蝠袖上衣的正面平铺图。袖口贴腕，袖窿深至接近腰部。用弧线说明两侧袖下怎样接入衣身。",
+    "ex": "比较两款宽松上衣的蝙蝠袖特征。甲袖窿止于普通腋下，乙接近腰部。按接点高度和展开轮廓选一款。",
+    "results": [
+      "从两只窄袖口的下缘向腰部各引一条长弧线。弧线靠近下摆才收进衣身，腋下保留宽阔的布面。",
+      "乙的袖下接点更低，展开时袖身和衣身之间出现大块翼状布面。甲单纯袖围较宽，接点仍在腋下。"
+    ],
+    "key": [
+      "蝙蝠袖",
+      "蝙蝠袖"
+    ],
+    "label": "Mount Mary University · Sleeve Styles（Batwing）",
+    "url": "https://my.mtmary.edu/ICS/icsfs/mm/25-26_fashion_bulletin_-_handbook.pdf?target=2a8c4634-2107-4c48-81b0-9651d3561bfc#page=35",
+    "reviewed": "2026-12-29",
+    "visual": "<path d=\"M157 22Q180 47 203 22L342 49V80Q246 87 228 132V153H132V132Q114 87 18 80V49Z\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"#94c0cc\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M18 49H38V81H18ZM322 49H342V80H322Z\" stroke=\"#213e3b\" stroke-width=\"1.5\" fill=\"#448477\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M134 75V132M226 75V132\" stroke=\"#993f2c\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"180\" y=\"178\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">低袖窿接近腰部，袖下形成宽弧</text>",
+    "topics": [
+      "袖下空间"
+    ]
+  },
+  {
+    "cn": "袖袢卷袖",
+    "en": "Button-tab Sleeve",
+    "alias": "带袢卷袖 纽扣固定卷袖",
+    "path": [
+      "服装袖型",
+      "拼接与细节"
+    ],
+    "desc": "长袖向上卷折后，用一条窄布袢和纽扣固定卷边，便于切换袖长。",
+    "why": "看布袢有没有绕过卷边。袖口翻起以后，布袢从内侧兜住叠层，再扣回袖身外面的纽扣，卷起部分便有了固定点。",
+    "intent": "衬衫袖子卷上去以后有一根带子扣住，这个细节怎么画",
+    "flow": [
+      "卷袖边",
+      "绕布袢",
+      "扣上纽扣"
+    ],
+    "names": [
+      "两种袖长",
+      "纠正悬空袢"
+    ],
+    "plain": [
+      "同一件衬衫一张图放下袖子，另一张卷起来用布条扣住，细节怎么放？",
+      "卷袖上的短带画在袖口上面，完全没碰到卷边，怎么改才能看出它兜住了布？"
+    ],
+    "p": "画袖袢卷袖的展开和固定两态。右图把袖口向上翻，窄袢从卷边下方绕出后扣到袖身。指出卷边、布袢和纽扣的相对位置。",
+    "ex": "修改袖袢卷袖局部图。纽扣位置不变，现有窄袢停在卷边上方。说明如何延长布袢路径并交代遮挡。",
+    "results": [
+      "展开图保留完整袖长。固定图的卷边高于原袖口，窄袢竖跨卷边，纽扣位于卷边上方的袖身外侧。",
+      "让布袢从纽扣向下跨过卷边正面，绕到下缘后转入内侧。正面能看到布袢压在卷边上，藏入袖内的部分不画。"
+    ],
+    "key": [
+      "袖袢卷袖",
+      "袖袢卷袖"
+    ],
+    "label": "Mount Mary University · Sleeve Styles（Button-tab）",
+    "url": "https://my.mtmary.edu/ICS/icsfs/mm/25-26_fashion_bulletin_-_handbook.pdf?target=2a8c4634-2107-4c48-81b0-9651d3561bfc#page=36",
+    "reviewed": "2026-12-29",
+    "visual": "<g transform=\"translate(90 0) rotate(0)\"><path d=\"M-42 147V31Q0 7 42 31V147Z\" stroke=\"#213e3b\" stroke-width=\"1.9\" fill=\"#97c1ad\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(270 0) rotate(0)\"><path d=\"M-42 120V31Q0 7 42 31V120Z\" stroke=\"#213e3b\" stroke-width=\"1.9\" fill=\"#97c1ad\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-45\" y=\"100\" width=\"90\" height=\"24\" fill=\"#448477\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><rect x=\"-10\" y=\"62\" width=\"20\" height=\"62\" fill=\"#f8ba79\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><circle cx=\"0\" cy=\"73\" r=\"5\" fill=\"#213e3b\" stroke=\"none\" stroke-width=\"1.2\"/></g><text x=\"90\" y=\"176\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">展开的长袖</text><text x=\"270\" y=\"176\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">翻起袖边，用袢扣住</text>",
+    "topics": [
+      "袖口变化",
+      "卷起固定"
+    ]
+  },
+  {
+    "cn": "纹章左右",
+    "en": "Dexter and Sinister",
+    "alias": "纹章右侧 纹章左侧 盾徽方位",
+    "path": [
+      "纹章识别",
+      "方向与分区"
+    ],
+    "desc": "西方纹章的左右以持盾者为准。观众面对盾牌正面时，所见两边与持盾者的左右相反。",
+    "why": "想象把盾牌拿到自己胸前，正面对着观众。靠自己右手的是纹章右侧，英文写作 dexter。站在对面的人会把它看成画面左侧，另一边称 sinister。",
+    "intent": "看博物馆的盾徽图，说明里说在右边，为什么我看到的是左边",
+    "flow": [
+      "确定谁持盾",
+      "确认正面",
+      "换算左右"
+    ],
+    "names": [
+      "展板注释",
+      "依文字复画"
+    ],
+    "plain": [
+      "持盾人正对着我，我看到左边是金星，右边是白圆，他自己看分别在哪边？",
+      "银叶在持盾人左边，蓝星在右边，画盾牌正面时我应该把它们放在哪一边？"
+    ],
+    "p": "校对展板上的纹章左右标注。持盾人面向观众，盾牌正面朝外。观众看见金星在画面左侧，白圆在画面右侧。纹章方位按持盾人的左右记录。请分别写出金星和白圆在持盾人的哪一侧，再解释为什么不能照抄画面左右。",
+    "ex": "依纹章左右的持盾视角复画一面盾牌。资料写银叶在 sinister 一侧，蓝星在 dexter 一侧。请给面对盾牌正面的插画师明确两枚图形的画面位置。",
+    "results": [
+      "金星在持盾人右侧，白圆在持盾人左侧。持盾人与观众面对面，双方的左右方向相反。",
+      "银叶放画面右边，蓝星放画面左边。核对时想象持盾人站在盾后朝向自己，银叶应靠他的左手，蓝星靠他的右手。"
+    ],
+    "key": [
+      "纹章左右",
+      "纹章左右"
+    ],
+    "label": "The Heraldry Society · Heraldry for Beginners（Dexter and Sinister）",
+    "url": "https://www.theheraldrysociety.com/wp-content/uploads/2018/03/Heraldry-For-Beginners.pdf#page=5",
+    "reviewed": "2026-12-29",
+    "visual": "<circle cx=\"180\" cy=\"28\" r=\"20\" fill=\"#f8ba79\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><path d=\"M170 27h2M188 27h2M174 33q6 6 12 0\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M79 120Q85 38 180 49Q280 38 281 120Z\" stroke=\"#213e3b\" stroke-width=\"2\" fill=\"#448477\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"91\" cy=\"119\" r=\"13\" fill=\"#f8ba79\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><circle cx=\"269\" cy=\"119\" r=\"13\" fill=\"#f8ba79\" stroke=\"#213e3b\" stroke-width=\"1.2\"/><g transform=\"translate(180 49) scale(0.94)\"><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#124c6e\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 12 -24.4454 25.3548 -10.0278 26.5106 -21.0125 35.9202 -17.6565 49.9894 -30 42.45 -42.3435 49.9894 -38.9875 35.9202 -49.9722 26.5106 -35.5546 25.3548Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#f6cb53\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"30\" cy=\"33\" r=\"16\" fill=\"#fff9e7\" stroke=\"none\" stroke-width=\"1.2\"/><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"#213e3b\" stroke-width=\"2.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"54\" y=\"69\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">持盾人右</text><text x=\"306\" y=\"69\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">持盾人左</text><path d=\"M52 79H125M235 79H308\" stroke=\"#213e3b\" stroke-width=\"1.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"54\" y=\"178\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">画面左</text><text x=\"306\" y=\"178\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">画面右</text>",
+    "topics": [
+      "读图方向",
+      "持盾视角"
+    ]
+  },
+  {
+    "cn": "盾面二分",
+    "en": "Per Pale and Per Fess",
+    "alias": "盾面竖分 盾面横分",
+    "path": [
+      "纹章识别",
+      "方向与分区"
+    ],
+    "desc": "用一道分界把盾面分成两块色地。竖直分界形成左右两区，水平分界形成上下两区。",
+    "why": "只看两色交界的线条朝向。竖分叫 per pale，横分叫 per fess。分界本身没有宽度，若两条平行边夹出有宽度的色带，就要重新判断构造。",
+    "intent": "双色盾牌一半蓝一半黄，竖分是上下分还是左右分",
+    "flow": [
+      "看交界数",
+      "认线方向",
+      "报两色区"
+    ],
+    "names": [
+      "展签配图",
+      "删掉误画色带"
+    ],
+    "plain": [
+      "甲左黄右蓝，乙上黄下蓝，每面盾都只有一条分界，横分竖分该怎样写？",
+      "稿子要求白蓝上下两色，画师却在白底中间加了一道蓝带，要改哪一边？"
+    ],
+    "p": "为两面盾做盾面二分图解。观众看甲左黄右蓝，乙上黄下蓝，都是直线分界。分别填竖分或横分和英语名称，指出分界线方向。",
+    "ex": "用盾面二分校对一张上白下蓝的盾徽。现稿上白、中蓝、下白，共有两条水平交界。说明应删去哪条交界、把分界定在哪里，以及蓝色应延伸到哪里。",
+    "results": [
+      "甲竖分，per pale，竖线分出左右色区。乙横分，per fess，横线分出上下色区。方向取决于分界线自身。",
+      "去掉下方蓝白交界，把上方白蓝交界调到盾面中部。让蓝色从这条水平线连续延伸到盾尖，整面只剩上白下蓝两区。"
+    ],
+    "key": [
+      "盾面二分",
+      "盾面二分"
+    ],
+    "label": "The Heraldry Society · Heraldry for Beginners（Divisions of the Field）",
+    "url": "https://www.theheraldrysociety.com/wp-content/uploads/2018/03/Heraldry-For-Beginners.pdf#page=8",
+    "reviewed": "2026-12-29",
+    "visual": "<g transform=\"translate(88 19) scale(1)\"><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#f6cb53\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0 60 0 60 63 54 83 37 104 0 126Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#124c6e\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"#213e3b\" stroke-width=\"2.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(272 19) scale(1)\"><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#f6cb53\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 55 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63 -60 55Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#124c6e\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"#213e3b\" stroke-width=\"2.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"88\" y=\"176\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">竖分 · 左右两块</text><text x=\"272\" y=\"176\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">横分 · 上下两块</text>",
+    "topics": [
+      "盾面分区",
+      "基本分法"
+    ]
+  },
+  {
+    "cn": "盾面四分",
+    "en": "Quarterly and Per Saltire",
+    "alias": "直交四分 斜交四分",
+    "path": [
+      "纹章识别",
+      "方向与分区"
+    ],
+    "desc": "将盾面用两道相交的线分成四区。十字直交分出四角，斜交则分出上、下和两侧。",
+    "why": "先看中心有几道分界经过，再看这些线通向边框的哪个位置。直交与斜交都能交替填两种颜色，检查时要数色区，别只数颜料种类。",
+    "intent": "盾牌明明只有两种颜色，为什么说它分成四块",
+    "flow": [
+      "追中心交点",
+      "看边界方向",
+      "数四个区"
+    ],
+    "names": [
+      "双色四区",
+      "修正宽十字"
+    ],
+    "plain": [
+      "甲是蓝白棋盘一样的四块，乙是上蓝下蓝左右白的四块，怎么说明两者的差别？",
+      "要把四个角的色块直接拼在一起，中间却多了条厚黑十字，怎么说明多出的部分？"
+    ],
+    "p": "为盾面四分画两种图样。甲用一横一竖分界，画面左上和右下蓝色。乙用两条斜线分界，上下蓝色。其余区都留白。说明蓝区各在哪里相遇。",
+    "ex": "校对盾面四分草图。目标是四块不同的色地直接相接，现稿用有宽度的黑十字隔开。说明如何重画中心交点和每块色地的内边。",
+    "results": [
+      "甲为直交四分，蓝色占对角两区。乙为斜交四分，蓝色占上下两区。每面盾的两块蓝区都只在中心点相遇。",
+      "去除黑色宽带，把四块色地各自延展到同一横线和竖线。四个内角在中心一点相接，分界无需另占一条色带。"
+    ],
+    "key": [
+      "盾面四分",
+      "盾面四分"
+    ],
+    "label": "The Heraldry Society · Heraldry for Beginners（Per Cross or Quarterly and Per Saltire）",
+    "url": "https://www.theheraldrysociety.com/wp-content/uploads/2018/03/Heraldry-For-Beginners.pdf#page=8",
+    "reviewed": "2026-12-29",
+    "visual": "<g transform=\"translate(82 19) scale(1)\"><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#fff9e7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 0 0 0 0 54 -60 54Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#124c6e\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 54 60 63 54 83 37 104 0 126 0 54Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#124c6e\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"#213e3b\" stroke-width=\"2.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(273 19) scale(1)\"><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#fff9e7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 0 60 0 0 60Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#124c6e\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M40.1316 100.1316 37 104 0 126 -37 104 -40.1316 100.1316 0 60Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#124c6e\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"#213e3b\" stroke-width=\"2.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"82\" y=\"176\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">直交四分</text><text x=\"273\" y=\"176\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">斜交四分</text>",
+    "topics": [
+      "盾面分区",
+      "基本分法"
+    ]
+  },
+  {
+    "cn": "盾首横带",
+    "en": "Chief and Fess",
+    "alias": "盾首带 盾心横带",
+    "path": [
+      "纹章识别",
+      "几何图记"
+    ],
+    "desc": "贴着盾面最上缘横贯左右的宽带称 chief。横带移到盾面中部时称 fess。",
+    "why": "看宽带上方能不能看到底色。盾首横带的上边与盾牌上缘重合，处在中部的横带上下都有底色显露。两者的颜色和宽度可以完全一样。",
+    "intent": "盾牌顶上的红条和中间的红条看起来很像，名称为什么不同",
+    "flow": [
+      "找盾面上缘",
+      "看带上底色",
+      "判顶带中带"
+    ],
+    "names": [
+      "同带换位",
+      "上缘误留缝"
+    ],
+    "plain": [
+      "两个白盾上各有一道红宽带，甲贴顶部，乙横过中间，分别用哪个英文词？",
+      "图纸要求蓝带占满盾牌上沿，现稿却留着一条金色细缝，该怎样修？"
+    ],
+    "p": "把同宽的红色盾首横带从白盾上缘平移到盾面中部。比较移动前后上方露出的底色，分别用 chief 和 fess 命名。",
+    "ex": "按盾首横带校对金底蓝带稿。蓝带横跨全宽，上方仍有金色细缝。保持蓝带等宽，说明需要移动哪一块及验收标准。",
+    "results": [
+      "移动前红带紧贴上缘，称 chief。移到中部后红带上方露出白地，红带上下均见白色，称 fess。",
+      "将整条蓝带向上平移到顶边，保持原宽度，下方露出的区域补回金色。检查蓝带上边与盾顶完全相接，左右两端也抵达边框。"
+    ],
+    "key": [
+      "盾首横带",
+      "盾首横带"
+    ],
+    "label": "The Heraldry Society · Heraldry for Beginners（Chief and Fess）",
+    "url": "https://www.theheraldrysociety.com/wp-content/uploads/2018/03/Heraldry-For-Beginners.pdf#page=8",
+    "reviewed": "2026-12-29",
+    "visual": "<g transform=\"translate(71 23) scale(0.84)\"><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#fff9e7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 0 60 0 60 34 -60 34Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#ae4137\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"#213e3b\" stroke-width=\"2.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(283 23) scale(0.84)\"><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#fff9e7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 37 60 63 57.6 71 -57.6 71 -60 63 -60 37Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#ae4137\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"#213e3b\" stroke-width=\"2.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M137 36H170V70H214M206 64L214 70L206 76\" stroke=\"#213e3b\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"71\" y=\"164\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">盾首横带</text><text x=\"283\" y=\"164\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">盾心横带</text><text x=\"180\" y=\"184\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"13\" font-weight=\"600\">横带从上缘移到中部</text>",
+    "topics": [
+      "直带与斜带"
+    ]
+  },
+  {
+    "cn": "盾心竖带",
+    "en": "Pale and Pallets",
+    "alias": "纹章竖带 盾面窄竖带",
+    "path": [
+      "纹章识别",
+      "几何图记"
+    ],
+    "desc": "沿盾面中心从上至下贯通的宽竖带称 pale，较窄的同向条带可称 pallet。",
+    "why": "竖分只有一道两色交界。竖带有左右两条边，中间占有宽度，两旁能看见底色。多根窄带之间应露出底色，才能逐条辨认。",
+    "intent": "金盾中间竖着一条蓝带，和三根细蓝条怎样分别描述",
+    "flow": [
+      "看带宽",
+      "查两边底色",
+      "数独立条带"
+    ],
+    "names": [
+      "粗带与细带",
+      "两色误分"
+    ],
+    "plain": [
+      "金盾上一根蓝色粗竖条和三根细竖条，两张图应怎样说清数目和方向？",
+      "要求蓝色竖带两旁是白色，现稿却成了左白右蓝，怎么让右侧也露白？"
+    ],
+    "p": "对照盾心竖带和三条平行窄竖带。两面均为金底蓝带，甲单根宽带居中，乙三根窄带间隔排列。说出英语图记名，并标明带间露出的颜色。",
+    "ex": "把左白右蓝的竖分盾改成白底的蓝色盾心竖带。保留盾形和配色，说明需要几道竖向交界以及蓝带怎样对中。",
+    "results": [
+      "甲是一条居中的 pale，左右为金地。乙可写三条 pallets，三根都竖向贯通，两处带间空隙都露出金色。",
+      "以盾中线为蓝带中轴，在相同距离的左右两侧分别放一条竖向边界。只在两线间填蓝，左右两侧都恢复白地。"
+    ],
+    "key": [
+      "盾心竖带",
+      "盾心竖带"
+    ],
+    "label": "The Heraldry Society · Heraldry for Beginners（Pale and Pallets）",
+    "url": "https://www.theheraldrysociety.com/wp-content/uploads/2018/03/Heraldry-For-Beginners.pdf#page=8",
+    "reviewed": "2026-12-29",
+    "visual": "<g transform=\"translate(82 19) scale(1)\"><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#f6cb53\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-18 0 18 0 18 115.297 0 126 -18 115.297Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#124c6e\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"#213e3b\" stroke-width=\"2.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 19) scale(1)\"><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#f6cb53\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-38 0 -26 0 -26 110.541 -37 104 -38 102.765Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#124c6e\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-6 0 6 0 6 122.432 0 126 -6 122.432Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#124c6e\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M26 0 38 0 38 102.765 37 104 26 110.541Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#124c6e\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"#213e3b\" stroke-width=\"2.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"82\" y=\"174\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">单条宽竖带</text><text x=\"268\" y=\"174\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">三条分开的窄竖带</text>",
+    "topics": [
+      "直带与斜带"
+    ]
+  },
+  {
+    "cn": "盾面斜带",
+    "en": "Bend and Bend Sinister",
+    "alias": "纹章斜带 反斜带",
+    "path": [
+      "纹章识别",
+      "几何图记"
+    ],
+    "desc": "按正面观众视角，从左上斜向右下的宽带叫 bend，反向的称 bend sinister。",
+    "why": "先约定面对盾面，再找色带起自上缘的哪一侧。普通斜带从持盾人的右上方开始，所以落在观众看到的左上角。镜像会交换两个名称。",
+    "intent": "两条方向相反的斜杠，哪一条才是纹章图册说的普通斜带",
+    "flow": [
+      "正对盾面",
+      "找高的一端",
+      "判断方向"
+    ],
+    "names": [
+      "正反斜带",
+      "图像翻转"
+    ],
+    "plain": [
+      "观众看一条从左上走向右下，另一条从右上走向左下，英文怎么标？",
+      "图录原稿写的是 bend，排版时把整张图水平镜像了，斜带还能用原标题吗？"
+    ],
+    "p": "依正面视图为两幅盾面斜带标注英文。甲的红带从画面左上向右下，乙从右上向左下。选择 bend 或 bend sinister，另写出高端所在的画面侧。",
+    "ex": "复核一幅盾面斜带的水平翻转稿。原图正视时红带自左上向右下，名称为 bend。说明镜像后高端位置和新名称，并给出保留原标题的修正方案。",
+    "results": [
+      "甲为 bend，高端在画面左侧。乙为 bend sinister，高端在画面右侧。两条带的方向互为镜像。",
+      "镜像后高端在画面右边，斜带改为 bend sinister。若保留 bend 标题，应还原图像方向，让高端回到画面左上。"
+    ],
+    "key": [
+      "盾面斜带",
+      "盾面斜带"
+    ],
+    "label": "The Heraldry Society · Heraldry for Beginners（Bend and Bend Sinister）",
+    "url": "https://www.theheraldrysociety.com/wp-content/uploads/2018/03/Heraldry-For-Beginners.pdf#page=8",
+    "reviewed": "2026-12-29",
+    "visual": "<g transform=\"translate(90 19) scale(1)\"><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#fff9e7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 0 -36 0 50.8684 86.8684 37 104 33.8644 105.864 -60 12Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#ae4137\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"#213e3b\" stroke-width=\"2.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(270 19) scale(1)\"><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#fff9e7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M36 0 60 0 60 12 -33.8644 105.864 -37 104 -50.8684 86.8684Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#ae4137\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"#213e3b\" stroke-width=\"2.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"90\" y=\"175\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">Bend · 左上到右下</text><text x=\"270\" y=\"175\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">反斜带 · 右上到左下</text>",
+    "topics": [
+      "直带与斜带"
+    ]
+  },
+  {
+    "cn": "纹章人字带",
+    "en": "Heraldic Chevron",
+    "alias": "山形带 盾面人字形带",
+    "path": [
+      "纹章识别",
+      "几何图记"
+    ],
+    "desc": "两条等宽斜臂在中间向上相接，形成像屋脊一样的折角宽带，英语称 chevron。",
+    "why": "顺着上边走到顶点再沿下边折回，可以找到一内一外两个角。带下方仍露底色。要是从盾顶伸出一整块向下收尖的实色三角，则更像 pile。",
+    "intent": "盾牌上像屋顶的折线和从上面垂下来的三角形怎么分",
+    "flow": [
+      "找尖端",
+      "看内角",
+      "辨带和实块"
+    ],
+    "names": [
+      "山形与楔形",
+      "补回内角"
+    ],
+    "plain": [
+      "甲像一截屋顶，下面还是白的，乙像绿色实心倒三角，哪个叫人字带？",
+      "设计师把屋顶形图记下面也涂满了色，看着像整座山，怎样恢复成一条带？"
+    ],
+    "p": "比较两面白盾。甲的绿色宽带在中间向上折成屋脊，乙从盾顶向下收成绿色实心尖角。指出哪一面是纹章人字带，另一面叫什么，解释内角差别。",
+    "ex": "把白盾上一个涂满的绿色山形改成纹章人字带。保持向上的外顶点和两侧倾角，说明怎样重画里面的折角和下方底色。",
+    "results": [
+      "甲是纹章人字带 chevron，中间向上拱，内角下方能看见白色。乙为向下收尖的楔形 pile，两个斜边之间整块填绿。",
+      "在外角下方另作一组平行斜边，令其在中轴相交。两组折角之间保留绿色，内角以下恢复白色，左右斜臂都延到盾边。"
+    ],
+    "key": [
+      "纹章人字带",
+      "纹章人字带"
+    ],
+    "label": "The Heraldry Society · Heraldry for Beginners（Chevron and Pile）",
+    "url": "https://www.theheraldrysociety.com/wp-content/uploads/2018/03/Heraldry-For-Beginners.pdf#page=8",
+    "reviewed": "2026-12-29",
+    "visual": "<g transform=\"translate(82 19) scale(1)\"><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#fff9e7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 16 0 47 -45.9474 92.9474 -54 83 -57 73Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#117965\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M57 73 54 83 45.9474 92.9474 0 47 0 16Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#117965\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"#213e3b\" stroke-width=\"2.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(274 19) scale(1)\"><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#fff9e7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-56.5 0 56.5 0 0 113Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#117965\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"#213e3b\" stroke-width=\"2.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"82\" y=\"174\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">人字形带 · 内有底色</text><text x=\"274\" y=\"174\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">下尖楔形 · 内部实填</text>",
+    "topics": [
+      "折角与交会"
+    ]
+  },
+  {
+    "cn": "纹章斜十字",
+    "en": "Heraldic Saltire",
+    "alias": "斜交叉带 盾面斜十字",
+    "path": [
+      "纹章识别",
+      "几何图记"
+    ],
+    "desc": "两条有宽度的斜带在盾面中央相交，合成贯通的 X 形图记，称为 saltire。",
+    "why": "看交点与四臂。正十字沿上下左右展开，斜十字沿两条对角方向展开。斜十字的中央仍是成片的带色，不能只用两条分界线代替。",
+    "intent": "一面盾是加号，另一面像叉号，正十字和斜十字各怎么认",
+    "flow": [
+      "看中心色",
+      "找四臂",
+      "确认朝向"
+    ],
+    "names": [
+      "加号与叉号",
+      "改错分区"
+    ],
+    "plain": [
+      "两个金盾都有蓝色交叉宽带，一面是加号，一面像大写字母 X，怎样分别标注？",
+      "图纸要求白底上叠红叉，成稿却是红白相间的四块三角形，怎样改？"
+    ],
+    "p": "在两面金盾中识别纹章斜十字。甲的两条蓝带一横一竖，乙的两条蓝带沿对角线交叉。分别标注 cross 或 saltire，并描述中心颜色与四臂方向。",
+    "ex": "把沿斜线分成四个色区的图改成白底红色纹章斜十字。四区原来交替填红白两色。请从背景、斜带宽度和交叉点三个方面给出改图指令。",
+    "results": [
+      "甲为 cross，蓝色中心向上下左右展开。乙为 saltire，蓝色中心向四个斜向展开。两面中心都能看见有宽度的蓝带。",
+      "先恢复整块白底，沿两条原有斜界分别画出等宽红带。两带在中央并成实心红色交点，四块剩下的白地露在带外。"
+    ],
+    "key": [
+      "纹章斜十字",
+      "纹章斜十字"
+    ],
+    "label": "The Heraldry Society · Heraldry for Beginners（Saltire and Cross）",
+    "url": "https://www.theheraldrysociety.com/wp-content/uploads/2018/03/Heraldry-For-Beginners.pdf#page=8",
+    "reviewed": "2026-12-29",
+    "visual": "<g transform=\"translate(89 19) scale(1)\"><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#f6cb53\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 42 60 63 59.1 66 -59.1 66 -60 63 -60 42Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#124c6e\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-12 0 12 0 12 118.865 0 126 -12 118.865Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#124c6e\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"#213e3b\" stroke-width=\"2.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(270 19) scale(1)\"><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#f6cb53\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 0 -38 0 49.9737 87.9737 37 104 35.1186 105.119 -60 10Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#124c6e\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M38 0 60 0 60 10 -35.1186 105.119 -37 104 -49.9737 87.9737Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#124c6e\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"#213e3b\" stroke-width=\"2.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"89\" y=\"176\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">Cross · 正十字</text><text x=\"270\" y=\"176\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">Saltire · 斜十字</text>",
+    "topics": [
+      "折角与交会"
+    ]
+  },
+  {
+    "cn": "纹章边带",
+    "en": "Bordure and Orle",
+    "alias": "盾面边带 盾面内环带",
+    "path": [
+      "纹章识别",
+      "边缘与小盾"
+    ],
+    "desc": "沿盾形外围贴边环绕的带称 bordure。若带与盾边之间还留着一圈底色，则可称 orle。",
+    "why": "从最外轮廓向中心看第一道颜色。贴边带把整个外沿包起来，内环带的外边还露底色。比较两张盾面时，先检查盾顶和盾尖有没有留空。",
+    "intent": "红边紧贴盾牌和红线往里缩了一圈，是同一种纹章图记吗",
+    "flow": [
+      "找外轮廓",
+      "辨第一层色",
+      "沿边查一周"
+    ],
+    "names": [
+      "白盾红边",
+      "内环贴边"
+    ],
+    "plain": [
+      "两面白盾，甲从外沿就是红色，乙外沿先白后红，怎样写英文标签？",
+      "内圈细带在两侧都有白缝，却在最下方碰到了盾尖，怎么让图记保持悬在里面？"
+    ],
+    "p": "比较两种纹章边带。甲沿白盾外缘整圈铺红，乙在红色闭环与盾边之间留一圈白底。分别选择 bordure 或 orle，并写出由外向内的色序。",
+    "ex": "检查一张纹章边带草图。目标为 orle，现有内环沿左右和上边留白，下端却碰到外轮廓。请指出应移动的部位，以及完成后的检查路线。",
+    "results": [
+      "甲是 bordure，由外到内依次为红、白。乙是 orle，从外到内为白、红、白。区别在红带外面有没有连续的白地。",
+      "把内环下端向上收一点，顺接两侧斜边。沿盾顶、左右、盾尖绕行一圈，都应能在外轮廓和内环之间找到白色底地。"
+    ],
+    "key": [
+      "纹章边带",
+      "纹章边带"
+    ],
+    "label": "The Heraldry Society · Heraldry for Beginners（Bordure and Orle）",
+    "url": "https://www.theheraldrysociety.com/wp-content/uploads/2018/03/Heraldry-For-Beginners.pdf#page=9",
+    "reviewed": "2026-12-29",
+    "visual": "<g transform=\"translate(85 19) scale(1)\"><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#ae4137\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-45 12 45 12 45 59.25 40.5 74.25 27.75 90 0 106.5 -27.75 90 -40.5 74.25 -45 59.25Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#fff9e7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"#213e3b\" stroke-width=\"2.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(274 19) scale(1)\"><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#fff9e7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-47.4 11 47.4 11 47.4 60.77 42.66 76.57 29.23 93.16 0 110.54 -29.23 93.16 -42.66 76.57 -47.4 60.77Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#ae4137\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-36.6 20 36.6 20 36.6 58.43 32.94 70.63 22.57 83.44 0 96.86 -22.57 83.44 -32.94 70.63 -36.6 58.43Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#fff9e7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"#213e3b\" stroke-width=\"2.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"85\" y=\"175\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">Bordure · 紧靠外沿</text><text x=\"274\" y=\"175\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">Orle · 外侧留底色</text>",
+    "topics": [
+      "内外位置"
+    ]
+  },
+  {
+    "cn": "盾中小盾",
+    "en": "Inescutcheon",
+    "alias": "嵌入小盾 内盾纹 Escutcheon",
+    "path": [
+      "纹章识别",
+      "边缘与小盾"
+    ],
+    "desc": "在主盾内部再放一面较小的盾形图记，保留可单独辨认的盾顶、侧边和下尖。",
+    "why": "先看内部图记是否拥有完整的小盾轮廓。小盾内还能另放星形等符号。若图记直接占据上角且外边借用大盾的边线，通常要按角区另作描述。",
+    "intent": "大盾中间还有个带星的小盾，和盾牌角上有一块带星方形怎么分",
+    "flow": [
+      "循小图外边",
+      "看是否闭合",
+      "辨中部和角"
+    ],
+    "names": [
+      "小盾与角区",
+      "分层重绘"
+    ],
+    "plain": [
+      "甲把白星放在中央蓝色小盾里，乙放在左上方蓝色方块里，哪种用小盾描述？",
+      "资料中金色大盾套着红色小盾，小盾里还有一枚白圆，重画时怎样避免白圆跑到大盾上？"
+    ],
+    "p": "在两面金盾中识别盾中小盾。甲的蓝底有完整盾形轮廓，中央有白星。乙的蓝底占画面左上角方区，也有白星。比较蓝底轮廓和主盾边缘的关系。",
+    "ex": "将盾中小盾结构拆成绘图顺序。主盾为金色，小盾红色居中，白圆只属于小盾。说明三层的先后、白圆的定位参照和缩放规则。",
+    "results": [
+      "甲是盾中小盾，蓝色小盾四周都有主盾金底。乙属于角区 canton，蓝色方区的上边和左边都贴着主盾外沿。",
+      "先画主盾，再把完整红色小盾放在中央。用小盾内部的中心位置安排白圆，让白圆四周仍见红底。调整小盾大小时把白圆与它一起缩放。"
+    ],
+    "key": [
+      "盾中小盾",
+      "盾中小盾"
+    ],
+    "label": "The Heraldry Society · Heraldry for Beginners（Escutcheon and Canton）",
+    "url": "https://www.theheraldrysociety.com/wp-content/uploads/2018/03/Heraldry-For-Beginners.pdf#page=9",
+    "reviewed": "2026-12-29",
+    "visual": "<g transform=\"translate(88 19) scale(1)\"><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#f6cb53\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28.8 25 28.8 25 28.8 55.24 25.92 64.84 17.76 74.92 0 85.48 -17.76 74.92 -25.92 64.84 -28.8 55.24Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#124c6e\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 35 3.70305 43.9032 13.3148 44.6738 5.99166 50.9468 8.22899 60.3262 7.71527e-16 55.3 -8.22899 60.3262 -5.99166 50.9468 -13.3148 44.6738 -3.70305 43.9032Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#fff9e7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"#213e3b\" stroke-width=\"2.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(269 19) scale(1)\"><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#f6cb53\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 0 -15 0 -15 45 -60 45Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#124c6e\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-38 7 -34.0324 16.5391 -23.7342 17.3647 -31.5804 24.0859 -29.1832 34.1353 -38 28.75 -46.8168 34.1353 -44.4196 24.0859 -52.2658 17.3647 -41.9676 16.5391Z\" stroke=\"none\" stroke-width=\"1.4\" fill=\"#fff9e7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 0 60 0 60 63 54 83 37 104 0 126 -37 104 -54 83 -60 63Z\" stroke=\"#213e3b\" stroke-width=\"2.2\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"88\" y=\"177\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">中央嵌入小盾</text><text x=\"269\" y=\"177\" text-anchor=\"middle\" fill=\"#213e3b\" font-size=\"14\" font-weight=\"600\">角区与两条外边相接</text>",
+    "topics": [
+      "内外位置"
+    ]
+  }
+]
